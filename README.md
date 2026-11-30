@@ -7,6 +7,8 @@
 > [读第九章这次更新](AI泡沫研究报告/10_源码_markdown/V2.0_20261121/updates_zh.md#dec-1-dell-orders) · [Read the December 1 update](AI泡沫研究报告/10_源码_markdown/V2.0_20261121/updates_en.md#dec-1-dell-orders)
 >
 > **作者作品｜《机器学习 108 讲》离线学习全集**　108 讲 Markdown 讲义可离线阅读，收录手算推导、习题全解与英文试读。[购买离线全集](https://www.creem.io/product/prod_7VTp3BZRCs2bQMqByuQXUl)
+>
+> **Kestrel DevTools｜发给 AI 前，先估这次要花多少 Token。** 载入模拟示例，看看同一段代码给不同模型处理预计要花多少钱。 [打开免费计算器](https://kestreldevtools.site/calc.html) · [查看开发工具](https://kestreldevtools.site/?lang=zh#software)
 
 > [!TIP]
 > **🎬 配套 4K 双语视频深度拆解专栏（Official YouTube Video Series）**
