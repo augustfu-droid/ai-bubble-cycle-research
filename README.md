@@ -6,7 +6,7 @@
 > **12 月 1 日更新｜新单略少，积压却多了 373 亿美元。戴尔为什么要在投产前再查一次客户？**
 > [读第九章这次更新](AI泡沫研究报告/10_源码_markdown/V2.0_20261121/updates_zh.md#dec-1-dell-orders) · [Read the December 1 update](AI泡沫研究报告/10_源码_markdown/V2.0_20261121/updates_en.md#dec-1-dell-orders)
 >
-> **作者自荐**　想从矩阵乘法一路学到 Transformer，可以接着读[《机器学习 108 讲》的双语讲义](https://github.com/augustfu-droid/ml108)。
+> **作者作品｜《机器学习 108 讲》离线学习全集**　108 讲 Markdown 讲义可离线阅读，收录手算推导、习题全解与英文试读。[购买离线全集](https://www.creem.io/product/prod_7VTp3BZRCs2bQMqByuQXUl)
 
 > [!TIP]
 > **🎬 配套 4K 双语视频深度拆解专栏（Official YouTube Video Series）**
