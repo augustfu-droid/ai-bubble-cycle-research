@@ -1,12 +1,14 @@
 # AI Cycles and the Bubble: Main Research Report · V2.0
 
-Daduizhang · 2026-11-21
+Daduizhang · 2026-12-01
 
 ## Conclusion
 
-AI already has paying customers. This week, some companies still raised substantial capital, and parts of the supply chain generated substantial cash. I judge the build-out with two tests. **Will net customer receipts arrive in time to cover equipment, lease and debt payments? Over the same assets’ economic lives, will the cash they generate and realizable residual value repay the initial outlay?**
+AI already has paying customers. Some companies can still raise substantial capital, and parts of the supply chain can generate substantial cash. I judge the build-out with two tests. **Will net customer receipts arrive in time to cover equipment, lease and debt payments? Over the same assets’ economic lives, will the cash they generate and realizable residual value repay the initial outlay?**
 
-Anthropic closed its IPO and concurrent private placement. Gross proceeds attributable to the issuer across the two transactions were about **USD 117.58 billion**. Its prospectus separately sets out about **USD 70.7 billion** of expected contractual payments in the 12 months following September 30, 2026. The first figure records funding raised at two closings. The second is a forward schedule to compare with actual deliveries, settlement and customer receipts. [Closing announcement](https://www.anthropic.com/news/ipo-close) · [Final prospectus, pp. 178-181](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+**The December 1 question.** Dell booked slightly fewer new AI server orders than in the preceding quarter, yet ended with **USD 37.3 billion** more backlog. It checks the customer when accepting an order and again before production. Chapter 9 follows those checks through delivery, invoicing and collection. [Dell FY27 Q3 results](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm) · [Earnings call](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf)
+
+On November 20 Anthropic closed its IPO and concurrent private placement. Gross proceeds attributable to the issuer across the two transactions were about **USD 117.58 billion**. Its prospectus separately sets out about **USD 70.7 billion** of expected contractual payments in the 12 months following September 30, 2026. The first figure records funding raised at two closings. The second is a forward schedule to compare with actual deliveries, settlement and customer receipts. [Closing announcement](https://www.anthropic.com/news/ipo-close) · [Final prospectus, pp. 178-181](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
 
 Delay amplifies risk when it shifts revenue back while interest or rent continues to accrue. Time can also help absorb prior investment. Suppliers may reschedule payments, customers may continue paying for older machines, and more demand may be funded from customer budgets. Some contracts already show how the dates can diverge. A broad cycle call still requires the divergence to appear in the realized cash flows of multiple participants.
 
@@ -20,7 +22,7 @@ Chapters 1 and 2 trace the new financial and contractual evidence. Chapters 9, 1
 
 ## Edition and evidence dates
 
-V2.0 builds directly on the October 31, 2026 V1.9 main report. The underlying research retains its original periods and evidence dates. The additions run through November 21, 2026 in Beijing. This week's market observations end at the November 20 regular U.S. close. Dated updates identify new checks, inherited evidence and illustrative calculations.
+V2.0 builds directly on the October 31, 2026 V1.9 main report. The underlying research retains its original periods and evidence dates. This revision uses disclosures available by early December 1, 2026 in Beijing. The November market section uses the November 20 regular U.S. close. Dated updates identify new checks, inherited evidence and illustrative calculations.
 
 Chapter 9 follows power delivery and service acceptance. Chapter 12 covers five-year asset recovery. Chapter 13 applies V1.9's regional framework to public cases in North America, Europe, South Korea and Japan. The English edition uses the chapters of the V1.9 English full report corresponding to the Chinese main report. Both editions now have thirteen chapters. Chapter 11 identifies the distinct dates of the V1.9.1 and V1.9.2 records.
 
@@ -402,6 +404,8 @@ Approximately USD 186.2 billion within the aggregate concerns arrangements carry
 NVIDIA's support for SB Energy illustrates a different category. The Ohio campus plans approximately 8.0 GW of IT capacity. The initial residual-value guarantee covers nine buildings representing approximately 4.25 GW. It becomes effective building by building as completion and service-readiness conditions are met, with the first phase expected in NVIDIA FY2029. Maximum aggregate initial exposure is USD 105.0 billion, building up as phases become effective and declining as OpenAI pays rent over the 20-year lease term. NVIDIA said no payments had been made under its guarantee as of the November disclosure. This is contingent exposure tied to delivery and rent, not USD 105.0 billion already paid, already lost or newly due in 2026. [NVIDIA guarantee disclosure](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm), [SB Energy prospectus](https://www.sec.gov/Archives/edgar/data/2133037/000162828026062846/sbenergy-sx1a2.htm)
 
 On November 20, Apollo and Goldman Sachs announced pricing of approximately USD 44.0 billion of senior and subordinated notes for GPUs and related equipment intended for SpaceX. The related leasing program was expected to start when equipment is delivered in the first half of 2027. This announcement establishes pricing, not completion of every subsequent step. Closing, equipment delivery, lease commencement, site readiness and end-customer collections each need their own evidence. The transaction demonstrates a financing route remains available. It does not establish an operating return on the equipment. [Apollo and Goldman Sachs announcement](https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion)
+
+December 1 update. Anthropic's November 25 filing confirms that the placement of 313,253,007 Class N shares closed on November 20, with gross proceeds of approximately **USD 26.0 billion**. Check the next operating and contractual-payment disclosures for updated customer receipts and supplier payments. [Anthropic November 25 filing](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm)
 
 > Observations through 31 October 2026, Beijing time. Unless otherwise stated, amounts are USD billions; GW means gigawatts. Announcements, signing, actual investment, delivery and revenue recognition are recorded separately. Facilities, guarantees and construction plans lacking execution evidence retain their original status.
 
@@ -2496,6 +2500,24 @@ If equipment payments, drawdowns and lease commencement can instead move with ac
 
 A usable record links each project to its equipment batch, responsible legal entity and customer. It records the original and revised electricity, acceptance, rent, billing and collection dates. Cash already spent. Future enforceable payments. Available financing and draw conditions. And the allocation of delay costs. A project delay becomes evidence of broader financial transmission only when those changes can be connected to another party's unpaid receivable, amended funding terms, guarantee call or operating reduction. Multiple announcements of the same capacity cannot supply multiple independent observations.
 
+<a id="dec-1-dell-orders" name="dec-1-dell-orders"></a>
+
+### December 1 update · What Dell checks before it builds a booked order
+
+On November 24, Dell reported FY27 third-quarter results for the period ended October 30. New AI server orders moved from **USD 60.9 billion** in the preceding quarter to **USD 60.2 billion**, down about **1.1%**. Period-end backlog rose from **USD 95.0 billion** to **USD 132.3 billion**, an increase of **USD 37.3 billion**, or about **39.3%**. Recognized AI server revenue rose from **USD 16.4 billion** to about **USD 22.0 billion**. Bookings and revenue are flows during a quarter. Backlog is a stock measured on a reporting date. [Dell FY27 Q2 results](https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results) · [Dell FY27 Q3 results](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm) · [Dell earnings call](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf)
+
+A quick check reads 95.0 plus 60.2 minus 22.0, or USD 133.2 billion, USD 0.9 billion above the reported backlog. That shortcut uses recognized revenue as if it were the amount removed from the order book. The public materials do not show a full reconciliation between those measures. The gap is an item to reconcile against eventual order changes, delivery and accounting records. [Dell FY27 Q2 results](https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results) · [Dell FY27 Q3 earnings call](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf)
+
+The second credit check is revealing. Dell says it conducts due diligence when it accepts a purchase order and again before production. It reviews the customer's financial capacity and end-user contracts, as well as access to capital, land and power. Dell Financial Services selectively provides short-term financing to bridge some customers from the order to cluster go-live. Follow the customer contract, invoice and cash receipt to tell when an order has produced cash for the seller. Dell's annual report identifies delayed or cancelled orders and extended payment terms as risks. [Dell FY27 Q3 results](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm) · [Earnings call](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf) · [Dell annual report](https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000008/dell-20260130.htm)
+
+Consolidated operating cash flow was **USD 4.459 billion** for the quarter. Dell's reconciliation subtracts **USD 0.985 billion** of cash capital expenditure and capitalized software, net of proceeds, to give **USD 3.474 billion** of free cash flow. It then adjusts for **USD 0.661 billion** of financing receivables and **USD 0.153 billion** of equipment under operating leases to reach **USD 4.288 billion** of adjusted free cash flow. Cash receipts for a specific batch of AI servers require project-level evidence. [Dell FY27 Q3 financial tables](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/financial_tables/Q3_FY27_Financial_Tables.pdf)
+
+On November 23, HPE reported its FY26 fourth quarter ended October 31. In HPE's own AI systems measure, quarterly orders were **USD 4.5 billion** and revenue was **USD 2.5 billion**. Matching the new orders to recognized revenue would require delivery records for each batch. HPE's AI systems and Dell's AI servers follow their respective company definitions. [HPE FY26 Q4 results](https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html) · [HPE earnings call](https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-transcript.pdf)
+
+Operating conditions can change after equipment is delivered. On November 30 NVIDIA said it would require neocloud providers outside the United States to use Fleet Intelligence to verify product identity and location. It also said it would continue with post-delivery checks. The company reported coverage of over **100,000** data center GPUs already in the field. That is the reported use at the time of the announcement. The requirement is a rollout the company announced. Those conditions can be recorded alongside power, acceptance and billing milestones for the relevant projects. [NVIDIA November 30 announcement](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)
+
+AI server revenue has risen. The test now moves to the dates that a specific batch clears production checks, can be billed and turns financing receivables into collected cash. Stable bookings and faster receipts can help absorb the order queue. If acceptance and payment repeatedly move back, trace who supplies the cash in the interim and whether the pressure reaches other entities.
+
 ## Chapter 10: Company Divergence - Operating Resilience Does Not Mean Valuation Safety
 
 ### November 21: cash survival, capital recovery and value creation have different thresholds
@@ -2609,7 +2631,7 @@ The Nasdaq Composite fell from 25,136.27 on November 13 to 22,617.73 on November
 
 The strongest counterevidence to an immediate industry-wide financing collapse is concrete: Anthropic's financing closed. NVIDIA reported strong operating and free cash flow. And Microsoft's existing FY27Q1 record shows USD 58.0 billion of operating cash against approximately USD 39.367 billion of cash property-and-equipment purchases. None proves that all new AI assets will earn an adequate return. Together, they require a more discriminating conclusion than a simultaneous collapse in industry demand and funding. Microsoft reported group capital expenditure of USD 45.2 billion including USD 7.4 billion of finance leases. Cash purchases of property and equipment are the separate cash-flow measure. [Microsoft FY27Q1 financial statements](https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/), [Microsoft capital-spending discussion](https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1)
 
-On November 12 NVIDIA disclosed that its board had accepted Jensen Huang's resignation on November 11. Colette Kress was appointed interim CEO and continued as CFO. Shipment performance, supplier terms and documented credit support are the operating measures to follow after the change. [NVIDIA Form 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)
+On November 11 NVIDIA's board accepted Jensen Huang's resignation and appointed Colette Kress interim CEO. The filing published on November 23 records the board reinstating Huang as president, CEO and director on **November 22**. Kress continued as CFO. Shipment performance, supplier terms and documented credit support are operating measures to follow after the change. [NVIDIA November 12 filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) · [NVIDIA November 23 filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)
 
 The historical forecast record has three dates. **V1.9, dated October 31, concluded that operating growth persisted while capital-recovery pressure differed across companies. The main risk window below was re-registered on November 1 in V1.9.1, using evidence through October 31. V1.9.2 subsequently organized the nine core judgments and the technology-versus-recovery matrix.** They are adopted here as subsequent recorded judgments, not presented as verbatim components of the October 31 main report.
 
@@ -2870,7 +2892,7 @@ Follow the next round of disclosures for three conditions. **Delivery.** If proj
 
 ## Reference index
 
-This edition contains 306 references after exact-URL deduplication. The links beside the relevant passages are retained, and full URLs are listed below in order of first citation for use in print. Titles use the checked company, reporting period and document type, or the source shorthand used in the text; they are not invariably official titles. The period, verification limits and access restrictions stated in the relevant passages govern. This list does not mean that every historical source was obtained anew during this research round.
+This edition contains 316 references after exact-URL deduplication. The links beside the relevant passages are retained, and full URLs are listed below in order of first citation for use in print. Titles use the checked company, reporting period and document type, or the source shorthand used in the text; they are not invariably official titles. The period, verification limits and access restrictions stated in the relevant passages govern. This list does not mean that every historical source was obtained anew during this research round.
 
 1. [NVIDIA FY27Q3 results](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027) | nvidianews.nvidia.com
 
@@ -2996,7 +3018,7 @@ This edition contains 306 references after exact-URL deduplication. The links be
 
     <span class="ref-url">https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf</span>
 
-32. [Company quarterly earnings, HPC Hosting Update](https://www.globenewswire.com/news-release/2026/10/07/3376854/0/en/applied-digital-reports-fiscal-first-quarter-2027-results.html) | www.globenewswire.com  News-distribution or republication platform; not an additional independent item of operating evidence. 
+32. [Company quarterly earnings, HPC Hosting Update](https://www.globenewswire.com/news-release/2026/10/07/3376854/0/en/applied-digital-reports-fiscal-first-quarter-2027-results.html) | www.globenewswire.com  News-distribution or republication platform; not an additional independent item of operating evidence.
 
     <span class="ref-url">https://www.globenewswire.com/news-release/2026/10/07/3376854/0/en/applied-digital-reports-fiscal-first-quarter-2027-results.html</span>
 
@@ -3124,975 +3146,1015 @@ This edition contains 306 references after exact-URL deduplication. The links be
 
     <span class="ref-url">https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion</span>
 
-64. [NVIDIA related 8/17 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm) | www.sec.gov
+64. [Anthropic November 25 filing](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) | www.sec.gov
+
+    <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm</span>
+
+65. [NVIDIA related 8/17 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm</span>
 
-65. [Amazon Q2 10-Q, historical contracts and investment](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm) | www.sec.gov
+66. [Amazon Q2 10-Q, historical contracts and investment](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm</span>
 
-66. [CoreWeave 1/23 transaction 8-K](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000044/crwv-20260123.htm) | www.sec.gov
+67. [CoreWeave 1/23 transaction 8-K](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000044/crwv-20260123.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1769628/000176962826000044/crwv-20260123.htm</span>
 
-67. [NVIDIA 1/26 announcement](https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories) | nvidianews.nvidia.com
+68. [NVIDIA 1/26 announcement](https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories) | nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories</span>
 
-68. [AMD Q2 10-Q](https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm) | www.sec.gov
+69. [AMD Q2 10-Q](https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm</span>
 
-69. [Broadcom FY26Q3 10-Q, Note 10 and MD&A](https://investors.broadcom.com/static-files/96641754-401f-4090-a4ab-210728c83a28) | investors.broadcom.com
+70. [Broadcom FY26Q3 10-Q, Note 10 and MD&A](https://investors.broadcom.com/static-files/96641754-401f-4090-a4ab-210728c83a28) | investors.broadcom.com
 
     <span class="ref-url">https://investors.broadcom.com/static-files/96641754-401f-4090-a4ab-210728c83a28</span>
 
-70. [Meta project announcement](https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/) | about.fb.com
+71. [Meta project announcement](https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/) | about.fb.com
 
     <span class="ref-url">https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/</span>
 
-71. [NVIDIA and six institutions joint 8/10 announcement](https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital) | nvidianews.nvidia.com
+72. [NVIDIA and six institutions joint 8/10 announcement](https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital) | nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital</span>
 
-72. [SoftBank execution announcement](https://group.softbank/en/news/press/20261001) | group.softbank
+73. [SoftBank execution announcement](https://group.softbank/en/news/press/20261001) | group.softbank
 
     <span class="ref-url">https://group.softbank/en/news/press/20261001</span>
 
-73. [CoreWeave August 10 loan announcement](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-2-6-Billion-Loan-Facility-Expanding-Financing-Flexibility-for-AI-Infrastructure/default.aspx) | investors.coreweave.com
+74. [CoreWeave August 10 loan announcement](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-2-6-Billion-Loan-Facility-Expanding-Financing-Flexibility-for-AI-Infrastructure/default.aspx) | investors.coreweave.com
 
     <span class="ref-url">https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-2-6-Billion-Loan-Facility-Expanding-Financing-Flexibility-for-AI-Infrastructure/default.aspx</span>
 
-74. [CoreWeave Q2 10-Q, debt and subsequent events](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm) | www.sec.gov
+75. [CoreWeave Q2 10-Q, debt and subsequent events](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm</span>
 
-75. [CoreWeave 17 September announcement](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx) | investors.coreweave.com
+76. [CoreWeave 17 September announcement](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx) | investors.coreweave.com
 
     <span class="ref-url">https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx</span>
 
-76. [CoreWeave India project announcement](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Enters-India-Expanding-AI-Cloud-Platform-With-AdaniConneX/default.aspx) | investors.coreweave.com
+77. [CoreWeave India project announcement](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Enters-India-Expanding-AI-Cloud-Platform-With-AdaniConneX/default.aspx) | investors.coreweave.com
 
     <span class="ref-url">https://investors.coreweave.com/news/news-details/2026/CoreWeave-Enters-India-Expanding-AI-Cloud-Platform-With-AdaniConneX/default.aspx</span>
 
-77. [Oracle/STACK flood statement](https://www.oracle.com/news/announcement/project-jupiter-statement-on-southern-new-mexico-floods-2026-09-30/) | www.oracle.com
+78. [Oracle/STACK flood statement](https://www.oracle.com/news/announcement/project-jupiter-statement-on-southern-new-mexico-floods-2026-09-30/) | www.oracle.com
 
     <span class="ref-url">https://www.oracle.com/news/announcement/project-jupiter-statement-on-southern-new-mexico-floods-2026-09-30/</span>
 
-78. [Oracle construction and payment update](https://www.oracle.com/news/announcement/project-jupiter-advances-new-mexico-workforce-growth-and-awards-nearly-1-billion-in-contracts-to-local-businesses-2026-10-23/) | www.oracle.com
+79. [Oracle construction and payment update](https://www.oracle.com/news/announcement/project-jupiter-advances-new-mexico-workforce-growth-and-awards-nearly-1-billion-in-contracts-to-local-businesses-2026-10-23/) | www.oracle.com
 
     <span class="ref-url">https://www.oracle.com/news/announcement/project-jupiter-advances-new-mexico-workforce-growth-and-awards-nearly-1-billion-in-contracts-to-local-businesses-2026-10-23/</span>
 
-79. [Microgrid design and permit status](https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/) | www.oracle.com
+80. [Microgrid design and permit status](https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/) | www.oracle.com
 
     <span class="ref-url">https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/</span>
 
-80. [Meta warrant 8-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm) | www.sec.gov
+81. [Meta warrant 8-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm</span>
 
-81. [AMD 2025Q3 10-Q, note 15](https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000166/amd-20250927.htm) | ir.amd.com
+82. [AMD 2025Q3 10-Q, note 15](https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000166/amd-20250927.htm) | ir.amd.com
 
     <span class="ref-url">https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000166/amd-20250927.htm</span>
 
-82. [SEC 8-K, Item 1.01](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm) | www.sec.gov
+83. [SEC 8-K, Item 1.01](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm</span>
 
-83. [Filing acceptance time](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/0001193125-26-401048-index.htm) | www.sec.gov
+84. [Filing acceptance time](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/0001193125-26-401048-index.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/0001193125-26-401048-index.htm</span>
 
-84. [Akamai announcement](https://www.akamai.com/newsroom/press-release/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand) | www.akamai.com
+85. [Akamai announcement](https://www.akamai.com/newsroom/press-release/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand) | www.akamai.com
 
     <span class="ref-url">https://www.akamai.com/newsroom/press-release/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand</span>
 
-85. [Exhibit 10.1 guarantee](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda2027q2ex101.htm) | www.sec.gov
+86. [Exhibit 10.1 guarantee](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda2027q2ex101.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda2027q2ex101.htm</span>
 
-86. [SEC release 2004-148](https://www.sec.gov/newsroom/press-releases/2004-148-sec-charges-qwest-communications-international-inc-multi-faceted-accounting-financial-reporting) | www.sec.gov
+87. [SEC release 2004-148](https://www.sec.gov/newsroom/press-releases/2004-148-sec-charges-qwest-communications-international-inc-multi-faceted-accounting-financial-reporting) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/newsroom/press-releases/2004-148-sec-charges-qwest-communications-international-inc-multi-faceted-accounting-financial-reporting</span>
 
-87. [SEC complaint, pages 24 - 25, paragraphs 89 - 95](https://www.sec.gov/litigation/complaints/comp18936.pdf) | www.sec.gov
+88. [SEC complaint, pages 24 - 25, paragraphs 89 - 95](https://www.sec.gov/litigation/complaints/comp18936.pdf) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/litigation/complaints/comp18936.pdf</span>
 
-88. [Anthropic: company announcement of its public S-1 filing](https://www.anthropic.com/news/s1-sec) | www.anthropic.com  2026-10-26. Offering status follows the original announcement and filing.
+89. [Anthropic: company announcement of its public S-1 filing](https://www.anthropic.com/news/s1-sec) | www.anthropic.com  2026-10-26. Offering status follows the original announcement and filing.
 
     <span class="ref-url">https://www.anthropic.com/news/s1-sec</span>
 
-89. [Anthropic May Series H announcement](https://www.anthropic.com/news/series-h) | www.anthropic.com
+90. [Anthropic May Series H announcement](https://www.anthropic.com/news/series-h) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/series-h</span>
 
-90. [Anthropic PBC: public Form S-1 registration statement](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) | www.sec.gov  2026-10-26. Includes unaudited interim financial statements. A filing is not the effectiveness, pricing or closing of an offering.
+91. [Anthropic PBC: public Form S-1 registration statement](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) | www.sec.gov  2026-10-26. Includes unaudited interim financial statements. A filing is not the effectiveness, pricing or closing of an offering.
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm</span>
 
-91. [6/1 initial plan](https://www.sec.gov/Archives/edgar/data/1652044/000119312526251733/d160205dfwp.htm) | www.sec.gov
+92. [6/1 initial plan](https://www.sec.gov/Archives/edgar/data/1652044/000119312526251733/d160205dfwp.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1652044/000119312526251733/d160205dfwp.htm</span>
 
-92. [Alphabet Q2 10-Q, cash-flow statement and equity note](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm) | www.sec.gov
+93. [Alphabet Q2 10-Q, cash-flow statement and equity note](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm</span>
 
-93. [ATM supplement](https://www.sec.gov/Archives/edgar/data/1652044/000119312526336853/d140593d424b5.htm) | www.sec.gov
+94. [ATM supplement](https://www.sec.gov/Archives/edgar/data/1652044/000119312526336853/d140593d424b5.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1652044/000119312526336853/d140593d424b5.htm</span>
 
-94. [Q3 10-Q, balance sheet and investment note](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm) | www.sec.gov
+95. [Q3 10-Q, balance sheet and investment note](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm</span>
 
-95. [November 10 amended prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm) | www.sec.gov
+96. [November 10 amended prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm</span>
 
-96. [OpenAI August advertising announcement](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/) | openai.com
+97. [OpenAI August advertising announcement](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/) | openai.com
 
     <span class="ref-url">https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/</span>
 
-97. [OpenAI advertising and measurement update](https://openai.com/index/new-chatgpt-ads-format-and-measurement/) | openai.com
+98. [OpenAI advertising and measurement update](https://openai.com/index/new-chatgpt-ads-format-and-measurement/) | openai.com
 
     <span class="ref-url">https://openai.com/index/new-chatgpt-ads-format-and-measurement/</span>
 
-98. [ChatGPT advertising-system explanation](https://openai.com/index/building-chatgpt-ad-stack/) | openai.com
+99. [ChatGPT advertising-system explanation](https://openai.com/index/building-chatgpt-ad-stack/) | openai.com
 
     <span class="ref-url">https://openai.com/index/building-chatgpt-ad-stack/</span>
 
-99. [OpenAI March announcement](https://openai.com/index/accelerating-the-next-phase-ai/) | openai.com
+100. [OpenAI March announcement](https://openai.com/index/accelerating-the-next-phase-ai/) | openai.com
 
     <span class="ref-url">https://openai.com/index/accelerating-the-next-phase-ai/</span>
 
-100. [Anthropic April announcement](https://www.anthropic.com/news/anthropic-amazon-compute) | www.anthropic.com
+101. [Anthropic April announcement](https://www.anthropic.com/news/anthropic-amazon-compute) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/anthropic-amazon-compute</span>
 
-101. [Claude Code February disclosure](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation) | www.anthropic.com
+102. [Claude Code February disclosure](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation</span>
 
-102. [Microsoft official July earnings call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4) | www.microsoft.com
+103. [Microsoft official July earnings call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4) | www.microsoft.com
 
     <span class="ref-url">https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4</span>
 
-103. [SlashData original population research](https://www.slashdata.co/post/global-developer-population-trends-2025-how-many-developers-are-there) | www.slashdata.co
+104. [SlashData original population research](https://www.slashdata.co/post/global-developer-population-trends-2025-how-many-developers-are-there) | www.slashdata.co
 
     <span class="ref-url">https://www.slashdata.co/post/global-developer-population-trends-2025-how-many-developers-are-there</span>
 
-104. [Population definitions page](https://www.slashdata.co/research/developer-population) | www.slashdata.co
+105. [Population definitions page](https://www.slashdata.co/research/developer-population) | www.slashdata.co
 
     <span class="ref-url">https://www.slashdata.co/research/developer-population</span>
 
-105. [GitHub billing-plan announcement](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/) | github.blog
+106. [GitHub billing-plan announcement](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/) | github.blog
 
     <span class="ref-url">https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/</span>
 
-106. [GitHub billing-launch explanation](https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/) | github.blog
+107. [GitHub billing-launch explanation](https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/) | github.blog
 
     <span class="ref-url">https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/</span>
 
-107. [Cursor original financing announcement](https://cursor.com/blog/series-d) | cursor.com
+108. [Cursor original financing announcement](https://cursor.com/blog/series-d) | cursor.com
 
     <span class="ref-url">https://cursor.com/blog/series-d</span>
 
-108. [acquisition completion announcement](https://cursor.com/blog/joining-spacex) | cursor.com
+109. [acquisition completion announcement](https://cursor.com/blog/joining-spacex) | cursor.com
 
     <span class="ref-url">https://cursor.com/blog/joining-spacex</span>
 
-109. [Current pricing](https://cursor.com/pricing) | cursor.com
+110. [Current pricing](https://cursor.com/pricing) | cursor.com
 
     <span class="ref-url">https://cursor.com/pricing</span>
 
-110. [Microsoft July earnings call](https://www.microsoft.com/en-us/Investor/events/fy-2026/earnings-fy-2026-q4) | www.microsoft.com
+111. [Microsoft July earnings call](https://www.microsoft.com/en-us/Investor/events/fy-2026/earnings-fy-2026-q4) | www.microsoft.com
 
     <span class="ref-url">https://www.microsoft.com/en-us/Investor/events/fy-2026/earnings-fy-2026-q4</span>
 
-111. [Original financing and target announcement](https://replit.com/blog/replit-raises-400-million-dollars) | replit.com
+112. [Original financing and target announcement](https://replit.com/blog/replit-raises-400-million-dollars) | replit.com
 
     <span class="ref-url">https://replit.com/blog/replit-raises-400-million-dollars</span>
 
-112. [Original Management Science study](https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535) | pubsonline.informs.org
+113. [Original Management Science study](https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535) | pubsonline.informs.org
 
     <span class="ref-url">https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535</span>
 
-113. [METR developer experiment](https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf) | metr.org
+114. [METR developer experiment](https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf) | metr.org
 
     <span class="ref-url">https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf</span>
 
-114. [follow-up methodology explanation](https://metr.org/blog/2026-02-24-uplift-update/) | metr.org
+115. [follow-up methodology explanation](https://metr.org/blog/2026-02-24-uplift-update/) | metr.org
 
     <span class="ref-url">https://metr.org/blog/2026-02-24-uplift-update/</span>
 
-115. [Chen-Stratton authors' revised draft](https://fion.ac/jellyfish.pdf) | fion.ac
+116. [Chen-Stratton authors' revised draft](https://fion.ac/jellyfish.pdf) | fion.ac
 
     <span class="ref-url">https://fion.ac/jellyfish.pdf</span>
 
-116. [Stanford original paper, August 2026 version](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf) | digitaleconomy.stanford.edu
+117. [Stanford original paper, August 2026 version](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf) | digitaleconomy.stanford.edu
 
     <span class="ref-url">https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf</span>
 
-117. [Salesforce FY27Q2 earnings](https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/) | www.salesforce.com
+118. [Salesforce FY27Q2 earnings](https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/) | www.salesforce.com
 
     <span class="ref-url">https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/</span>
 
-118. [OpenAI - ServiceNow announcement and availability](https://openai.com/index/openai-servicenow-partnership-expansion/) | openai.com
+119. [OpenAI - ServiceNow announcement and availability](https://openai.com/index/openai-servicenow-partnership-expansion/) | openai.com
 
     <span class="ref-url">https://openai.com/index/openai-servicenow-partnership-expansion/</span>
 
-119. [Harvey July announcement](https://www.harvey.ai/blog/harvey-announces-strategic-investment-from-goldman-sachs-and-jp-morgan) | www.harvey.ai
+120. [Harvey July announcement](https://www.harvey.ai/blog/harvey-announces-strategic-investment-from-goldman-sachs-and-jp-morgan) | www.harvey.ai
 
     <span class="ref-url">https://www.harvey.ai/blog/harvey-announces-strategic-investment-from-goldman-sachs-and-jp-morgan</span>
 
-120. [September announcement](https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence) | www.harvey.ai
+121. [September announcement](https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence) | www.harvey.ai
 
     <span class="ref-url">https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence</span>
 
-121. [AlphaSense original release, growth section](https://www.alpha-sense.com/press/alphasense-named-the-only-leader-in-market-and-competitive-intelligence-platforms/) | www.alpha-sense.com
+122. [AlphaSense original release, growth section](https://www.alpha-sense.com/press/alphasense-named-the-only-leader-in-market-and-competitive-intelligence-platforms/) | www.alpha-sense.com
 
     <span class="ref-url">https://www.alpha-sense.com/press/alphasense-named-the-only-leader-in-market-and-competitive-intelligence-platforms/</span>
 
-122. [October banking disclosure](https://www.alpha-sense.com/press/alphasense-adds-over-10000-investment-banking-users-in-most-recent-quarter/) | www.alpha-sense.com
+123. [October banking disclosure](https://www.alpha-sense.com/press/alphasense-adds-over-10000-investment-banking-users-in-most-recent-quarter/) | www.alpha-sense.com
 
     <span class="ref-url">https://www.alpha-sense.com/press/alphasense-adds-over-10000-investment-banking-users-in-most-recent-quarter/</span>
 
-123. [ElevenLabs: USD 500 million ARR and new-investor announcement](https://elevenlabs.io/blog/500m-arr-and-new-investors) | elevenlabs.io  Announced 2026-05-05; the page later showed an 8/31 update. The data used in the report still refers to the first four months.
+124. [ElevenLabs: USD 500 million ARR and new-investor announcement](https://elevenlabs.io/blog/500m-arr-and-new-investors) | elevenlabs.io  Announced 2026-05-05; the page later showed an 8/31 update. The data used in the report still refers to the first four months.
 
     <span class="ref-url">https://elevenlabs.io/blog/500m-arr-and-new-investors</span>
 
-124. [ElevenLabs September announcement](https://elevenlabs.io/blog/tender-22bn) | elevenlabs.io
+125. [ElevenLabs September announcement](https://elevenlabs.io/blog/tender-22bn) | elevenlabs.io
 
     <span class="ref-url">https://elevenlabs.io/blog/tender-22bn</span>
 
-125. [H3 official prices for output and additional items](https://platform.minimax.io/docs/pricing/overview) | platform.minimax.io
+126. [H3 official prices for output and additional items](https://platform.minimax.io/docs/pricing/overview) | platform.minimax.io
 
     <span class="ref-url">https://platform.minimax.io/docs/pricing/overview</span>
 
-126. [Duolingo Q2 10-Q, pages 24-27 and cash flow statement](https://www.sec.gov/Archives/edgar/data/1562088/000162828026053603/duol-20260630.htm) | www.sec.gov
+127. [Duolingo Q2 10-Q, pages 24-27 and cash flow statement](https://www.sec.gov/Archives/edgar/data/1562088/000162828026053603/duol-20260630.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1562088/000162828026053603/duol-20260630.htm</span>
 
-127. [Tempus Q2 results, pages 1-2](https://investors.tempus.com/files/doc_news/2026/07/Tempus-Reports-Second-Quarter-2026-Results.pdf) | investors.tempus.com
+128. [Tempus Q2 results, pages 1-2](https://investors.tempus.com/files/doc_news/2026/07/Tempus-Reports-Second-Quarter-2026-Results.pdf) | investors.tempus.com
 
     <span class="ref-url">https://investors.tempus.com/files/doc_news/2026/07/Tempus-Reports-Second-Quarter-2026-Results.pdf</span>
 
-128. [Pony.ai Q2 earnings](https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-second-quarter-2026-financial-results-total) | ir.pony.ai
+129. [Pony.ai Q2 earnings](https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-second-quarter-2026-financial-results-total) | ir.pony.ai
 
     <span class="ref-url">https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-second-quarter-2026-financial-results-total</span>
 
-129. [Drug-development progress and stage qualifications](https://www.anthropic.com/research/early-progress-drug-development) | www.anthropic.com
+130. [Drug-development progress and stage qualifications](https://www.anthropic.com/research/early-progress-drug-development) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/research/early-progress-drug-development</span>
 
-130. [Science program and free credits](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions) | www.anthropic.com
+131. [Science program and free credits](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions</span>
 
-131. [30 October Rosalind release record](https://developers.openai.com/api/docs/changelog) | developers.openai.com
+132. [30 October Rosalind release record](https://developers.openai.com/api/docs/changelog) | developers.openai.com
 
     <span class="ref-url">https://developers.openai.com/api/docs/changelog</span>
 
-132. [OpenAI standard API pricing, short-context tier](https://developers.openai.com/api/docs/pricing) | developers.openai.com
+133. [OpenAI standard API pricing, short-context tier](https://developers.openai.com/api/docs/pricing) | developers.openai.com
 
     <span class="ref-url">https://developers.openai.com/api/docs/pricing</span>
 
-133. [Access and permitted uses](https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research) | help.openai.com
+134. [Access and permitted uses](https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research) | help.openai.com
 
     <span class="ref-url">https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research</span>
 
-134. [Government discounts and no minimum spend](https://www.anthropic.com/news/expanding-partnership-gsa) | www.anthropic.com
+135. [Government discounts and no minimum spend](https://www.anthropic.com/news/expanding-partnership-gsa) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/expanding-partnership-gsa</span>
 
-135. [Character.ai official announcement and FAQ](https://blog.character.ai/an-update-on-character-ai/) | blog.character.ai
+136. [Character.ai official announcement and FAQ](https://blog.character.ai/an-update-on-character-ai/) | blog.character.ai
 
     <span class="ref-url">https://blog.character.ai/an-update-on-character-ai/</span>
 
-136. [Court Doc 18, pages 4 - 5, 11 - 12](https://cases.stretto.com/public/x936/14939/PLEADINGS/1493910132680000000119.pdf) | cases.stretto.com
+137. [Court Doc 18, pages 4 - 5, 11 - 12](https://cases.stretto.com/public/x936/14939/PLEADINGS/1493910132680000000119.pdf) | cases.stretto.com
 
     <span class="ref-url">https://cases.stretto.com/public/x936/14939/PLEADINGS/1493910132680000000119.pdf</span>
 
-137. [Baidu Q2 results, operating metrics and footnote 2](https://www.sec.gov/Archives/edgar/data/1329099/000119312526355431/d112854dex991.htm) | www.sec.gov
+138. [Baidu Q2 results, operating metrics and footnote 2](https://www.sec.gov/Archives/edgar/data/1329099/000119312526355431/d112854dex991.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1329099/000119312526355431/d112854dex991.htm</span>
 
-138. [Alibaba June-quarter report, pages 2 and 6-9](https://data.alibabagroup.com/ecms-files/1532295521/fa5d65fc-9b3e-4e82-a8fc-4ce1c3e2c407/Alibaba%20Group%20Announces%20June%20Quarter%202026%20Results.pdf) | data.alibabagroup.com
+139. [Alibaba June-quarter report, pages 2 and 6-9](https://data.alibabagroup.com/ecms-files/1532295521/fa5d65fc-9b3e-4e82-a8fc-4ce1c3e2c407/Alibaba%20Group%20Announces%20June%20Quarter%202026%20Results.pdf) | data.alibabagroup.com
 
     <span class="ref-url">https://data.alibabagroup.com/ecms-files/1532295521/fa5d65fc-9b3e-4e82-a8fc-4ce1c3e2c407/Alibaba%20Group%20Announces%20June%20Quarter%202026%20Results.pdf</span>
 
-139. [Anthropic evaluation table and safeguard explanation](https://www.anthropic.com/claude-fable-and-mythos-5-1) | www.anthropic.com
+140. [Anthropic evaluation table and safeguard explanation](https://www.anthropic.com/claude-fable-and-mythos-5-1) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/claude-fable-and-mythos-5-1</span>
 
-140. [Opus 5.5 release/pricing](https://www.anthropic.com/claude-opus-5-5) | www.anthropic.com
+141. [Opus 5.5 release/pricing](https://www.anthropic.com/claude-opus-5-5) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/claude-opus-5-5</span>
 
-141. [Sonnet 5.5 release](https://www.anthropic.com/claude-sonnet-5-5) | www.anthropic.com
+142. [Sonnet 5.5 release](https://www.anthropic.com/claude-sonnet-5-5) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/claude-sonnet-5-5</span>
 
-142. [Haiku 5.5 positioning and test conditions](https://www.anthropic.com/claude-haiku-5-5) | www.anthropic.com
+143. [Haiku 5.5 positioning and test conditions](https://www.anthropic.com/claude-haiku-5-5) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/claude-haiku-5-5</span>
 
-143. [Official pricing/tiers](https://platform.claude.com/docs/en/about-claude/pricing) | platform.claude.com
+144. [Official pricing/tiers](https://platform.claude.com/docs/en/about-claude/pricing) | platform.claude.com
 
     <span class="ref-url">https://platform.claude.com/docs/en/about-claude/pricing</span>
 
-144. [Google deployment and safeguard explanation](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/) | blog.google
+145. [Google deployment and safeguard explanation](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/) | blog.google
 
     <span class="ref-url">https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/</span>
 
-145. [29 September GPT-6.1 Sol release](https://openai.com/index/introducing-gpt-6-1-sol/) | openai.com
+146. [29 September GPT-6.1 Sol release](https://openai.com/index/introducing-gpt-6-1-sol/) | openai.com
 
     <span class="ref-url">https://openai.com/index/introducing-gpt-6-1-sol/</span>
 
-146. [GPT-6.1 Terra release and test conditions](https://openai.com/index/introducing-gpt-6-1-terra/) | openai.com
+147. [GPT-6.1 Terra release and test conditions](https://openai.com/index/introducing-gpt-6-1-terra/) | openai.com
 
     <span class="ref-url">https://openai.com/index/introducing-gpt-6-1-terra/</span>
 
-147. [Gemini 4 Argon release/promotional footnote](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/) | blog.google
+148. [Gemini 4 Argon release/promotional footnote](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/) | blog.google
 
     <span class="ref-url">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/</span>
 
-148. [October 31 service-version observation](https://api-docs.deepseek.com/quick_start/pricing/) | api-docs.deepseek.com
+149. [October 31 service-version observation](https://api-docs.deepseek.com/quick_start/pricing/) | api-docs.deepseek.com
 
     <span class="ref-url">https://api-docs.deepseek.com/quick_start/pricing/</span>
 
-149. [Carbon release and restrictions](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) | blog.google
+150. [Carbon release and restrictions](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) | blog.google
 
     <span class="ref-url">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/</span>
 
-150. [Microsoft 25 September announcement, “Managing AI spend”](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) | blogs.microsoft.com
+151. [Microsoft 25 September announcement, “Managing AI spend”](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) | blogs.microsoft.com
 
     <span class="ref-url">https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/</span>
 
-151. [Credit rules/validity](https://developers.openai.com/api/docs/guides/chatgpt-api-credits) | developers.openai.com
+152. [Credit rules/validity](https://developers.openai.com/api/docs/guides/chatgpt-api-credits) | developers.openai.com
 
     <span class="ref-url">https://developers.openai.com/api/docs/guides/chatgpt-api-credits</span>
 
-152. [National Radio and Television Administration, Measures for the Development and Administration of Microdramas](https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html) | www.nrta.gov.cn
+153. [National Radio and Television Administration, Measures for the Development and Administration of Microdramas](https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html) | www.nrta.gov.cn
 
     <span class="ref-url">https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html</span>
 
-153. [QuestMobile report and original chart](https://www.questmobile.com.cn/research/report/2041710682848727041/) | www.questmobile.com.cn
+154. [QuestMobile report and original chart](https://www.questmobile.com.cn/research/report/2041710682848727041/) | www.questmobile.com.cn
 
     <span class="ref-url">https://www.questmobile.com.cn/research/report/2041710682848727041/</span>
 
-154. [association PDF, printed page 8](https://www.cnsa.cn/module/download/downfile.jsp?classid=0&filename=d2617fc1d3d742248c26765b0230b970.pdf) | www.cnsa.cn
+155. [association PDF, printed page 8](https://www.cnsa.cn/module/download/downfile.jsp?classid=0&filename=d2617fc1d3d742248c26765b0230b970.pdf) | www.cnsa.cn
 
     <span class="ref-url">https://www.cnsa.cn/module/download/downfile.jsp?classid=0&amp;filename=d2617fc1d3d742248c26765b0230b970.pdf</span>
 
-155. [Omdia official release](https://omdia.tech.informa.com/pr/2026/feb/microdramas-overtake-streamers-on-mobile-engagement-says-omdia) | omdia.tech.informa.com
+156. [Omdia official release](https://omdia.tech.informa.com/pr/2026/feb/microdramas-overtake-streamers-on-mobile-engagement-says-omdia) | omdia.tech.informa.com
 
     <span class="ref-url">https://omdia.tech.informa.com/pr/2026/feb/microdramas-overtake-streamers-on-mobile-engagement-says-omdia</span>
 
-156. [Sensor Tower report and methodology](https://sensortower.com/blog/state-of-short-drama-apps-2026-report) | sensortower.com
+157. [Sensor Tower report and methodology](https://sensortower.com/blog/state-of-short-drama-apps-2026-report) | sensortower.com
 
     <span class="ref-url">https://sensortower.com/blog/state-of-short-drama-apps-2026-report</span>
 
-157. [HOLYWATER report entry page](https://www.holywater.tech/report) | www.holywater.tech
+158. [HOLYWATER report entry page](https://www.holywater.tech/report) | www.holywater.tech
 
     <span class="ref-url">https://www.holywater.tech/report</span>
 
-158. [HOLYWATER and Owl & Co official release](https://www.globenewswire.com/fr/news-release/2026/07/23/3332522/0/en/holywater-tech-and-owl-co-publish-first-industry-report-on-the-vertical-series-audience.html) | www.globenewswire.com  News-distribution or republication platform; not an additional independent item of operating evidence. 
+159. [HOLYWATER and Owl & Co official release](https://www.globenewswire.com/fr/news-release/2026/07/23/3332522/0/en/holywater-tech-and-owl-co-publish-first-industry-report-on-the-vertical-series-audience.html) | www.globenewswire.com  News-distribution or republication platform; not an additional independent item of operating evidence.
 
     <span class="ref-url">https://www.globenewswire.com/fr/news-release/2026/07/23/3332522/0/en/holywater-tech-and-owl-co-publish-first-industry-report-on-the-vertical-series-audience.html</span>
 
-159. [Google Cloud's HOLYWATER case study](https://cloud.google.com/customers/holywater) | cloud.google.com
+160. [Google Cloud's HOLYWATER case study](https://cloud.google.com/customers/holywater) | cloud.google.com
 
     <span class="ref-url">https://cloud.google.com/customers/holywater</span>
 
-160. [Streaming Radar interview with HOLYWATER](https://www.streaming-radar.com/p/interview-with-illia-berestovskyi-holywater-tech) | www.streaming-radar.com
+161. [Streaming Radar interview with HOLYWATER](https://www.streaming-radar.com/p/interview-with-illia-berestovskyi-holywater-tech) | www.streaming-radar.com
 
     <span class="ref-url">https://www.streaming-radar.com/p/interview-with-illia-berestovskyi-holywater-tech</span>
 
-161. [Volcano model prices and per-second examples](https://docs.volcengine.com/docs/ark/model-pricing?lang=zh) | docs.volcengine.com
+162. [Volcano model prices and per-second examples](https://docs.volcengine.com/docs/ark/model-pricing?lang=zh) | docs.volcengine.com
 
     <span class="ref-url">https://docs.volcengine.com/docs/ark/model-pricing?lang=zh</span>
 
-162. [BytePlus official list prices](https://www.byteplus.com/en/) | www.byteplus.com
+163. [BytePlus official list prices](https://www.byteplus.com/en/) | www.byteplus.com
 
     <span class="ref-url">https://www.byteplus.com/en/</span>
 
-163. [Kling official procurement entry point](https://kling.ai/dev/pricing) | kling.ai
+164. [Kling official procurement entry point](https://kling.ai/dev/pricing) | kling.ai
 
     <span class="ref-url">https://kling.ai/dev/pricing</span>
 
-164. [Cloudflare's own channel prices](https://developers.cloudflare.com/ai/models/klingai/kling-v4/) | developers.cloudflare.com
+165. [Cloudflare's own channel prices](https://developers.cloudflare.com/ai/models/klingai/kling-v4/) | developers.cloudflare.com
 
     <span class="ref-url">https://developers.cloudflare.com/ai/models/klingai/kling-v4/</span>
 
-165. [Runway developer billing guide](https://docs.dev.runwayml.com/guides/pricing/) | docs.dev.runwayml.com
+166. [Runway developer billing guide](https://docs.dev.runwayml.com/guides/pricing/) | docs.dev.runwayml.com
 
     <span class="ref-url">https://docs.dev.runwayml.com/guides/pricing/</span>
 
-166. [Google Cloud current pricing](https://cloud.google.com/model-garden/pricing) | cloud.google.com
+167. [Google Cloud current pricing](https://cloud.google.com/model-garden/pricing) | cloud.google.com
 
     <span class="ref-url">https://cloud.google.com/model-garden/pricing</span>
 
-167. [Volcano package promotion](https://www.volcengine.com/activity/seedance25) | www.volcengine.com
+168. [Volcano package promotion](https://www.volcengine.com/activity/seedance25) | www.volcengine.com
 
     <span class="ref-url">https://www.volcengine.com/activity/seedance25</span>
 
-168. [promotion rules](https://docs.volcengine.com/docs/acitvity-rule/seedance-25?lang=zh) | docs.volcengine.com
+169. [promotion rules](https://docs.volcengine.com/docs/acitvity-rule/seedance-25?lang=zh) | docs.volcengine.com
 
     <span class="ref-url">https://docs.volcengine.com/docs/acitvity-rule/seedance-25?lang=zh</span>
 
-169. [MiniMax prospectus, printed pages 6 and 416](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf) | www1.hkexnews.hk
+170. [MiniMax prospectus, printed pages 6 and 416](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf) | www1.hkexnews.hk
 
     <span class="ref-url">https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf</span>
 
-170. [2025 audited annual results and 2024 comparatives](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030202838_c.pdf) | www.hkexnews.hk
+171. [2025 audited annual results and 2024 comparatives](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030202838_c.pdf) | www.hkexnews.hk
 
     <span class="ref-url">https://www.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030202838_c.pdf</span>
 
-171. [Interim results, geographic and funding discussion, pages 5 and 8](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf) | www1.hkexnews.hk
+172. [Interim results, geographic and funding discussion, pages 5 and 8](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf) | www1.hkexnews.hk
 
     <span class="ref-url">https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf</span>
 
-172. [company's original operating release](https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160) | www.minimax.io
+173. [company's original operating release](https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160) | www.minimax.io
 
     <span class="ref-url">https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160</span>
 
-173. [Google Cloud service-specific terms](https://cloud.google.com/terms/service-terms) | cloud.google.com
+174. [Google Cloud service-specific terms](https://cloud.google.com/terms/service-terms) | cloud.google.com
 
     <span class="ref-url">https://cloud.google.com/terms/service-terms</span>
 
-174. [H3 original license](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) | huggingface.co
+175. [H3 original license](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) | huggingface.co
 
     <span class="ref-url">https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE</span>
 
-175. [official additional-license application](https://platform.minimax.io/h3-license) | platform.minimax.io
+176. [official additional-license application](https://platform.minimax.io/h3-license) | platform.minimax.io
 
     <span class="ref-url">https://platform.minimax.io/h3-license</span>
 
-176. [US Copyright Office AI report page](https://www.copyright.gov/ai/) | www.copyright.gov
+177. [US Copyright Office AI report page](https://www.copyright.gov/ai/) | www.copyright.gov
 
     <span class="ref-url">https://www.copyright.gov/ai/</span>
 
-177. [Part 2 conclusions](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) | www.copyright.gov
+178. [Part 2 conclusions](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) | www.copyright.gov
 
     <span class="ref-url">https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf</span>
 
-178. [June official announcement](https://openai.com/index/codex-for-knowledge-work/) | openai.com
+179. [June official announcement](https://openai.com/index/codex-for-knowledge-work/) | openai.com
 
     <span class="ref-url">https://openai.com/index/codex-for-knowledge-work/</span>
 
-179. [October official release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | help.openai.com
+180. [October official release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | help.openai.com
 
     <span class="ref-url">https://help.openai.com/en/articles/6825453-chatgpt-release-notes</span>
 
-180. [Agent billing documentation](https://docs.replit.com/billing/ai-billing) | docs.replit.com
+181. [Agent billing documentation](https://docs.replit.com/billing/ai-billing) | docs.replit.com
 
     <span class="ref-url">https://docs.replit.com/billing/ai-billing</span>
 
-181. [Original NBER paper](https://www.ftc.gov/system/files/ftc_gov/pdf/musolffdemireryang.pdf) | www.ftc.gov
+182. [Original NBER paper](https://www.ftc.gov/system/files/ftc_gov/pdf/musolffdemireryang.pdf) | www.ftc.gov
 
     <span class="ref-url">https://www.ftc.gov/system/files/ftc_gov/pdf/musolffdemireryang.pdf</span>
 
-182. [METR maintainer-acceptance study and sample limitations](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/) | metr.org
+183. [METR maintainer-acceptance study and sample limitations](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/) | metr.org
 
     <span class="ref-url">https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/</span>
 
-183. [Epoch/METR original MirrorCode study](https://epoch.ai/publications/mirrorcode-preliminary-results) | epoch.ai
+184. [Epoch/METR original MirrorCode study](https://epoch.ai/publications/mirrorcode-preliminary-results) | epoch.ai
 
     <span class="ref-url">https://epoch.ai/publications/mirrorcode-preliminary-results</span>
 
-184. [BIS original research and author affiliations](https://www.bis.org/publications/working-paper-1208-generative-ai-and-labour-productivity-field-experiment-coding) | www.bis.org
+185. [BIS original research and author affiliations](https://www.bis.org/publications/working-paper-1208-generative-ai-and-labour-productivity-field-experiment-coding) | www.bis.org
 
     <span class="ref-url">https://www.bis.org/publications/working-paper-1208-generative-ai-and-labour-productivity-field-experiment-coding</span>
 
-185. [Original Federal Reserve paper](https://www.federalreserve.gov/econres/feds/files/2026018pap.pdf) | www.federalreserve.gov
+186. [Original Federal Reserve paper](https://www.federalreserve.gov/econres/feds/files/2026018pap.pdf) | www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/econres/feds/files/2026018pap.pdf</span>
 
-186. [Epoch original results](https://epoch.ai/publications/one-in-five-workers-delegate-work-to-ai) | epoch.ai
+187. [Epoch original results](https://epoch.ai/publications/one-in-five-workers-delegate-work-to-ai) | epoch.ai
 
     <span class="ref-url">https://epoch.ai/publications/one-in-five-workers-delegate-work-to-ai</span>
 
-187. [Ipsos sample description](https://www.ipsos.com/en-us/epoch-ai-ipsos-august-2026-poll) | www.ipsos.com
+188. [Ipsos sample description](https://www.ipsos.com/en-us/epoch-ai-ipsos-august-2026-poll) | www.ipsos.com
 
     <span class="ref-url">https://www.ipsos.com/en-us/epoch-ai-ipsos-august-2026-poll</span>
 
-188. [Block shareholder letter filed with the SEC](https://www.sec.gov/Archives/edgar/data/1512673/000119312526076557/d108590dex991.htm) | www.sec.gov
+189. [Block shareholder letter filed with the SEC](https://www.sec.gov/Archives/edgar/data/1512673/000119312526076557/d108590dex991.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1512673/000119312526076557/d108590dex991.htm</span>
 
-189. [Amazon CEO statement](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai) | www.aboutamazon.com
+190. [Amazon CEO statement](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai) | www.aboutamazon.com
 
     <span class="ref-url">https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai</span>
 
-190. [Amazon organizational-change announcement](https://www.aboutamazon.com/news/company-news/amazon-layoffs-corporate-jan-2026) | www.aboutamazon.com
+191. [Amazon organizational-change announcement](https://www.aboutamazon.com/news/company-news/amazon-layoffs-corporate-jan-2026) | www.aboutamazon.com
 
     <span class="ref-url">https://www.aboutamazon.com/news/company-news/amazon-layoffs-corporate-jan-2026</span>
 
-191. [Accenture 2026 annual report](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm) | www.sec.gov
+192. [Accenture 2026 annual report](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm</span>
 
-192. [Skill-formation research](https://www.anthropic.com/research/AI-assistance-coding-skills) | www.anthropic.com
+193. [Skill-formation research](https://www.anthropic.com/research/AI-assistance-coding-skills) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/research/AI-assistance-coding-skills</span>
 
-193. [BLS occupational wages](https://www.bls.gov/ooh/Computer-and-Information-Technology/software-developers.htm) | www.bls.gov
+194. [BLS occupational wages](https://www.bls.gov/ooh/Computer-and-Information-Technology/software-developers.htm) | www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/ooh/Computer-and-Information-Technology/software-developers.htm</span>
 
-194. [BLS employer costs](https://www.bls.gov/ecec/) | www.bls.gov
+195. [BLS employer costs](https://www.bls.gov/ecec/) | www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/ecec/</span>
 
-195. [National Bureau of Statistics original 2025 wage tables](https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html) | www.stats.gov.cn
+196. [National Bureau of Statistics original 2025 wage tables](https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html) | www.stats.gov.cn
 
     <span class="ref-url">https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html</span>
 
-196. [Customer-support study](https://academic.oup.com/qje/article/140/2/889/7990658) | academic.oup.com
+197. [Customer-support study](https://academic.oup.com/qje/article/140/2/889/7990658) | academic.oup.com
 
     <span class="ref-url">https://academic.oup.com/qje/article/140/2/889/7990658</span>
 
-197. [Microsoft 2026 annual report](https://www.microsoft.com/investor/reports/ar26/) | www.microsoft.com
+198. [Microsoft 2026 annual report](https://www.microsoft.com/investor/reports/ar26/) | www.microsoft.com
 
     <span class="ref-url">https://www.microsoft.com/investor/reports/ar26/</span>
 
-198. [Salesforce FY27Q2 results](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx) | investor.salesforce.com
+199. [Salesforce FY27Q2 results](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx) | investor.salesforce.com
 
     <span class="ref-url">https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx</span>
 
-199. [ServiceNow Q3 results](https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx) | investor.servicenow.com
+200. [ServiceNow Q3 results](https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx) | investor.servicenow.com
 
     <span class="ref-url">https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx</span>
 
-200. [company investor-relations calendar](https://investors.duolingo.com/) | investors.duolingo.com
+201. [company investor-relations calendar](https://investors.duolingo.com/) | investors.duolingo.com
 
     <span class="ref-url">https://investors.duolingo.com/</span>
 
-201. [Duolingo Q2 shareholder letter, pages 4 and 8-10](https://www.sec.gov/Archives/edgar/data/1562088/000162828026053299/q2fy26duolingo6-30x26share.htm) | www.sec.gov
+202. [Duolingo Q2 shareholder letter, pages 4 and 8-10](https://www.sec.gov/Archives/edgar/data/1562088/000162828026053299/q2fy26duolingo6-30x26share.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1562088/000162828026053299/q2fy26duolingo6-30x26share.htm</span>
 
-202. [Amazon manufacturing-facility announcement, 24 September](https://press.aboutamazon.com/job-creation-and-investment/2026/9/amazon-to-create-300-high-paying-jobs-at-new-advanced-manufacturing-facility-in-greenwood-indiana) | press.aboutamazon.com
+203. [Amazon manufacturing-facility announcement, 24 September](https://press.aboutamazon.com/job-creation-and-investment/2026/9/amazon-to-create-300-high-paying-jobs-at-new-advanced-manufacturing-facility-in-greenwood-indiana) | press.aboutamazon.com
 
     <span class="ref-url">https://press.aboutamazon.com/job-creation-and-investment/2026/9/amazon-to-create-300-high-paying-jobs-at-new-advanced-manufacturing-facility-in-greenwood-indiana</span>
 
-203. [OpenAI evaluation table and footnotes](https://openai.com/index/gpt-6-astra/) | openai.com
+204. [OpenAI evaluation table and footnotes](https://openai.com/index/gpt-6-astra/) | openai.com
 
     <span class="ref-url">https://openai.com/index/gpt-6-astra/</span>
 
-204. [The Adolescence of Technology](https://darioamodei.com/essay/the-adolescence-of-technology) | darioamodei.com
+205. [The Adolescence of Technology](https://darioamodei.com/essay/the-adolescence-of-technology) | darioamodei.com
 
     <span class="ref-url">https://darioamodei.com/essay/the-adolescence-of-technology</span>
 
-205. [2026 cognitive assessment framework](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/measuring-progress-toward-agi/measuring-progress-toward-agi-a-cognitive-framework.pdf) | storage.googleapis.com
+206. [2026 cognitive assessment framework](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/measuring-progress-toward-agi/measuring-progress-toward-agi-a-cognitive-framework.pdf) | storage.googleapis.com
 
     <span class="ref-url">https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/measuring-progress-toward-agi/measuring-progress-toward-agi-a-cognitive-framework.pdf</span>
 
-206. [Time-horizon fitting and revision explanation](https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/) | metr.org
+207. [Time-horizon fitting and revision explanation](https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/) | metr.org
 
     <span class="ref-url">https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/</span>
 
-207. [September architecture release](https://deepseek.com/en/news/deepseek-v4-1-flash/) | deepseek.com
+208. [September architecture release](https://deepseek.com/en/news/deepseek-v4-1-flash/) | deepseek.com
 
     <span class="ref-url">https://deepseek.com/en/news/deepseek-v4-1-flash/</span>
 
-208. [Levels of AGI paper](https://arxiv.org/abs/2311.02462) | arxiv.org
+209. [Levels of AGI paper](https://arxiv.org/abs/2311.02462) | arxiv.org
 
     <span class="ref-url">https://arxiv.org/abs/2311.02462</span>
 
-209. [DeepMind post-AGI research](https://deepmind.google/research/publications/239142/) | deepmind.google
+210. [DeepMind post-AGI research](https://deepmind.google/research/publications/239142/) | deepmind.google
 
     <span class="ref-url">https://deepmind.google/research/publications/239142/</span>
 
-210. [September 3 safety explanation](https://openai.com/index/safety-overview-gpt-6-astra/) | openai.com
+211. [September 3 safety explanation](https://openai.com/index/safety-overview-gpt-6-astra/) | openai.com
 
     <span class="ref-url">https://openai.com/index/safety-overview-gpt-6-astra/</span>
 
-211. [System card and deployment boundaries](https://deploymentsafety.openai.com/gpt-rosalind-6) | deploymentsafety.openai.com
+212. [System card and deployment boundaries](https://deploymentsafety.openai.com/gpt-rosalind-6) | deploymentsafety.openai.com
 
     <span class="ref-url">https://deploymentsafety.openai.com/gpt-rosalind-6</span>
 
-212. [OpenAI training and resumption explanation](https://openai.com/index/path-to-astra/) | openai.com
+213. [OpenAI training and resumption explanation](https://openai.com/index/path-to-astra/) | openai.com
 
     <span class="ref-url">https://openai.com/index/path-to-astra/</span>
 
-213. [Google robotics demonstration and system configuration](https://developers.googleblog.com/gemini-4-argon-for-robotics/) | developers.googleblog.com
+214. [Google robotics demonstration and system configuration](https://developers.googleblog.com/gemini-4-argon-for-robotics/) | developers.googleblog.com
 
     <span class="ref-url">https://developers.googleblog.com/gemini-4-argon-for-robotics/</span>
 
-214. [Genie 4 research preview](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/) | deepmind.google
+215. [Genie 4 research preview](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/) | deepmind.google
 
     <span class="ref-url">https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/</span>
 
-215. [NVIDIA robotics-platform announcement](https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data/) | nvidianews.nvidia.com
+216. [NVIDIA robotics-platform announcement](https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data/) | nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data/</span>
 
-216. [NVIDIA FY27Q3 release filed with the SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm) | www.sec.gov
+217. [NVIDIA FY27Q3 release filed with the SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm</span>
 
-217. [Meta production-training research](https://arxiv.org/html/2610.22230v1) | arxiv.org
+218. [Meta production-training research](https://arxiv.org/html/2610.22230v1) | arxiv.org
 
     <span class="ref-url">https://arxiv.org/html/2610.22230v1</span>
 
-218. [Alphabet Q3 earnings discussion](https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/) | abc.xyz
+219. [Alphabet Q3 earnings discussion](https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/) | abc.xyz
 
     <span class="ref-url">https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/</span>
 
-219. [AMD contractual disclosures](https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm) | www.sec.gov
+220. [AMD contractual disclosures](https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm</span>
 
-220. [Bradley-Terry scoring explanation](https://arxiv.org/html/2403.04132v1) | arxiv.org
+221. [Bradley-Terry scoring explanation](https://arxiv.org/html/2403.04132v1) | arxiv.org
 
     <span class="ref-url">https://arxiv.org/html/2403.04132v1</span>
 
-221. [Stanford 2026 AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report) | hai.stanford.edu
+222. [Stanford 2026 AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report) | hai.stanford.edu
 
     <span class="ref-url">https://hai.stanford.edu/ai-index/2026-ai-index-report</span>
 
-222. [DeepSeek official transparency center](https://www.deepseek.com/en/transparency/) | www.deepseek.com
+223. [DeepSeek official transparency center](https://www.deepseek.com/en/transparency/) | www.deepseek.com
 
     <span class="ref-url">https://www.deepseek.com/en/transparency/</span>
 
-223. [April 24, 2026 adaptation announcement](https://www.huaweicloud.com/news/2026/20260424172129152.html) | www.huaweicloud.com
+224. [April 24, 2026 adaptation announcement](https://www.huaweicloud.com/news/2026/20260424172129152.html) | www.huaweicloud.com
 
     <span class="ref-url">https://www.huaweicloud.com/news/2026/20260424172129152.html</span>
 
-224. [DeepSeek official model card and license](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | huggingface.co
+225. [DeepSeek official model card and license](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | huggingface.co
 
     <span class="ref-url">https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash</span>
 
-225. [Qwen official model card](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B) | huggingface.co
+226. [Qwen official model card](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B) | huggingface.co
 
     <span class="ref-url">https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B</span>
 
-226. [Full Qwen license](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE) | huggingface.co
+227. [Full Qwen license](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE) | huggingface.co
 
     <span class="ref-url">https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE</span>
 
-227. [Alibaba Cloud version-update notice](https://www.alibabacloud.com/en/notice/model_studio_update_notice_for_qwen38max_models_863) | www.alibabacloud.com
+228. [Alibaba Cloud version-update notice](https://www.alibabacloud.com/en/notice/model_studio_update_notice_for_qwen38max_models_863) | www.alibabacloud.com
 
     <span class="ref-url">https://www.alibabacloud.com/en/notice/model_studio_update_notice_for_qwen38max_models_863</span>
 
-228. [Official Stargate progress](https://openai.com/index/stargate-community/) | openai.com
+229. [Official Stargate progress](https://openai.com/index/stargate-community/) | openai.com
 
     <span class="ref-url">https://openai.com/index/stargate-community/</span>
 
-229. [NVIDIA-HUMAIN announcement](https://nvidianews.nvidia.com/news/saudi-arabia-and-nvidia-to-build-ai-factories-to-power-next-wave-of-intelligence-for-the-age-of-reasoning) | nvidianews.nvidia.com
+230. [NVIDIA-HUMAIN announcement](https://nvidianews.nvidia.com/news/saudi-arabia-and-nvidia-to-build-ai-factories-to-power-next-wave-of-intelligence-for-the-age-of-reasoning) | nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/saudi-arabia-and-nvidia-to-build-ai-factories-to-power-next-wave-of-intelligence-for-the-age-of-reasoning</span>
 
-230. [EU AI action plan](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025DC0165) | eur-lex.europa.eu
+231. [EU AI action plan](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025DC0165) | eur-lex.europa.eu
 
     <span class="ref-url">https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025DC0165</span>
 
-231. [European Commission AI Gigafactories](https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en) | commission.europa.eu
+232. [European Commission AI Gigafactories](https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en) | commission.europa.eu
 
     <span class="ref-url">https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en</span>
 
-232. [India PIB announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229171&lang=1&reg=1) | www.pib.gov.in
+233. [India PIB announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229171&lang=1&reg=1) | www.pib.gov.in
 
     <span class="ref-url">https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229171&amp;lang=1&amp;reg=1</span>
 
-233. [NDRC policy interpretation](https://www.ndrc.gov.cn/xxgk/jd/jd/202508/t20250826_1400058.html) | www.ndrc.gov.cn
+234. [NDRC policy interpretation](https://www.ndrc.gov.cn/xxgk/jd/jd/202508/t20250826_1400058.html) | www.ndrc.gov.cn
 
     <span class="ref-url">https://www.ndrc.gov.cn/xxgk/jd/jd/202508/t20250826_1400058.html</span>
 
-234. [US Department of Defense contract announcement](https://www.defense.gov/News/Contracts/Contract/Article/4194643/) | www.defense.gov
+235. [US Department of Defense contract announcement](https://www.defense.gov/News/Contracts/Contract/Article/4194643/) | www.defense.gov
 
     <span class="ref-url">https://www.defense.gov/News/Contracts/Contract/Article/4194643/</span>
 
-235. [METR red-team study, observation period and remediation qualifications](https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/) | metr.org
+236. [METR red-team study, observation period and remediation qualifications](https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/) | metr.org
 
     <span class="ref-url">https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/</span>
 
-236. [Stanford August 2026 employment revision](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/) | digitaleconomy.stanford.edu
+237. [Stanford August 2026 employment revision](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/) | digitaleconomy.stanford.edu
 
     <span class="ref-url">https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/</span>
 
-237. [Anthropic study and sample explanation](https://www.anthropic.com/research/economic-index-march-2026-report) | www.anthropic.com
+238. [Anthropic study and sample explanation](https://www.anthropic.com/research/economic-index-march-2026-report) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/research/economic-index-march-2026-report</span>
 
-238. [IMF original exposure article](https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity) | www.imf.org
+239. [IMF original exposure article](https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity) | www.imf.org
 
     <span class="ref-url">https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity</span>
 
-239. [IMF 2026 skills research](https://www.imf.org/en/blogs/articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work) | www.imf.org
+240. [IMF 2026 skills research](https://www.imf.org/en/blogs/articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work) | www.imf.org
 
     <span class="ref-url">https://www.imf.org/en/blogs/articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work</span>
 
-240. [IEA 2026 edition](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary) | www.iea.org
+241. [IEA 2026 edition](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary) | www.iea.org
 
     <span class="ref-url">https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary</span>
 
-241. [IEA 2025 edition](https://www.iea.org/reports/energy-and-ai/executive-summary) | www.iea.org
+242. [IEA 2025 edition](https://www.iea.org/reports/energy-and-ai/executive-summary) | www.iea.org
 
     <span class="ref-url">https://www.iea.org/reports/energy-and-ai/executive-summary</span>
 
-242. [IEA October policy and electricity study](https://www.iea.org/reports/powering-artificial-intelligence/executive-summary) | www.iea.org
+243. [IEA October policy and electricity study](https://www.iea.org/reports/powering-artificial-intelligence/executive-summary) | www.iea.org
 
     <span class="ref-url">https://www.iea.org/reports/powering-artificial-intelligence/executive-summary</span>
 
-243. [US Department of Energy project announcement](https://www.energy.gov/articles/energy-department-closes-loan-restart-nuclear-power-plant-pennsylvania) | www.energy.gov
+244. [US Department of Energy project announcement](https://www.energy.gov/articles/energy-department-closes-loan-restart-nuclear-power-plant-pennsylvania) | www.energy.gov
 
     <span class="ref-url">https://www.energy.gov/articles/energy-department-closes-loan-restart-nuclear-power-plant-pennsylvania</span>
 
-244. [European Commission July 31 implementation explanation](https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august) | digital-strategy.ec.europa.eu
+245. [European Commission July 31 implementation explanation](https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august) | digital-strategy.ec.europa.eu
 
     <span class="ref-url">https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august</span>
 
-245. [Training-preference announcement](https://openai.com/index/helping-websites-express-ai-training-preferences/) | openai.com
+246. [Training-preference announcement](https://openai.com/index/helping-websites-express-ai-training-preferences/) | openai.com
 
     <span class="ref-url">https://openai.com/index/helping-websites-express-ai-training-preferences/</span>
 
-246. [Company copyright position](https://openai.com/index/fair-use-benefits-everyone/) | openai.com
+247. [Company copyright position](https://openai.com/index/fair-use-benefits-everyone/) | openai.com
 
     <span class="ref-url">https://openai.com/index/fair-use-benefits-everyone/</span>
 
-247. [Transaction 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm) | www.sec.gov
+248. [Transaction 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm</span>
 
-248. [SEC filing date](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/0001045810-26-000078-index.htm) | www.sec.gov
+249. [SEC filing date](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/0001045810-26-000078-index.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/0001045810-26-000078-index.htm</span>
 
-249. [NVIDIA open-ecosystem explanation](https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/) | blogs.nvidia.com
+250. [NVIDIA open-ecosystem explanation](https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/) | blogs.nvidia.com
 
     <span class="ref-url">https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/</span>
 
-250. [NVIDIA test explanation](https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/) | blogs.nvidia.com
+251. [NVIDIA test explanation](https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/) | blogs.nvidia.com
 
     <span class="ref-url">https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/</span>
 
-251. [MLCommons methodology and analysis](https://mlcommons.org/2026/09/chairs-mlperf-inference-v6-1/) | mlcommons.org
+252. [MLCommons methodology and analysis](https://mlcommons.org/2026/09/chairs-mlperf-inference-v6-1/) | mlcommons.org
 
     <span class="ref-url">https://mlcommons.org/2026/09/chairs-mlperf-inference-v6-1/</span>
 
-252. [CoreWeave engineering explanation](https://www.coreweave.com/blog/cognition-becomes-first-customer-for-nvidia-vera-rubin-nvl72-on-coreweave-cloud) | www.coreweave.com
+253. [CoreWeave engineering explanation](https://www.coreweave.com/blog/cognition-becomes-first-customer-for-nvidia-vera-rubin-nvl72-on-coreweave-cloud) | www.coreweave.com
 
     <span class="ref-url">https://www.coreweave.com/blog/cognition-becomes-first-customer-for-nvidia-vera-rubin-nvl72-on-coreweave-cloud</span>
 
-253. [NVIDIA production-deployment explanation](https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/) | blogs.nvidia.com
+254. [NVIDIA production-deployment explanation](https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/) | blogs.nvidia.com
 
     <span class="ref-url">https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/</span>
 
-254. [NVIDIA and Oracle availability and expansion plans](https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure) | nvidianews.nvidia.com
+255. [NVIDIA and Oracle availability and expansion plans](https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure) | nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure</span>
 
-255. [AMD technical explanation and test footnotes](https://rocm.blogs.amd.com/software-tools-optimization/mi455x-vs-mi355x/README.html) | rocm.blogs.amd.com
+256. [AMD technical explanation and test footnotes](https://rocm.blogs.amd.com/software-tools-optimization/mi455x-vs-mi355x/README.html) | rocm.blogs.amd.com
 
     <span class="ref-url">https://rocm.blogs.amd.com/software-tools-optimization/mi455x-vs-mi355x/README.html</span>
 
-256. [GAO B-337935](https://www.gao.gov/products/b-337935) | www.gao.gov
+257. [GAO B-337935](https://www.gao.gov/products/b-337935) | www.gao.gov
 
     <span class="ref-url">https://www.gao.gov/products/b-337935</span>
 
-257. [BIS 2025 announcement](https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-artificial-intelligence-diffusion-rule-strengthens-chip-related) | www.bis.gov
+258. [BIS 2025 announcement](https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-artificial-intelligence-diffusion-rule-strengthens-chip-related) | www.bis.gov
 
     <span class="ref-url">https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-artificial-intelligence-diffusion-rule-strengthens-chip-related</span>
 
-258. [BIS January 13, 2026 announcement](https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china) | www.bis.gov
+259. [BIS January 13, 2026 announcement](https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china) | www.bis.gov
 
     <span class="ref-url">https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china</span>
 
-259. [Current BIS Part 742](https://www.bis.gov/regulations/ear/742) | www.bis.gov
+260. [Current BIS Part 742](https://www.bis.gov/regulations/ear/742) | www.bis.gov
 
     <span class="ref-url">https://www.bis.gov/regulations/ear/742</span>
 
-260. [Current BIS Part 748 supplementary certification requirements](https://www.bis.gov/regulations/ear/748) | www.bis.gov
+261. [Current BIS Part 748 supplementary certification requirements](https://www.bis.gov/regulations/ear/748) | www.bis.gov
 
     <span class="ref-url">https://www.bis.gov/regulations/ear/748</span>
 
-261. [Final paragraph of BIS guidance](https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf) | www.bis.gov
+262. [Final paragraph of BIS guidance](https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf) | www.bis.gov
 
     <span class="ref-url">https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf</span>
 
-262. [NVIDIA August 26 outlook](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027) | nvidianews.nvidia.com
+263. [NVIDIA August 26 outlook](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027) | nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027</span>
 
-263. [Official model page and September 1 date](https://www.anthropic.com/claude/fable) | www.anthropic.com
+264. [Official model page and September 1 date](https://www.anthropic.com/claude/fable) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/claude/fable</span>
 
-264. [NVIDIA hardware guide](https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html) | docs.nvidia.com
+265. [NVIDIA hardware guide](https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html) | docs.nvidia.com
 
     <span class="ref-url">https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html</span>
 
-265. [US Department of Energy metering guidance](https://www1.eere.energy.gov/femp/pdfs/hpc_metering_protocol.pdf) | www1.eere.energy.gov
+266. [US Department of Energy metering guidance](https://www1.eere.energy.gov/femp/pdfs/hpc_metering_protocol.pdf) | www1.eere.energy.gov
 
     <span class="ref-url">https://www1.eere.energy.gov/femp/pdfs/hpc_metering_protocol.pdf</span>
 
-266. [DOE transformer report, page 2](https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%20signed%20by%20Secretary%20Granholm%20on%207-10-24.pdf) | www.energy.gov
+267. [DOE transformer report, page 2](https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%20signed%20by%20Secretary%20Granholm%20on%207-10-24.pdf) | www.energy.gov
 
     <span class="ref-url">https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%20signed%20by%20Secretary%20Granholm%20on%207-10-24.pdf</span>
 
-267. [Berkeley Lab interconnection study](https://emp.lbl.gov/publications/queued-2026-edition-characteristics) | emp.lbl.gov
+268. [Berkeley Lab interconnection study](https://emp.lbl.gov/publications/queued-2026-edition-characteristics) | emp.lbl.gov
 
     <span class="ref-url">https://emp.lbl.gov/publications/queued-2026-edition-characteristics</span>
 
-268. [ERCOT survey, page 2](https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf) | www.ercot.com
+269. [ERCOT survey, page 2](https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf) | www.ercot.com
 
     <span class="ref-url">https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf</span>
 
-269. [Constellation project update](https://investors.constellationenergy.com/node/10176/pdf) | investors.constellationenergy.com
+270. [Constellation project update](https://investors.constellationenergy.com/node/10176/pdf) | investors.constellationenergy.com
 
     <span class="ref-url">https://investors.constellationenergy.com/node/10176/pdf</span>
 
-270. [Constellation quarterly filing, note 3](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm) | www.sec.gov
+271. [Constellation quarterly filing, note 3](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm</span>
 
-271. [NRC project review](https://www.nrc.gov/facilities-safety/facility-finder/reactors/ccec) | www.nrc.gov
+272. [NRC project review](https://www.nrc.gov/facilities-safety/facility-finder/reactors/ccec) | www.nrc.gov
 
     <span class="ref-url">https://www.nrc.gov/facilities-safety/facility-finder/reactors/ccec</span>
 
-272. [Amazon 2024 annual report, note 1](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm) | www.sec.gov
+273. [Dell FY27 Q2 results](https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results) | investors.delltechnologies.com
+
+    <span class="ref-url">https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results</span>
+
+274. [Dell FY27 Q3 results](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm) | www.sec.gov
+
+    <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm</span>
+
+275. [Dell FY27 Q3 earnings call](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf) | investors.delltechnologies.com
+
+    <span class="ref-url">https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf</span>
+
+276. [Dell annual report](https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000008/dell-20260130.htm) | investors.delltechnologies.com
+
+    <span class="ref-url">https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000008/dell-20260130.htm</span>
+
+277. [Dell FY27 Q3 financial tables](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/financial_tables/Q3_FY27_Financial_Tables.pdf) | investors.delltechnologies.com
+
+    <span class="ref-url">https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/financial_tables/Q3_FY27_Financial_Tables.pdf</span>
+
+278. [HPE FY26 Q4 results](https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html) | www.hpe.com
+
+    <span class="ref-url">https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html</span>
+
+279. [HPE earnings call](https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-transcript.pdf) | investors.hpe.com
+
+    <span class="ref-url">https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-transcript.pdf</span>
+
+280. [NVIDIA November 30 announcement](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs) | nvidianews.nvidia.com
+
+    <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs</span>
+
+281. [Amazon 2024 annual report, note 1](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm</span>
 
-273. [Amazon 2025 annual report, note 1](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) | www.sec.gov
+282. [Amazon 2025 annual report, note 1](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm</span>
 
-274. [Vertiv official October 28 results and cash reconciliation](https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx) | investors.vertiv.com
+283. [Vertiv official October 28 results and cash reconciliation](https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx) | investors.vertiv.com
 
     <span class="ref-url">https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx</span>
 
-275. [Independent financial reporting](https://finance.yahoo.com/markets/stocks/articles/vertiv-raises-2026-outlook-third-145400193.html) | finance.yahoo.com
+284. [Independent financial reporting](https://finance.yahoo.com/markets/stocks/articles/vertiv-raises-2026-outlook-third-145400193.html) | finance.yahoo.com
 
     <span class="ref-url">https://finance.yahoo.com/markets/stocks/articles/vertiv-raises-2026-outlook-third-145400193.html</span>
 
-276. [NVIDIA DSX Ready explanation](https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/) | blogs.nvidia.com
+285. [NVIDIA DSX Ready explanation](https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/) | blogs.nvidia.com
 
     <span class="ref-url">https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/</span>
 
-277. [Treasury nominal yields, October 30 row](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&type=daily_treasury_yield_curve) | home.treasury.gov
+286. [Treasury nominal yields, October 30 row](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&type=daily_treasury_yield_curve) | home.treasury.gov
 
     <span class="ref-url">https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&amp;type=daily_treasury_yield_curve</span>
 
-278. [Real yields, October 30 row](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&type=daily_treasury_real_yield_curve) | home.treasury.gov
+287. [Real yields, October 30 row](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&type=daily_treasury_real_yield_curve) | home.treasury.gov
 
     <span class="ref-url">https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&amp;type=daily_treasury_real_yield_curve</span>
 
-279. [Nasdaq ANT historical prices](https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks&fromdate=2026-11-19&todate=2026-11-20) | api.nasdaq.com
+288. [Nasdaq ANT historical prices](https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks&fromdate=2026-11-19&todate=2026-11-20) | api.nasdaq.com
 
     <span class="ref-url">https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks&amp;fromdate=2026-11-19&amp;todate=2026-11-20</span>
 
-280. [Anthropic pricing announcement](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) | www.anthropic.com
+289. [Anthropic pricing announcement](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) | www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/anthropic-prices-initial-public-offering</span>
 
-281. [Nasdaq official historical series](https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&fromdate=2026-11-13&todate=2026-11-20&limit=20) | api.nasdaq.com
+290. [Nasdaq official historical series](https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&fromdate=2026-11-13&todate=2026-11-20&limit=20) | api.nasdaq.com
 
     <span class="ref-url">https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&amp;fromdate=2026-11-13&amp;todate=2026-11-20&amp;limit=20</span>
 
-282. [Treasury November yield table](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve) | home.treasury.gov
+291. [Treasury November yield table](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve) | home.treasury.gov
 
     <span class="ref-url">https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&amp;type=daily_treasury_yield_curve</span>
 
-283. [Microsoft FY27Q1 financial statements](https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/) | www.microsoft.com
+292. [Microsoft FY27Q1 financial statements](https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/) | www.microsoft.com
 
     <span class="ref-url">https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/</span>
 
-284. [Microsoft capital-spending discussion](https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1) | www.microsoft.com
+293. [Microsoft capital-spending discussion](https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1) | www.microsoft.com
 
     <span class="ref-url">https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1</span>
 
-285. [NVIDIA Form 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) | www.sec.gov
+294. [NVIDIA November 12 filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm</span>
 
-286. [TSMC Q3 results announcement and footnotes](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm) | www.sec.gov
+295. [NVIDIA November 23 filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) | www.sec.gov
+
+    <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm</span>
+
+296. [TSMC Q3 results announcement and footnotes](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm</span>
 
-287. [TSMC Q3 results presentation](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26presentatione.htm) | www.sec.gov
+297. [TSMC Q3 results presentation](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26presentatione.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26presentatione.htm</span>
 
-288. [BLS September employment report](https://www.bls.gov/news.release/archives/empsit_10022026.htm) | www.bls.gov
+298. [BLS September employment report](https://www.bls.gov/news.release/archives/empsit_10022026.htm) | www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/news.release/archives/empsit_10022026.htm</span>
 
-289. [BLS official September ECI release](https://www.bls.gov/news.release/archives/eci_10302026.htm) | www.bls.gov
+299. [BLS official September ECI release](https://www.bls.gov/news.release/archives/eci_10302026.htm) | www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/news.release/archives/eci_10302026.htm</span>
 
-290. [BLS September CPI, Table A](https://www.bls.gov/news.release/archives/cpi_10142026.htm) | www.bls.gov
+300. [BLS September CPI, Table A](https://www.bls.gov/news.release/archives/cpi_10142026.htm) | www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/news.release/archives/cpi_10142026.htm</span>
 
-291. [BLS September PPI, Table A and revision footnotes](https://www.bls.gov/news.release/archives/ppi_10152026.htm) | www.bls.gov
+301. [BLS September PPI, Table A and revision footnotes](https://www.bls.gov/news.release/archives/ppi_10152026.htm) | www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/news.release/archives/ppi_10152026.htm</span>
 
-292. [Official FOMC decision](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm) | www.federalreserve.gov
+302. [Official FOMC decision](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm) | www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm</span>
 
-293. [September economic projections](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm) | www.federalreserve.gov
+303. [September economic projections](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm) | www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm</span>
 
-294. [Official FOMC October 28 decision](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm) | www.federalreserve.gov
+304. [Official FOMC October 28 decision](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm) | www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm</span>
 
-295. [FOMC minutes, pages 5 and 9](https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20260916.pdf) | www.federalreserve.gov
+305. [FOMC minutes, pages 5 and 9](https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20260916.pdf) | www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20260916.pdf</span>
 
-296. [Fed Beige Book, printed pages 18-19, 25-26 and 46](https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261014.pdf) | www.federalreserve.gov
+306. [Fed Beige Book, printed pages 18-19, 25-26 and 46](https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261014.pdf) | www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261014.pdf</span>
 
-297. [BEA Q3 GDP advance estimate](https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026) | www.bea.gov
+307. [BEA Q3 GDP advance estimate](https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026) | www.bea.gov
 
     <span class="ref-url">https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026</span>
 
-298. [BEA September personal income and outlays](https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026) | www.bea.gov
+308. [BEA September personal income and outlays](https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026) | www.bea.gov
 
     <span class="ref-url">https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026</span>
 
-299. [FRED licensing explanation](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) | fred.stlouisfed.org
+309. [FRED licensing explanation](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) | fred.stlouisfed.org
 
     <span class="ref-url">https://fred.stlouisfed.org/series/BAMLH0A0HYM2</span>
 
-300. [Reuters market-reaction report](https://www.investing.com/news/stock-market-news/intel-warning-sparks-chip-rout-as-pc-weakness-clouds-turnaround-4987123?source=newscura) | www.investing.com
+310. [Reuters market-reaction report](https://www.investing.com/news/stock-market-news/intel-warning-sparks-chip-rout-as-pc-weakness-clouds-turnaround-4987123?source=newscura) | www.investing.com
 
     <span class="ref-url">https://www.investing.com/news/stock-market-news/intel-warning-sparks-chip-rout-as-pc-weakness-clouds-turnaround-4987123?source=newscura</span>
 
-301. [CoreWeave quarterly results and cash flows](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm) | www.sec.gov
+311. [CoreWeave quarterly results and cash flows](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm</span>
 
-302. [CoreWeave Form 10-Q](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm) | www.sec.gov
+312. [CoreWeave Form 10-Q](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm</span>
 
-303. [Vertiv quarterly and regional results](https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm) | www.sec.gov
+313. [Vertiv quarterly and regional results](https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm) | www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm</span>
 
-304. [ASML: Q3 2026 US GAAP financial statements](https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm) | www.sec.gov  Quarter ended 2026-09-27. A company filing hosted by the SEC does not imply SEC endorsement of this report's conclusions.
+314. [ASML: Q3 2026 US GAAP financial statements](https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm) | www.sec.gov  Quarter ended 2026-09-27. A company filing hosted by the SEC does not imply SEC endorsement of this report's conclusions.
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm</span>
 
-305. [Advantest semiannual results](https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2026_2Q.pdf) | www.advantest.com
+315. [Advantest semiannual results](https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2026_2Q.pdf) | www.advantest.com
 
     <span class="ref-url">https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2026_2Q.pdf</span>
 
-306. [Advantest Q&A, questions 5–6](https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_261028_QA.pdf) | www.advantest.com
+316. [Advantest Q&A, questions 5–6](https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_261028_QA.pdf) | www.advantest.com
 
     <span class="ref-url">https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_261028_QA.pdf</span>
 

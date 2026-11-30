@@ -1,12 +1,14 @@
 # AI 周期与泡沫深度研究报告 · V2.0
 
-大队长 · 2026-11-21
+大队长 · 2026-12-01
 
 ## 结论
 
-AI 已经有付费需求。本周的交割和财报显示，一些公司还能筹到大钱，上游也能收到很多现金。对这轮扩建，我看两件事。**客户的净回款能不能赶在设备、租金和债务的付款日之前？同一批资产在经济寿命内留下的现金，加上可兑现的残值，能不能收回最初的投入？**
+AI 已经有付费需求。部分公司能筹到大量资金，上游供应商也能产生可观的现金。对这轮扩建，我看两件事。**客户的净回款能不能赶在设备、租金和债务的付款日之前？同一批资产在经济寿命内留下的现金，加上可兑现的残值，能不能收回最初的投入？**
 
-Anthropic 完成上市与同期私募，归发行人的合计毛所得约 **1,175.78 亿美元**。同一份招股书里，从 9 月底起算 12 个月的预计合同付款约 **707 亿美元**。前一个数字来自两笔融资，后一个数字是一段时间内的合同付款安排。客户用多少、设备何时交付、款项怎么结算，还要到后续期间去查。 [交割公告](https://www.anthropic.com/news/ipo-close) · [最终招股书，第 178–181 页](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
+**12 月 1 日的新问题。** 戴尔的季度 AI 服务器新单略少，期末积压反而多了 **373 亿美元**。第三财季电话会有个细节。戴尔接受采购单时会查客户，投产前还会再查一次。第九章沿着这两次检查，追到收货、开票和回款。 [戴尔第三财季业绩](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm) · [电话会](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf)
+
+11 月 20 日，Anthropic 完成上市与同期私募，归发行人的合计毛所得约 **1,175.78 亿美元**。同一份招股书里，从 9 月底起算 12 个月的预计合同付款约 **707 亿美元**。前一个数字来自两笔融资，后一个数字是一段时间内的合同付款安排。客户用多少、设备何时交付、款项怎么结算，还要到后续期间去查。 [交割公告](https://www.anthropic.com/news/ipo-close) · [最终招股书，第 178–181 页](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
 
 “延迟即放大”有个条件。机房晚交付，收费跟着晚，已经开始计息的贷款和按约起算的租金照付，等待就会多耗现金。如果供应商也同意延期、旧机器继续有人付费、客户自有预算扩大，多出的时间也能用来消化建设。眼下能确认的，是这种错位已经写进部分合同，尚需看它在多少个主体的实际现金流里兑现。
 
@@ -20,7 +22,7 @@ Anthropic 完成上市与同期私募，归发行人的合计毛所得约 **1,17
 
 ## 版本与资料日期
 
-V2.0 直接采用 2026 年 10 月 31 日的 V1.9 主报告作为正文基础。基础研究的财期和原始证据日期保留。增量截至北京时间 2026 年 11 月 21 日，本周市场观察截至美东 11 月 20 日常规收盘。带日期的章节内容记录了本轮新查证的事实、既有证据的复用和作者算例。
+V2.0 直接采用 2026 年 10 月 31 日的 V1.9 主报告作为正文基础。基础研究的财期和原始证据日期保留。本次增量截至北京时间 2026 年 12 月 1 日凌晨。11 月版的市场观察使用美东 11 月 20 日常规收盘。带日期的章节内容记录了本轮新查证的事实、既有证据的复用和作者算例。
 
 第九章为供电与验收，第十二章为五年资产回收，第十三章写区域市场与现金传导。第十三章沿用 V1.9 原区域章节的分析框架，并使用北美、欧洲、韩国和日本的公开案例。英文选用 V1.9 英文全文中与原中文主报告对应的章节，两版均编为十三章。V1.9.1 与 V1.9.2 的后续观点及登记时点见第十一章。
 
@@ -406,6 +408,8 @@ Anthropic 11 月 18 日定价每股 **83 美元**，19 日开始交易，20 日�
 SB Energy 俄亥俄州园区规划约 **8.0 GW 的 IT 容量**。英伟达最初签订的**残值担保**覆盖九栋楼、约 **4.25 GW**，首期预计在英伟达 **FY2029**，各栋完工并具备服务条件后分别生效。初始担保最大总敞口 **1,050 亿美元**，分期生效后逐步上升，并随约定租金支付而逐步下降。英伟达 11 月披露当时尚未就担保付款。若发生条款约定的租户破产或未补救的货币违约，担保人还有接租、转租和处置选项。把残值担保看成当期现金支出会高估现时义务，把它完全排除也会漏掉压力情景下的风险。 [SB Energy 招股书，残值担保](https://www.sec.gov/Archives/edgar/data/2133037/000162828026062846/sbenergy-sx1a2.htm) · [NVIDIA CFO 说明，担保条款](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm)
 
 11 月 20 日 Apollo 和高盛宣布为 SpaceX 购置 GPU 及相关设备的约 **440 亿美元**优先及次级票据完成定价。公告预计相关租赁计划随 2027 年上半年设备交付启动。本期可验证事项是票据定价。下一步依次看资金交割、设备交付、租金起算，再看终端客户付费。 [Apollo 与高盛定价公告](https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion)
+
+12 月 1 日补记。Anthropic 11 月 25 日的正式披露确认，11 月 20 日已完成 313,253,007 股 Class N 股的私募交割，相关融资毛额约 **260 亿美元**。下一次经营与付款核对要以实际回款和按财期披露的合同支付为准。 [Anthropic 11 月 25 日披露](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm)
 
 > 观察截至2026年10月31日，北京时间。金额无特别说明均为十亿美元，GW为吉瓦。公告、签约、实际出资、交付与收入确认分别记录；没有执行证据的额度、担保和建设计划保持其原有状态。
 
@@ -2462,6 +2466,24 @@ Constellation 11 月 9 日季报再确认，Eddystone 3、4 号机组的容量�
 
 V1.9 原第九章按其 10 月底观察日单独存档。 [V1.9 主报告原稿](../V1.9现行正文版/01_主报告.md)
 
+<a id="dec-1-dell-orders" name="dec-1-dell-orders"></a>
+
+### 12 月 1 日更新 · 积压订单多了 373 亿美元，投产前还要查什么
+
+戴尔 11 月 24 日公布截至 10 月 30 日的 FY27 第三财季业绩。AI 服务器的新订单从上一财季的 **609 亿美元**变为 **602 亿美元**，约低 **1.1%**。期末积压订单从 **950 亿美元**增至 **1,323 亿美元**，增加 **373 亿美元**，约 **39.3%**。同期 AI 服务器收入从 **164 亿美元**增至约 **220 亿美元**。这三个数各有口径。新单是当季接到的量，期末积压是某一日的存量，收入是按季度确认的已履约金额。 [戴尔第二财季业绩](https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results) · [戴尔第三财季业绩](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm) · [戴尔电话会](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf)
+
+只用期初积压、新订单和当季收入做简表，会得到 **950＋602－220＝1,332 亿美元**，与披露期末值相差 **9 亿美元**。这里用收入试算代替了从订单簿转出的金额。公司资料没有提供可把两种口径逐项接上的变动表，差额暂列待核。下一步要对照订单调整、设备交货、收入确认和实付记录。 [戴尔两季业绩](https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results) · [第三财季电话会](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf)
+
+真正值得追的是第二次尽调。戴尔在电话会上说，接受采购单时查一次，投产前再查一次。它看客户的财务能力、终端合同，也看资金、场地和电力是否到位。戴尔金融服务在部分项目中提供短期资金，帮助客户走过从下单到机群上线的阶段。能否转成卖方回款，仍要回到客户合同、发票和到期后的现金。公司年报也把订单延期、取消及付款周期列为风险。 [戴尔第三财季业绩及管理层说明](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm) · [戴尔电话会](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf) · [戴尔年报](https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000008/dell-20260130.htm)
+
+单季集团经营现金流为 **44.59 亿美元**，按公司调节表扣除资本支出与资本化软件相关净支出 **9.85 亿美元**后，自由现金流为 **34.74 亿美元**。再调回融资应收款对应的 **6.61 亿美元**和经营租赁设备对应的 **1.53 亿美元**，得到公司定义的调整后自由现金流 **42.88 亿美元**。要看客户给某批 AI 服务器付了多少，仍需分项目的收款和融资信息。 [戴尔第三财季财务表](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/financial_tables/Q3_FY27_Financial_Tables.pdf)
+
+HPE 11 月 23 日也披露了截至 10 月 31 日的 FY26 第四财季。按它的 AI 系统口径，当季订单 **45 亿美元**，收入 **25 亿美元**。要把 HPE 当季接单与收入确认逐批对应，仍需各批次的交付数据。HPE 的 AI 系统与戴尔的 AI 服务器各按公司披露的产品范围统计。 [HPE 第四财季业绩](https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html) · [HPE 电话会](https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-transcript.pdf)
+
+上线条件还会在交付后继续变化。英伟达 11 月 30 日宣布，将要求美国以外的专业 GPU 云服务商（neocloud）使用 Fleet Intelligence 验证产品身份与所在位置，并继续做交付后核验。据公司披露，当时该工具覆盖全球已部署的超过 **10 万颗**数据中心 GPU。覆盖是当时使用情况，要求则是公司宣布实施的安排。分析相关园区时，可以把这类运营条件接到本章的供电、验收和开票时间表。 [英伟达 11 月 30 日公告](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)
+
+服务器收入已经提高。接下来要查同一批订单何时通过投产前复核、何时达到计费条件、融资应收款何时收回。如果新订单继续稳定而回款加快，积压可以逐步消化。若验收和付款反复后移，先看哪一方必须垫钱，再观察压力是否跨主体传导。
+
 ## 第十章：公司分化——经营韧性不等于估值安全
 
 ### 11 月 21 日更新 · 同一园区可以有几条经济寿命
@@ -2567,7 +2589,7 @@ Q3营运资本净占用138.3，而前三季累计净提供540.5；前三季递�
 
 美东 11 月 13 日到 20 日两个常规收盘之间，纳斯达克综合指数从 **25,136.27** 到 **22,617.73**，按价格指数算约 **−10.02%**。美国财政部的 10 年期名义国债收益率从 **5.15%** 到 **4.92%**，下降 **23 个基点**。Anthropic 的首两个常规收盘为 **97.17 美元**和 **88.91 美元**。20 日比首日低 **8.50%**，比发行价高 **7.12%**。一级发行已经交割，二级成交反映投资者当时的价格。这周的股票和国债同时提供了价格变化证据，持有这组数据还推不出市场变化由哪一家公司造成。 [纳斯达克综合指数历史数据](https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&fromdate=2026-11-13&todate=2026-11-20&limit=20) · [纳斯达克 ANT 历史数据](https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks&fromdate=2026-11-19&todate=2026-11-20) · [美国财政部收益率曲线](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve)
 
-英伟达 11 月 12 日公开的 8-K 记录其董事会在 11 月 11 日接受黄仁勋辞任，Colette Kress 出任临时 CEO 并继续任 CFO。接下来可观察公司出货节奏、供应承诺及对项目的信用支持是否变化。治理事件、某日股价变化各有独立观察时点。行业传导需要看到客户预算与收款变化进入合同和授信，再进入多个主体的实际现金。 [NVIDIA 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)
+英伟达董事会 11 月 11 日接受黄仁勋辞任，Colette Kress 随后任临时 CEO。11 月 23 日公布的文件记录，董事会在 **11 月 22 日**恢复黄仁勋的总裁、CEO 和董事职务，Kress 继续任 CFO。后续关注实际出货、供应承诺和信用支持的变化。行业传导需要看到客户预算与收款进入合同和授信，再传到多个主体的现金。 [英伟达 11 月 12 日披露](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) · [英伟达 11 月 23 日披露](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)
 
 #### 什么证据会改变我的判断
 
@@ -2797,7 +2819,7 @@ AI编程对人力的影响也会双向传导。合格交付成本降低，可能
 
 ## 参考资料索引
 
-本册按URL去重收录296项参考资料，保留正文中的就近链接，下面按首次引用顺序集中列出完整网址，便于打印后追溯。名称采用已核对的公司、报告期与文档类型或正文来源简称，并非一律为官方原标题；资料的期间、核验程度和访问限制以对应段落为准，不表示全部旧引文都在本轮重新取得原件。
+本册按URL去重收录306项参考资料，保留正文中的就近链接，下面按首次引用顺序集中列出完整网址，便于打印后追溯。名称采用已核对的公司、报告期与文档类型或正文来源简称，并非一律为官方原标题；资料的期间、核验程度和访问限制以对应段落为准，不表示全部旧引文都在本轮重新取得原件。
 
 1. [SEC 英伟达 FY27Q3 业绩，数据中心](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm) · www.sec.gov
 
@@ -3043,943 +3065,983 @@ AI编程对人力的影响也会双向传导。合格交付成本降低，可能
 
     <span class="ref-url">https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion</span>
 
-62. [NVIDIA 8/17相关8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm) · www.sec.gov
+62. [Anthropic 11 月 25 日披露](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) · www.sec.gov
+
+    <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm</span>
+
+63. [NVIDIA 8/17相关8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm</span>
 
-63. [Amazon Q2 10-Q，历史合同及出资](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm) · www.sec.gov
+64. [Amazon Q2 10-Q，历史合同及出资](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm</span>
 
-64. [CoreWeave 1/23交易8-K](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000044/crwv-20260123.htm) · www.sec.gov
+65. [CoreWeave 1/23交易8-K](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000044/crwv-20260123.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1769628/000176962826000044/crwv-20260123.htm</span>
 
-65. [NVIDIA 1/26公告](https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories) · nvidianews.nvidia.com
+66. [NVIDIA 1/26公告](https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories) · nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories</span>
 
-66. [AMD Q2 10-Q](https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm) · www.sec.gov
+67. [AMD Q2 10-Q](https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm</span>
 
-67. [Broadcom FY26Q3 10-Q，Note 10及MD&A](https://investors.broadcom.com/static-files/96641754-401f-4090-a4ab-210728c83a28) · investors.broadcom.com
+68. [Broadcom FY26Q3 10-Q，Note 10及MD&A](https://investors.broadcom.com/static-files/96641754-401f-4090-a4ab-210728c83a28) · investors.broadcom.com
 
     <span class="ref-url">https://investors.broadcom.com/static-files/96641754-401f-4090-a4ab-210728c83a28</span>
 
-68. [Meta项目公告](https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/) · about.fb.com
+69. [Meta项目公告](https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/) · about.fb.com
 
     <span class="ref-url">https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/</span>
 
-69. [NVIDIA与六家机构8/10联合公告](https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital) · nvidianews.nvidia.com
+70. [NVIDIA与六家机构8/10联合公告](https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital) · nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital</span>
 
-70. [SoftBank执行公告](https://group.softbank/en/news/press/20261001) · group.softbank
+71. [SoftBank执行公告](https://group.softbank/en/news/press/20261001) · group.softbank
 
     <span class="ref-url">https://group.softbank/en/news/press/20261001</span>
 
-71. [CoreWeave 8月10日贷款公告](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-2-6-Billion-Loan-Facility-Expanding-Financing-Flexibility-for-AI-Infrastructure/default.aspx) · investors.coreweave.com
+72. [CoreWeave 8月10日贷款公告](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-2-6-Billion-Loan-Facility-Expanding-Financing-Flexibility-for-AI-Infrastructure/default.aspx) · investors.coreweave.com
 
     <span class="ref-url">https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-2-6-Billion-Loan-Facility-Expanding-Financing-Flexibility-for-AI-Infrastructure/default.aspx</span>
 
-72. [CoreWeave Q2 10-Q，债务与季后事项](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm) · www.sec.gov
+73. [CoreWeave Q2 10-Q，债务与季后事项](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm</span>
 
-73. [CoreWeave 9月17日公告](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx) · investors.coreweave.com
+74. [CoreWeave 9月17日公告](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx) · investors.coreweave.com
 
     <span class="ref-url">https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx</span>
 
-74. [CoreWeave印度项目公告](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Enters-India-Expanding-AI-Cloud-Platform-With-AdaniConneX/default.aspx) · investors.coreweave.com
+75. [CoreWeave印度项目公告](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Enters-India-Expanding-AI-Cloud-Platform-With-AdaniConneX/default.aspx) · investors.coreweave.com
 
     <span class="ref-url">https://investors.coreweave.com/news/news-details/2026/CoreWeave-Enters-India-Expanding-AI-Cloud-Platform-With-AdaniConneX/default.aspx</span>
 
-75. [Oracle/STACK洪水声明](https://www.oracle.com/news/announcement/project-jupiter-statement-on-southern-new-mexico-floods-2026-09-30/) · www.oracle.com
+76. [Oracle/STACK洪水声明](https://www.oracle.com/news/announcement/project-jupiter-statement-on-southern-new-mexico-floods-2026-09-30/) · www.oracle.com
 
     <span class="ref-url">https://www.oracle.com/news/announcement/project-jupiter-statement-on-southern-new-mexico-floods-2026-09-30/</span>
 
-76. [Oracle工程与付款更新](https://www.oracle.com/news/announcement/project-jupiter-advances-new-mexico-workforce-growth-and-awards-nearly-1-billion-in-contracts-to-local-businesses-2026-10-23/) · www.oracle.com
+77. [Oracle工程与付款更新](https://www.oracle.com/news/announcement/project-jupiter-advances-new-mexico-workforce-growth-and-awards-nearly-1-billion-in-contracts-to-local-businesses-2026-10-23/) · www.oracle.com
 
     <span class="ref-url">https://www.oracle.com/news/announcement/project-jupiter-advances-new-mexico-workforce-growth-and-awards-nearly-1-billion-in-contracts-to-local-businesses-2026-10-23/</span>
 
-77. [微网设计与许可状态](https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/) · www.oracle.com
+78. [微网设计与许可状态](https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/) · www.oracle.com
 
     <span class="ref-url">https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/</span>
 
-78. [Meta权证8-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm) · www.sec.gov
+79. [Meta权证8-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm</span>
 
-79. [AMD 2025Q3 10-Q附注15](https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000166/amd-20250927.htm) · ir.amd.com
+80. [AMD 2025Q3 10-Q附注15](https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000166/amd-20250927.htm) · ir.amd.com
 
     <span class="ref-url">https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000166/amd-20250927.htm</span>
 
-80. [SEC 8-K，Item 1.01](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm) · www.sec.gov
+81. [SEC 8-K，Item 1.01](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm</span>
 
-81. [备案接受时间](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/0001193125-26-401048-index.htm) · www.sec.gov
+82. [备案接受时间](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/0001193125-26-401048-index.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/0001193125-26-401048-index.htm</span>
 
-82. [Akamai公告](https://www.akamai.com/newsroom/press-release/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand) · www.akamai.com
+83. [Akamai公告](https://www.akamai.com/newsroom/press-release/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand) · www.akamai.com
 
     <span class="ref-url">https://www.akamai.com/newsroom/press-release/akamai-announces-11-6-billion-multi-year-agreement-with-anthropic-to-support-growing-demand</span>
 
-83. [附件10.1担保文本](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda2027q2ex101.htm) · www.sec.gov
+84. [附件10.1担保文本](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda2027q2ex101.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda2027q2ex101.htm</span>
 
-84. [SEC公告2004-148](https://www.sec.gov/newsroom/press-releases/2004-148-sec-charges-qwest-communications-international-inc-multi-faceted-accounting-financial-reporting) · www.sec.gov
+85. [SEC公告2004-148](https://www.sec.gov/newsroom/press-releases/2004-148-sec-charges-qwest-communications-international-inc-multi-faceted-accounting-financial-reporting) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/newsroom/press-releases/2004-148-sec-charges-qwest-communications-international-inc-multi-faceted-accounting-financial-reporting</span>
 
-85. [SEC起诉书，第24—25页、第89—95段](https://www.sec.gov/litigation/complaints/comp18936.pdf) · www.sec.gov
+86. [SEC起诉书，第24—25页、第89—95段](https://www.sec.gov/litigation/complaints/comp18936.pdf) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/litigation/complaints/comp18936.pdf</span>
 
-86. [Anthropic：公开递交S-1的公司公告](https://www.anthropic.com/news/s1-sec) · www.anthropic.com  2026-10-26；发行状态以原公告与申报文件为准。
+87. [Anthropic：公开递交S-1的公司公告](https://www.anthropic.com/news/s1-sec) · www.anthropic.com  2026-10-26；发行状态以原公告与申报文件为准。
 
     <span class="ref-url">https://www.anthropic.com/news/s1-sec</span>
 
-87. [Anthropic5月H轮公告](https://www.anthropic.com/news/series-h) · www.anthropic.com
+88. [Anthropic5月H轮公告](https://www.anthropic.com/news/series-h) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/series-h</span>
 
-88. [Anthropic PBC：公开Form S-1注册声明](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) · www.sec.gov  2026-10-26；含未经审计中期财务。申请文件不等于发行生效、定价或交割。
+89. [Anthropic PBC：公开Form S-1注册声明](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) · www.sec.gov  2026-10-26；含未经审计中期财务。申请文件不等于发行生效、定价或交割。
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm</span>
 
-89. [6/1初始方案](https://www.sec.gov/Archives/edgar/data/1652044/000119312526251733/d160205dfwp.htm) · www.sec.gov
+90. [6/1初始方案](https://www.sec.gov/Archives/edgar/data/1652044/000119312526251733/d160205dfwp.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1652044/000119312526251733/d160205dfwp.htm</span>
 
-90. [Alphabet Q2 10-Q，现金流表及股本附注](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm) · www.sec.gov
+91. [Alphabet Q2 10-Q，现金流表及股本附注](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm</span>
 
-91. [ATM补充文件](https://www.sec.gov/Archives/edgar/data/1652044/000119312526336853/d140593d424b5.htm) · www.sec.gov
+92. [ATM补充文件](https://www.sec.gov/Archives/edgar/data/1652044/000119312526336853/d140593d424b5.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1652044/000119312526336853/d140593d424b5.htm</span>
 
-92. [Q3 10-Q，资产负债表及投资附注](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm) · www.sec.gov
+93. [Q3 10-Q，资产负债表及投资附注](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm</span>
 
-93. [OpenAI广告业务公告](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/) · openai.com
+94. [OpenAI广告业务公告](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/) · openai.com
 
     <span class="ref-url">https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/</span>
 
-94. [OpenAI广告与测量更新](https://openai.com/index/new-chatgpt-ads-format-and-measurement/) · openai.com
+95. [OpenAI广告与测量更新](https://openai.com/index/new-chatgpt-ads-format-and-measurement/) · openai.com
 
     <span class="ref-url">https://openai.com/index/new-chatgpt-ads-format-and-measurement/</span>
 
-95. [ChatGPT广告系统说明](https://openai.com/index/building-chatgpt-ad-stack/) · openai.com
+96. [ChatGPT广告系统说明](https://openai.com/index/building-chatgpt-ad-stack/) · openai.com
 
     <span class="ref-url">https://openai.com/index/building-chatgpt-ad-stack/</span>
 
-96. [OpenAI3月公告](https://openai.com/index/accelerating-the-next-phase-ai/) · openai.com
+97. [OpenAI3月公告](https://openai.com/index/accelerating-the-next-phase-ai/) · openai.com
 
     <span class="ref-url">https://openai.com/index/accelerating-the-next-phase-ai/</span>
 
-97. [Anthropic4月公告](https://www.anthropic.com/news/anthropic-amazon-compute) · www.anthropic.com
+98. [Anthropic4月公告](https://www.anthropic.com/news/anthropic-amazon-compute) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/anthropic-amazon-compute</span>
 
-98. [Claude Code2月披露](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation) · www.anthropic.com
+99. [Claude Code2月披露](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation</span>
 
-99. [Microsoft 7月官方电话会](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4) · www.microsoft.com
+100. [Microsoft 7月官方电话会](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4) · www.microsoft.com
 
     <span class="ref-url">https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4</span>
 
-100. [SlashData2025人口研究](https://www.slashdata.co/post/global-developer-population-trends-2025-how-many-developers-are-there) · www.slashdata.co
+101. [SlashData2025人口研究](https://www.slashdata.co/post/global-developer-population-trends-2025-how-many-developers-are-there) · www.slashdata.co
 
     <span class="ref-url">https://www.slashdata.co/post/global-developer-population-trends-2025-how-many-developers-are-there</span>
 
-101. [人口口径页](https://www.slashdata.co/research/developer-population) · www.slashdata.co
+102. [人口口径页](https://www.slashdata.co/research/developer-population) · www.slashdata.co
 
     <span class="ref-url">https://www.slashdata.co/research/developer-population</span>
 
-102. [GitHub计费方案公告](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/) · github.blog
+103. [GitHub计费方案公告](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/) · github.blog
 
     <span class="ref-url">https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/</span>
 
-103. [GitHub计费上线说明](https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/) · github.blog
+104. [GitHub计费上线说明](https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/) · github.blog
 
     <span class="ref-url">https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/</span>
 
-104. [Cursor融资原稿](https://cursor.com/blog/series-d) · cursor.com
+105. [Cursor融资原稿](https://cursor.com/blog/series-d) · cursor.com
 
     <span class="ref-url">https://cursor.com/blog/series-d</span>
 
-105. [收购完成公告](https://cursor.com/blog/joining-spacex) · cursor.com
+106. [收购完成公告](https://cursor.com/blog/joining-spacex) · cursor.com
 
     <span class="ref-url">https://cursor.com/blog/joining-spacex</span>
 
-106. [当前价目](https://cursor.com/pricing) · cursor.com
+107. [当前价目](https://cursor.com/pricing) · cursor.com
 
     <span class="ref-url">https://cursor.com/pricing</span>
 
-107. [微软7月电话会](https://www.microsoft.com/en-us/Investor/events/fy-2026/earnings-fy-2026-q4) · www.microsoft.com
+108. [微软7月电话会](https://www.microsoft.com/en-us/Investor/events/fy-2026/earnings-fy-2026-q4) · www.microsoft.com
 
     <span class="ref-url">https://www.microsoft.com/en-us/Investor/events/fy-2026/earnings-fy-2026-q4</span>
 
-108. [Replit目标公告](https://replit.com/blog/replit-raises-400-million-dollars) · replit.com
+109. [Replit目标公告](https://replit.com/blog/replit-raises-400-million-dollars) · replit.com
 
     <span class="ref-url">https://replit.com/blog/replit-raises-400-million-dollars</span>
 
-109. [《Management Science》研究原文](https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535) · pubsonline.informs.org
+110. [《Management Science》研究原文](https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535) · pubsonline.informs.org
 
     <span class="ref-url">https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535</span>
 
-110. [METR 随机实验](https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf) · metr.org
+111. [METR 随机实验](https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf) · metr.org
 
     <span class="ref-url">https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf</span>
 
-111. [后续实验说明](https://metr.org/blog/2026-02-24-uplift-update/) · metr.org
+112. [后续实验说明](https://metr.org/blog/2026-02-24-uplift-update/) · metr.org
 
     <span class="ref-url">https://metr.org/blog/2026-02-24-uplift-update/</span>
 
-112. [Chen–Stratton作者修订稿](https://fion.ac/jellyfish.pdf) · fion.ac
+113. [Chen–Stratton作者修订稿](https://fion.ac/jellyfish.pdf) · fion.ac
 
     <span class="ref-url">https://fion.ac/jellyfish.pdf</span>
 
-113. [Stanford原论文，2026年8月版](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf) · digitaleconomy.stanford.edu
+114. [Stanford原论文，2026年8月版](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf) · digitaleconomy.stanford.edu
 
     <span class="ref-url">https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf</span>
 
-114. [Salesforce FY27Q2财报](https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/) · www.salesforce.com
+115. [Salesforce FY27Q2财报](https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/) · www.salesforce.com
 
     <span class="ref-url">https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/</span>
 
-115. [OpenAI—ServiceNow公告及可用时间](https://openai.com/index/openai-servicenow-partnership-expansion/) · openai.com
+116. [OpenAI—ServiceNow公告及可用时间](https://openai.com/index/openai-servicenow-partnership-expansion/) · openai.com
 
     <span class="ref-url">https://openai.com/index/openai-servicenow-partnership-expansion/</span>
 
-116. [Harvey7月公告](https://www.harvey.ai/blog/harvey-announces-strategic-investment-from-goldman-sachs-and-jp-morgan) · www.harvey.ai
+117. [Harvey7月公告](https://www.harvey.ai/blog/harvey-announces-strategic-investment-from-goldman-sachs-and-jp-morgan) · www.harvey.ai
 
     <span class="ref-url">https://www.harvey.ai/blog/harvey-announces-strategic-investment-from-goldman-sachs-and-jp-morgan</span>
 
-117. [9月公告](https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence) · www.harvey.ai
+118. [9月公告](https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence) · www.harvey.ai
 
     <span class="ref-url">https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence</span>
 
-118. [AlphaSense Q2 ARR披露](https://www.alpha-sense.com/press/alphasense-named-the-only-leader-in-market-and-competitive-intelligence-platforms/) · www.alpha-sense.com
+119. [AlphaSense Q2 ARR披露](https://www.alpha-sense.com/press/alphasense-named-the-only-leader-in-market-and-competitive-intelligence-platforms/) · www.alpha-sense.com
 
     <span class="ref-url">https://www.alpha-sense.com/press/alphasense-named-the-only-leader-in-market-and-competitive-intelligence-platforms/</span>
 
-119. [AlphaSense 10月发布](https://www.alpha-sense.com/press/alphasense-adds-over-10000-investment-banking-users-in-most-recent-quarter/) · www.alpha-sense.com
+120. [AlphaSense 10月发布](https://www.alpha-sense.com/press/alphasense-adds-over-10000-investment-banking-users-in-most-recent-quarter/) · www.alpha-sense.com
 
     <span class="ref-url">https://www.alpha-sense.com/press/alphasense-adds-over-10000-investment-banking-users-in-most-recent-quarter/</span>
 
-120. [ElevenLabs：5亿美元ARR及新投资者公告](https://elevenlabs.io/blog/500m-arr-and-new-investors) · elevenlabs.io  2026-05-05公告，页面后标8/31更新；正文数据仍指前四个月。
+121. [ElevenLabs：5亿美元ARR及新投资者公告](https://elevenlabs.io/blog/500m-arr-and-new-investors) · elevenlabs.io  2026-05-05公告，页面后标8/31更新；正文数据仍指前四个月。
 
     <span class="ref-url">https://elevenlabs.io/blog/500m-arr-and-new-investors</span>
 
-121. [ElevenLabs9月公告](https://elevenlabs.io/blog/tender-22bn) · elevenlabs.io
+122. [ElevenLabs9月公告](https://elevenlabs.io/blog/tender-22bn) · elevenlabs.io
 
     <span class="ref-url">https://elevenlabs.io/blog/tender-22bn</span>
 
-122. [MiniMax资源包条件](https://platform.minimax.io/docs/pricing/overview) · platform.minimax.io
+123. [MiniMax资源包条件](https://platform.minimax.io/docs/pricing/overview) · platform.minimax.io
 
     <span class="ref-url">https://platform.minimax.io/docs/pricing/overview</span>
 
-123. [Duolingo Q2 10-Q，第24—27页及现金流表](https://www.sec.gov/Archives/edgar/data/1562088/000162828026053603/duol-20260630.htm) · www.sec.gov
+124. [Duolingo Q2 10-Q，第24—27页及现金流表](https://www.sec.gov/Archives/edgar/data/1562088/000162828026053603/duol-20260630.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1562088/000162828026053603/duol-20260630.htm</span>
 
-124. [Tempus Q2财报，第1—2页](https://investors.tempus.com/files/doc_news/2026/07/Tempus-Reports-Second-Quarter-2026-Results.pdf) · investors.tempus.com
+125. [Tempus Q2财报，第1—2页](https://investors.tempus.com/files/doc_news/2026/07/Tempus-Reports-Second-Quarter-2026-Results.pdf) · investors.tempus.com
 
     <span class="ref-url">https://investors.tempus.com/files/doc_news/2026/07/Tempus-Reports-Second-Quarter-2026-Results.pdf</span>
 
-125. [Pony.ai Q2财报](https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-second-quarter-2026-financial-results-total) · ir.pony.ai
+126. [Pony.ai Q2财报](https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-second-quarter-2026-financial-results-total) · ir.pony.ai
 
     <span class="ref-url">https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-second-quarter-2026-financial-results-total</span>
 
-126. [Anthropic药研合作原文](https://www.anthropic.com/research/early-progress-drug-development) · www.anthropic.com
+127. [Anthropic药研合作原文](https://www.anthropic.com/research/early-progress-drug-development) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/research/early-progress-drug-development</span>
 
-127. [科研计划与免费额度](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions) · www.anthropic.com
+128. [科研计划与免费额度](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions</span>
 
-128. [10月30日Rosalind发布记录](https://developers.openai.com/api/docs/changelog) · developers.openai.com
+129. [10月30日Rosalind发布记录](https://developers.openai.com/api/docs/changelog) · developers.openai.com
 
     <span class="ref-url">https://developers.openai.com/api/docs/changelog</span>
 
-129. [OpenAI标准API价目，短上下文档](https://developers.openai.com/api/docs/pricing) · developers.openai.com
+130. [OpenAI标准API价目，短上下文档](https://developers.openai.com/api/docs/pricing) · developers.openai.com
 
     <span class="ref-url">https://developers.openai.com/api/docs/pricing</span>
 
-130. [访问与用途范围](https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research) · help.openai.com
+131. [访问与用途范围](https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research) · help.openai.com
 
     <span class="ref-url">https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research</span>
 
-131. [Anthropic—GSA协议说明](https://www.anthropic.com/news/expanding-partnership-gsa) · www.anthropic.com
+132. [Anthropic—GSA协议说明](https://www.anthropic.com/news/expanding-partnership-gsa) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/news/expanding-partnership-gsa</span>
 
-132. [Character.ai官方公告及FAQ](https://blog.character.ai/an-update-on-character-ai/) · blog.character.ai
+133. [Character.ai官方公告及FAQ](https://blog.character.ai/an-update-on-character-ai/) · blog.character.ai
 
     <span class="ref-url">https://blog.character.ai/an-update-on-character-ai/</span>
 
-133. [法院Doc 18，第4—5、11—12页](https://cases.stretto.com/public/x936/14939/PLEADINGS/1493910132680000000119.pdf) · cases.stretto.com
+134. [法院Doc 18，第4—5、11—12页](https://cases.stretto.com/public/x936/14939/PLEADINGS/1493910132680000000119.pdf) · cases.stretto.com
 
     <span class="ref-url">https://cases.stretto.com/public/x936/14939/PLEADINGS/1493910132680000000119.pdf</span>
 
-134. [百度Q2财报，业务指标及脚注2](https://www.sec.gov/Archives/edgar/data/1329099/000119312526355431/d112854dex991.htm) · www.sec.gov
+135. [百度Q2财报，业务指标及脚注2](https://www.sec.gov/Archives/edgar/data/1329099/000119312526355431/d112854dex991.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1329099/000119312526355431/d112854dex991.htm</span>
 
-135. [阿里6月季报，第2、6—9页](https://data.alibabagroup.com/ecms-files/1532295521/fa5d65fc-9b3e-4e82-a8fc-4ce1c3e2c407/Alibaba%20Group%20Announces%20June%20Quarter%202026%20Results.pdf) · data.alibabagroup.com
+136. [阿里6月季报，第2、6—9页](https://data.alibabagroup.com/ecms-files/1532295521/fa5d65fc-9b3e-4e82-a8fc-4ce1c3e2c407/Alibaba%20Group%20Announces%20June%20Quarter%202026%20Results.pdf) · data.alibabagroup.com
 
     <span class="ref-url">https://data.alibabagroup.com/ecms-files/1532295521/fa5d65fc-9b3e-4e82-a8fc-4ce1c3e2c407/Alibaba%20Group%20Announces%20June%20Quarter%202026%20Results.pdf</span>
 
-136. [Fable/Mythos 5.1发布说明](https://www.anthropic.com/claude-fable-and-mythos-5-1) · www.anthropic.com
+137. [Fable/Mythos 5.1发布说明](https://www.anthropic.com/claude-fable-and-mythos-5-1) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/claude-fable-and-mythos-5-1</span>
 
-137. [Opus 5.5发布与价目](https://www.anthropic.com/claude-opus-5-5) · www.anthropic.com
+138. [Opus 5.5发布与价目](https://www.anthropic.com/claude-opus-5-5) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/claude-opus-5-5</span>
 
-138. [Sonnet 5.5发布](https://www.anthropic.com/claude-sonnet-5-5) · www.anthropic.com
+139. [Sonnet 5.5发布](https://www.anthropic.com/claude-sonnet-5-5) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/claude-sonnet-5-5</span>
 
-139. [Haiku 5.5定位与测试条件](https://www.anthropic.com/claude-haiku-5-5) · www.anthropic.com
+140. [Haiku 5.5定位与测试条件](https://www.anthropic.com/claude-haiku-5-5) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/claude-haiku-5-5</span>
 
-140. [官方定价与分档](https://platform.claude.com/docs/en/about-claude/pricing) · platform.claude.com
+141. [官方定价与分档](https://platform.claude.com/docs/en/about-claude/pricing) · platform.claude.com
 
     <span class="ref-url">https://platform.claude.com/docs/en/about-claude/pricing</span>
 
-141. [Google部署与防护说明](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/) · blog.google
+142. [Google部署与防护说明](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/) · blog.google
 
     <span class="ref-url">https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/</span>
 
-142. [9月29日GPT-6.1 Sol发布](https://openai.com/index/introducing-gpt-6-1-sol/) · openai.com
+143. [9月29日GPT-6.1 Sol发布](https://openai.com/index/introducing-gpt-6-1-sol/) · openai.com
 
     <span class="ref-url">https://openai.com/index/introducing-gpt-6-1-sol/</span>
 
-143. [GPT-6.1 Terra发布与测试条件](https://openai.com/index/introducing-gpt-6-1-terra/) · openai.com
+144. [GPT-6.1 Terra发布与测试条件](https://openai.com/index/introducing-gpt-6-1-terra/) · openai.com
 
     <span class="ref-url">https://openai.com/index/introducing-gpt-6-1-terra/</span>
 
-144. [Gemini 4 Argon发布与促销脚注](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/) · blog.google
+145. [Gemini 4 Argon发布与促销脚注](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/) · blog.google
 
     <span class="ref-url">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/</span>
 
-145. [DeepSeek官方价目及别名说明](https://api-docs.deepseek.com/quick_start/pricing/) · api-docs.deepseek.com
+146. [DeepSeek官方价目及别名说明](https://api-docs.deepseek.com/quick_start/pricing/) · api-docs.deepseek.com
 
     <span class="ref-url">https://api-docs.deepseek.com/quick_start/pricing/</span>
 
-146. [Carbon发布及访问范围](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) · blog.google
+147. [Carbon发布及访问范围](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) · blog.google
 
     <span class="ref-url">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/</span>
 
-147. [Microsoft 9月25日公告，“Managing AI spend”](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) · blogs.microsoft.com
+148. [Microsoft 9月25日公告，“Managing AI spend”](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) · blogs.microsoft.com
 
     <span class="ref-url">https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/</span>
 
-148. [额度规则与有效期](https://developers.openai.com/api/docs/guides/chatgpt-api-credits) · developers.openai.com
+149. [额度规则与有效期](https://developers.openai.com/api/docs/guides/chatgpt-api-credits) · developers.openai.com
 
     <span class="ref-url">https://developers.openai.com/api/docs/guides/chatgpt-api-credits</span>
 
-149. [国家广电总局正式办法，第五、十七、三十四条](https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html) · www.nrta.gov.cn
+150. [国家广电总局正式办法，第五、十七、三十四条](https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html) · www.nrta.gov.cn
 
     <span class="ref-url">https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html</span>
 
-150. [QuestMobile报告及原图](https://www.questmobile.com.cn/research/report/2041710682848727041/) · www.questmobile.com.cn
+151. [QuestMobile报告及原图](https://www.questmobile.com.cn/research/report/2041710682848727041/) · www.questmobile.com.cn
 
     <span class="ref-url">https://www.questmobile.com.cn/research/report/2041710682848727041/</span>
 
-151. [协会PDF，印刷第8页](https://www.cnsa.cn/module/download/downfile.jsp?classid=0&filename=d2617fc1d3d742248c26765b0230b970.pdf) · www.cnsa.cn
+152. [协会PDF，印刷第8页](https://www.cnsa.cn/module/download/downfile.jsp?classid=0&filename=d2617fc1d3d742248c26765b0230b970.pdf) · www.cnsa.cn
 
     <span class="ref-url">https://www.cnsa.cn/module/download/downfile.jsp?classid=0&amp;filename=d2617fc1d3d742248c26765b0230b970.pdf</span>
 
-152. [Omdia正式发布](https://omdia.tech.informa.com/pr/2026/feb/microdramas-overtake-streamers-on-mobile-engagement-says-omdia) · omdia.tech.informa.com
+153. [Omdia正式发布](https://omdia.tech.informa.com/pr/2026/feb/microdramas-overtake-streamers-on-mobile-engagement-says-omdia) · omdia.tech.informa.com
 
     <span class="ref-url">https://omdia.tech.informa.com/pr/2026/feb/microdramas-overtake-streamers-on-mobile-engagement-says-omdia</span>
 
-153. [Sensor Tower报告及方法说明](https://sensortower.com/blog/state-of-short-drama-apps-2026-report) · sensortower.com
+154. [Sensor Tower报告及方法说明](https://sensortower.com/blog/state-of-short-drama-apps-2026-report) · sensortower.com
 
     <span class="ref-url">https://sensortower.com/blog/state-of-short-drama-apps-2026-report</span>
 
-154. [HOLYWATER报告入口](https://www.holywater.tech/report) · www.holywater.tech
+155. [HOLYWATER报告入口](https://www.holywater.tech/report) · www.holywater.tech
 
     <span class="ref-url">https://www.holywater.tech/report</span>
 
-155. [HOLYWATER与Owl & Co正式发布稿](https://www.globenewswire.com/fr/news-release/2026/07/23/3332522/0/en/holywater-tech-and-owl-co-publish-first-industry-report-on-the-vertical-series-audience.html) · www.globenewswire.com  新闻分发或转载平台，不能视为新增独立经营证据。
+156. [HOLYWATER与Owl & Co正式发布稿](https://www.globenewswire.com/fr/news-release/2026/07/23/3332522/0/en/holywater-tech-and-owl-co-publish-first-industry-report-on-the-vertical-series-audience.html) · www.globenewswire.com  新闻分发或转载平台，不能视为新增独立经营证据。
 
     <span class="ref-url">https://www.globenewswire.com/fr/news-release/2026/07/23/3332522/0/en/holywater-tech-and-owl-co-publish-first-industry-report-on-the-vertical-series-audience.html</span>
 
-156. [Google Cloud的HOLYWATER案例](https://cloud.google.com/customers/holywater) · cloud.google.com
+157. [Google Cloud的HOLYWATER案例](https://cloud.google.com/customers/holywater) · cloud.google.com
 
     <span class="ref-url">https://cloud.google.com/customers/holywater</span>
 
-157. [Streaming Radar对HOLYWATER的访谈](https://www.streaming-radar.com/p/interview-with-illia-berestovskyi-holywater-tech) · www.streaming-radar.com
+158. [Streaming Radar对HOLYWATER的访谈](https://www.streaming-radar.com/p/interview-with-illia-berestovskyi-holywater-tech) · www.streaming-radar.com
 
     <span class="ref-url">https://www.streaming-radar.com/p/interview-with-illia-berestovskyi-holywater-tech</span>
 
-158. [火山模型价表及秒价示例](https://docs.volcengine.com/docs/ark/model-pricing?lang=zh) · docs.volcengine.com
+159. [火山模型价表及秒价示例](https://docs.volcengine.com/docs/ark/model-pricing?lang=zh) · docs.volcengine.com
 
     <span class="ref-url">https://docs.volcengine.com/docs/ark/model-pricing?lang=zh</span>
 
-159. [BytePlus官网刊例](https://www.byteplus.com/en/) · www.byteplus.com
+160. [BytePlus官网刊例](https://www.byteplus.com/en/) · www.byteplus.com
 
     <span class="ref-url">https://www.byteplus.com/en/</span>
 
-160. [可灵官方采购入口](https://kling.ai/dev/pricing) · kling.ai
+161. [可灵官方采购入口](https://kling.ai/dev/pricing) · kling.ai
 
     <span class="ref-url">https://kling.ai/dev/pricing</span>
 
-161. [Cloudflare自营渠道价](https://developers.cloudflare.com/ai/models/klingai/kling-v4/) · developers.cloudflare.com
+162. [Cloudflare自营渠道价](https://developers.cloudflare.com/ai/models/klingai/kling-v4/) · developers.cloudflare.com
 
     <span class="ref-url">https://developers.cloudflare.com/ai/models/klingai/kling-v4/</span>
 
-162. [Runway Dev价格](https://docs.dev.runwayml.com/guides/pricing/) · docs.dev.runwayml.com
+163. [Runway Dev价格](https://docs.dev.runwayml.com/guides/pricing/) · docs.dev.runwayml.com
 
     <span class="ref-url">https://docs.dev.runwayml.com/guides/pricing/</span>
 
-163. [Google Cloud现行价格表](https://cloud.google.com/model-garden/pricing) · cloud.google.com
+164. [Google Cloud现行价格表](https://cloud.google.com/model-garden/pricing) · cloud.google.com
 
     <span class="ref-url">https://cloud.google.com/model-garden/pricing</span>
 
-164. [火山资源包活动](https://www.volcengine.com/activity/seedance25) · www.volcengine.com
+165. [火山资源包活动](https://www.volcengine.com/activity/seedance25) · www.volcengine.com
 
     <span class="ref-url">https://www.volcengine.com/activity/seedance25</span>
 
-165. [活动规则](https://docs.volcengine.com/docs/acitvity-rule/seedance-25?lang=zh) · docs.volcengine.com
+166. [活动规则](https://docs.volcengine.com/docs/acitvity-rule/seedance-25?lang=zh) · docs.volcengine.com
 
     <span class="ref-url">https://docs.volcengine.com/docs/acitvity-rule/seedance-25?lang=zh</span>
 
-166. [MiniMax招股书，印刷第6、416页](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf) · www1.hkexnews.hk
+167. [MiniMax招股书，印刷第6、416页](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf) · www1.hkexnews.hk
 
     <span class="ref-url">https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf</span>
 
-167. [2025年度经审计业绩及2024比较数](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030202838_c.pdf) · www.hkexnews.hk
+168. [2025年度经审计业绩及2024比较数](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030202838_c.pdf) · www.hkexnews.hk
 
     <span class="ref-url">https://www.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030202838_c.pdf</span>
 
-168. [中期业绩地域与资金说明，第5、8页](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf) · www1.hkexnews.hk
+169. [中期业绩地域与资金说明，第5、8页](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf) · www1.hkexnews.hk
 
     <span class="ref-url">https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf</span>
 
-169. [公司原始经营发布](https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160) · www.minimax.io
+170. [公司原始经营发布](https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160) · www.minimax.io
 
     <span class="ref-url">https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160</span>
 
-170. [Google Cloud服务专用条款](https://cloud.google.com/terms/service-terms) · cloud.google.com
+171. [Google Cloud服务专用条款](https://cloud.google.com/terms/service-terms) · cloud.google.com
 
     <span class="ref-url">https://cloud.google.com/terms/service-terms</span>
 
-171. [H3许可原文](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) · huggingface.co
+172. [H3许可原文](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) · huggingface.co
 
     <span class="ref-url">https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE</span>
 
-172. [官方额外许可申请入口](https://platform.minimax.io/h3-license) · platform.minimax.io
+173. [官方额外许可申请入口](https://platform.minimax.io/h3-license) · platform.minimax.io
 
     <span class="ref-url">https://platform.minimax.io/h3-license</span>
 
-173. [美国版权局AI报告页面](https://www.copyright.gov/ai/) · www.copyright.gov
+174. [美国版权局AI报告页面](https://www.copyright.gov/ai/) · www.copyright.gov
 
     <span class="ref-url">https://www.copyright.gov/ai/</span>
 
-174. [Part 2结论](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) · www.copyright.gov
+175. [Part 2结论](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) · www.copyright.gov
 
     <span class="ref-url">https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf</span>
 
-175. [6月官方公告](https://openai.com/index/codex-for-knowledge-work/) · openai.com
+176. [6月官方公告](https://openai.com/index/codex-for-knowledge-work/) · openai.com
 
     <span class="ref-url">https://openai.com/index/codex-for-knowledge-work/</span>
 
-176. [10月官方更新记录](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · help.openai.com
+177. [10月官方更新记录](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · help.openai.com
 
     <span class="ref-url">https://help.openai.com/en/articles/6825453-chatgpt-release-notes</span>
 
-177. [Agent账单文档](https://docs.replit.com/billing/ai-billing) · docs.replit.com
+178. [Agent账单文档](https://docs.replit.com/billing/ai-billing) · docs.replit.com
 
     <span class="ref-url">https://docs.replit.com/billing/ai-billing</span>
 
-178. [NBER论文原件](https://www.ftc.gov/system/files/ftc_gov/pdf/musolffdemireryang.pdf) · www.ftc.gov
+179. [NBER论文原件](https://www.ftc.gov/system/files/ftc_gov/pdf/musolffdemireryang.pdf) · www.ftc.gov
 
     <span class="ref-url">https://www.ftc.gov/system/files/ftc_gov/pdf/musolffdemireryang.pdf</span>
 
-179. [METR维护者验收研究及样本限制](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/) · metr.org
+180. [METR维护者验收研究及样本限制](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/) · metr.org
 
     <span class="ref-url">https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/</span>
 
-180. [Epoch/METR MirrorCode原始研究](https://epoch.ai/publications/mirrorcode-preliminary-results) · epoch.ai
+181. [Epoch/METR MirrorCode原始研究](https://epoch.ai/publications/mirrorcode-preliminary-results) · epoch.ai
 
     <span class="ref-url">https://epoch.ai/publications/mirrorcode-preliminary-results</span>
 
-181. [BIS原研究及作者关系](https://www.bis.org/publications/working-paper-1208-generative-ai-and-labour-productivity-field-experiment-coding) · www.bis.org
+182. [BIS原研究及作者关系](https://www.bis.org/publications/working-paper-1208-generative-ai-and-labour-productivity-field-experiment-coding) · www.bis.org
 
     <span class="ref-url">https://www.bis.org/publications/working-paper-1208-generative-ai-and-labour-productivity-field-experiment-coding</span>
 
-182. [Fed原始论文](https://www.federalreserve.gov/econres/feds/files/2026018pap.pdf) · www.federalreserve.gov
+183. [Fed原始论文](https://www.federalreserve.gov/econres/feds/files/2026018pap.pdf) · www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/econres/feds/files/2026018pap.pdf</span>
 
-183. [Epoch原始结果](https://epoch.ai/publications/one-in-five-workers-delegate-work-to-ai) · epoch.ai
+184. [Epoch原始结果](https://epoch.ai/publications/one-in-five-workers-delegate-work-to-ai) · epoch.ai
 
     <span class="ref-url">https://epoch.ai/publications/one-in-five-workers-delegate-work-to-ai</span>
 
-184. [Ipsos样本说明](https://www.ipsos.com/en-us/epoch-ai-ipsos-august-2026-poll) · www.ipsos.com
+185. [Ipsos样本说明](https://www.ipsos.com/en-us/epoch-ai-ipsos-august-2026-poll) · www.ipsos.com
 
     <span class="ref-url">https://www.ipsos.com/en-us/epoch-ai-ipsos-august-2026-poll</span>
 
-185. [Block提交SEC的股东信](https://www.sec.gov/Archives/edgar/data/1512673/000119312526076557/d108590dex991.htm) · www.sec.gov
+186. [Block提交SEC的股东信](https://www.sec.gov/Archives/edgar/data/1512673/000119312526076557/d108590dex991.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1512673/000119312526076557/d108590dex991.htm</span>
 
-186. [Amazon CEO说明](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai) · www.aboutamazon.com
+187. [Amazon CEO说明](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai) · www.aboutamazon.com
 
     <span class="ref-url">https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai</span>
 
-187. [Amazon组织调整公告](https://www.aboutamazon.com/news/company-news/amazon-layoffs-corporate-jan-2026) · www.aboutamazon.com
+188. [Amazon组织调整公告](https://www.aboutamazon.com/news/company-news/amazon-layoffs-corporate-jan-2026) · www.aboutamazon.com
 
     <span class="ref-url">https://www.aboutamazon.com/news/company-news/amazon-layoffs-corporate-jan-2026</span>
 
-188. [Accenture2026年报](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm) · www.sec.gov
+189. [Accenture2026年报](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm</span>
 
-189. [技能形成研究](https://www.anthropic.com/research/AI-assistance-coding-skills) · www.anthropic.com
+190. [技能形成研究](https://www.anthropic.com/research/AI-assistance-coding-skills) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/research/AI-assistance-coding-skills</span>
 
-190. [BLS职业工资](https://www.bls.gov/ooh/Computer-and-Information-Technology/software-developers.htm) · www.bls.gov
+191. [BLS职业工资](https://www.bls.gov/ooh/Computer-and-Information-Technology/software-developers.htm) · www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/ooh/Computer-and-Information-Technology/software-developers.htm</span>
 
-191. [BLS雇主成本](https://www.bls.gov/ecec/) · www.bls.gov
+192. [BLS雇主成本](https://www.bls.gov/ecec/) · www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/ecec/</span>
 
-192. [国家统计局2025年工资原表](https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html) · www.stats.gov.cn
+193. [国家统计局2025年工资原表](https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html) · www.stats.gov.cn
 
     <span class="ref-url">https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html</span>
 
-193. [客服研究原文](https://academic.oup.com/qje/article/140/2/889/7990658) · academic.oup.com
+194. [客服研究原文](https://academic.oup.com/qje/article/140/2/889/7990658) · academic.oup.com
 
     <span class="ref-url">https://academic.oup.com/qje/article/140/2/889/7990658</span>
 
-194. [Microsoft 2026年报](https://www.microsoft.com/investor/reports/ar26/) · www.microsoft.com
+195. [Microsoft 2026年报](https://www.microsoft.com/investor/reports/ar26/) · www.microsoft.com
 
     <span class="ref-url">https://www.microsoft.com/investor/reports/ar26/</span>
 
-195. [Salesforce FY27Q2财报](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx) · investor.salesforce.com
+196. [Salesforce FY27Q2财报](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx) · investor.salesforce.com
 
     <span class="ref-url">https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx</span>
 
-196. [ServiceNow Q3财报](https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx) · investor.servicenow.com
+197. [ServiceNow Q3财报](https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx) · investor.servicenow.com
 
     <span class="ref-url">https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx</span>
 
-197. [公司投资者关系日程](https://investors.duolingo.com/) · investors.duolingo.com
+198. [公司投资者关系日程](https://investors.duolingo.com/) · investors.duolingo.com
 
     <span class="ref-url">https://investors.duolingo.com/</span>
 
-198. [Duolingo Q2股东信，第4、8—10页](https://www.sec.gov/Archives/edgar/data/1562088/000162828026053299/q2fy26duolingo6-30x26share.htm) · www.sec.gov
+199. [Duolingo Q2股东信，第4、8—10页](https://www.sec.gov/Archives/edgar/data/1562088/000162828026053299/q2fy26duolingo6-30x26share.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1562088/000162828026053299/q2fy26duolingo6-30x26share.htm</span>
 
-199. [Amazon9月24日制造设施公告](https://press.aboutamazon.com/job-creation-and-investment/2026/9/amazon-to-create-300-high-paying-jobs-at-new-advanced-manufacturing-facility-in-greenwood-indiana) · press.aboutamazon.com
+200. [Amazon9月24日制造设施公告](https://press.aboutamazon.com/job-creation-and-investment/2026/9/amazon-to-create-300-high-paying-jobs-at-new-advanced-manufacturing-facility-in-greenwood-indiana) · press.aboutamazon.com
 
     <span class="ref-url">https://press.aboutamazon.com/job-creation-and-investment/2026/9/amazon-to-create-300-high-paying-jobs-at-new-advanced-manufacturing-facility-in-greenwood-indiana</span>
 
-200. [OpenAI 评测表及脚注](https://openai.com/index/gpt-6-astra/) · openai.com
+201. [OpenAI 评测表及脚注](https://openai.com/index/gpt-6-astra/) · openai.com
 
     <span class="ref-url">https://openai.com/index/gpt-6-astra/</span>
 
-201. [The Adolescence of Technology](https://darioamodei.com/essay/the-adolescence-of-technology) · darioamodei.com
+202. [The Adolescence of Technology](https://darioamodei.com/essay/the-adolescence-of-technology) · darioamodei.com
 
     <span class="ref-url">https://darioamodei.com/essay/the-adolescence-of-technology</span>
 
-202. [DeepMind 认知框架](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/measuring-progress-toward-agi/measuring-progress-toward-agi-a-cognitive-framework.pdf) · storage.googleapis.com
+203. [DeepMind 认知框架](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/measuring-progress-toward-agi/measuring-progress-toward-agi-a-cognitive-framework.pdf) · storage.googleapis.com
 
     <span class="ref-url">https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/measuring-progress-toward-agi/measuring-progress-toward-agi-a-cognitive-framework.pdf</span>
 
-203. [时间跨度拟合与修订说明](https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/) · metr.org
+204. [时间跨度拟合与修订说明](https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/) · metr.org
 
     <span class="ref-url">https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/</span>
 
-204. [9月架构发布](https://deepseek.com/en/news/deepseek-v4-1-flash/) · deepseek.com
+205. [9月架构发布](https://deepseek.com/en/news/deepseek-v4-1-flash/) · deepseek.com
 
     <span class="ref-url">https://deepseek.com/en/news/deepseek-v4-1-flash/</span>
 
-205. [Levels of AGI](https://arxiv.org/abs/2311.02462) · arxiv.org
+206. [Levels of AGI](https://arxiv.org/abs/2311.02462) · arxiv.org
 
     <span class="ref-url">https://arxiv.org/abs/2311.02462</span>
 
-206. [DeepMind 后AGI研究](https://deepmind.google/research/publications/239142/) · deepmind.google
+207. [DeepMind 后AGI研究](https://deepmind.google/research/publications/239142/) · deepmind.google
 
     <span class="ref-url">https://deepmind.google/research/publications/239142/</span>
 
-207. [OpenAI 安全说明](https://openai.com/index/safety-overview-gpt-6-astra/) · openai.com
+208. [OpenAI 安全说明](https://openai.com/index/safety-overview-gpt-6-astra/) · openai.com
 
     <span class="ref-url">https://openai.com/index/safety-overview-gpt-6-astra/</span>
 
-208. [系统卡与部署边界](https://deploymentsafety.openai.com/gpt-rosalind-6) · deploymentsafety.openai.com
+209. [系统卡与部署边界](https://deploymentsafety.openai.com/gpt-rosalind-6) · deploymentsafety.openai.com
 
     <span class="ref-url">https://deploymentsafety.openai.com/gpt-rosalind-6</span>
 
-209. [OpenAI训练与恢复说明](https://openai.com/index/path-to-astra/) · openai.com
+210. [OpenAI训练与恢复说明](https://openai.com/index/path-to-astra/) · openai.com
 
     <span class="ref-url">https://openai.com/index/path-to-astra/</span>
 
-210. [Google机器人技术演示及系统配置](https://developers.googleblog.com/gemini-4-argon-for-robotics/) · developers.googleblog.com
+211. [Google机器人技术演示及系统配置](https://developers.googleblog.com/gemini-4-argon-for-robotics/) · developers.googleblog.com
 
     <span class="ref-url">https://developers.googleblog.com/gemini-4-argon-for-robotics/</span>
 
-211. [Genie 4研究预览](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/) · deepmind.google
+212. [Genie 4研究预览](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/) · deepmind.google
 
     <span class="ref-url">https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/</span>
 
-212. [NVIDIA机器人平台公告](https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data/) · nvidianews.nvidia.com
+213. [NVIDIA机器人平台公告](https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data/) · nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data/</span>
 
-213. [AMD 季报](https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm) · www.sec.gov
+214. [AMD 季报](https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm</span>
 
-214. [Bradley–Terry评分说明](https://arxiv.org/html/2403.04132v1) · arxiv.org
+215. [Bradley–Terry评分说明](https://arxiv.org/html/2403.04132v1) · arxiv.org
 
     <span class="ref-url">https://arxiv.org/html/2403.04132v1</span>
 
-215. [Stanford 2026 AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report) · hai.stanford.edu
+216. [Stanford 2026 AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report) · hai.stanford.edu
 
     <span class="ref-url">https://hai.stanford.edu/ai-index/2026-ai-index-report</span>
 
-216. [DeepSeek 官方透明中心](https://www.deepseek.com/en/transparency/) · www.deepseek.com
+217. [DeepSeek 官方透明中心](https://www.deepseek.com/en/transparency/) · www.deepseek.com
 
     <span class="ref-url">https://www.deepseek.com/en/transparency/</span>
 
-217. [2026年4月24日适配公告](https://www.huaweicloud.com/news/2026/20260424172129152.html) · www.huaweicloud.com
+218. [2026年4月24日适配公告](https://www.huaweicloud.com/news/2026/20260424172129152.html) · www.huaweicloud.com
 
     <span class="ref-url">https://www.huaweicloud.com/news/2026/20260424172129152.html</span>
 
-218. [DeepSeek官方模型卡及许可](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) · huggingface.co
+219. [DeepSeek官方模型卡及许可](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) · huggingface.co
 
     <span class="ref-url">https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash</span>
 
-219. [Qwen官方模型卡](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B) · huggingface.co
+220. [Qwen官方模型卡](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B) · huggingface.co
 
     <span class="ref-url">https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B</span>
 
-220. [Qwen许可全文](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE) · huggingface.co
+221. [Qwen许可全文](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE) · huggingface.co
 
     <span class="ref-url">https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE</span>
 
-221. [阿里云版本更新通知](https://www.alibabacloud.com/en/notice/model_studio_update_notice_for_qwen38max_models_863) · www.alibabacloud.com
+222. [阿里云版本更新通知](https://www.alibabacloud.com/en/notice/model_studio_update_notice_for_qwen38max_models_863) · www.alibabacloud.com
 
     <span class="ref-url">https://www.alibabacloud.com/en/notice/model_studio_update_notice_for_qwen38max_models_863</span>
 
-222. [OpenAI Stargate](https://openai.com/index/stargate-community/) · openai.com
+223. [OpenAI Stargate](https://openai.com/index/stargate-community/) · openai.com
 
     <span class="ref-url">https://openai.com/index/stargate-community/</span>
 
-223. [NVIDIA—HUMAIN 公告](https://nvidianews.nvidia.com/news/saudi-arabia-and-nvidia-to-build-ai-factories-to-power-next-wave-of-intelligence-for-the-age-of-reasoning) · nvidianews.nvidia.com
+224. [NVIDIA—HUMAIN 公告](https://nvidianews.nvidia.com/news/saudi-arabia-and-nvidia-to-build-ai-factories-to-power-next-wave-of-intelligence-for-the-age-of-reasoning) · nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/saudi-arabia-and-nvidia-to-build-ai-factories-to-power-next-wave-of-intelligence-for-the-age-of-reasoning</span>
 
-224. [欧盟AI行动计划](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025DC0165) · eur-lex.europa.eu
+225. [欧盟AI行动计划](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025DC0165) · eur-lex.europa.eu
 
     <span class="ref-url">https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025DC0165</span>
 
-225. [欧委会AI Gigafactories](https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en) · commission.europa.eu
+226. [欧委会AI Gigafactories](https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en) · commission.europa.eu
 
     <span class="ref-url">https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en</span>
 
-226. [印度PIB公告](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229171&lang=1&reg=1) · www.pib.gov.in
+227. [印度PIB公告](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229171&lang=1&reg=1) · www.pib.gov.in
 
     <span class="ref-url">https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229171&amp;lang=1&amp;reg=1</span>
 
-227. [国家发展改革委政策解读](https://www.ndrc.gov.cn/xxgk/jd/jd/202508/t20250826_1400058.html) · www.ndrc.gov.cn
+228. [国家发展改革委政策解读](https://www.ndrc.gov.cn/xxgk/jd/jd/202508/t20250826_1400058.html) · www.ndrc.gov.cn
 
     <span class="ref-url">https://www.ndrc.gov.cn/xxgk/jd/jd/202508/t20250826_1400058.html</span>
 
-228. [美国国防部合同公告](https://www.defense.gov/News/Contracts/Contract/Article/4194643/) · www.defense.gov
+229. [美国国防部合同公告](https://www.defense.gov/News/Contracts/Contract/Article/4194643/) · www.defense.gov
 
     <span class="ref-url">https://www.defense.gov/News/Contracts/Contract/Article/4194643/</span>
 
-229. [METR红队研究、观察期及修复限定](https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/) · metr.org
+230. [METR红队研究、观察期及修复限定](https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/) · metr.org
 
     <span class="ref-url">https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/</span>
 
-230. [Stanford2026年8月就业修订](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/) · digitaleconomy.stanford.edu
+231. [Stanford2026年8月就业修订](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/) · digitaleconomy.stanford.edu
 
     <span class="ref-url">https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/</span>
 
-231. [Anthropic 研究与样本说明](https://www.anthropic.com/research/economic-index-march-2026-report) · www.anthropic.com
+232. [Anthropic 研究与样本说明](https://www.anthropic.com/research/economic-index-march-2026-report) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/research/economic-index-march-2026-report</span>
 
-232. [IMF 暴露度原文](https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity) · www.imf.org
+233. [IMF 暴露度原文](https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity) · www.imf.org
 
     <span class="ref-url">https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity</span>
 
-233. [IMF 2026技能研究](https://www.imf.org/en/blogs/articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work) · www.imf.org
+234. [IMF 2026技能研究](https://www.imf.org/en/blogs/articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work) · www.imf.org
 
     <span class="ref-url">https://www.imf.org/en/blogs/articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work</span>
 
-234. [IEA 2026更新](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary) · www.iea.org
+235. [IEA 2026更新](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary) · www.iea.org
 
     <span class="ref-url">https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary</span>
 
-235. [IEA 2025版](https://www.iea.org/reports/energy-and-ai/executive-summary) · www.iea.org
+236. [IEA 2025版](https://www.iea.org/reports/energy-and-ai/executive-summary) · www.iea.org
 
     <span class="ref-url">https://www.iea.org/reports/energy-and-ai/executive-summary</span>
 
-236. [IEA 10月政策与电力研究](https://www.iea.org/reports/powering-artificial-intelligence/executive-summary) · www.iea.org
+237. [IEA 10月政策与电力研究](https://www.iea.org/reports/powering-artificial-intelligence/executive-summary) · www.iea.org
 
     <span class="ref-url">https://www.iea.org/reports/powering-artificial-intelligence/executive-summary</span>
 
-237. [美国能源部Crane贷款](https://www.energy.gov/articles/energy-department-closes-loan-restart-nuclear-power-plant-pennsylvania) · www.energy.gov
+238. [美国能源部Crane贷款](https://www.energy.gov/articles/energy-department-closes-loan-restart-nuclear-power-plant-pennsylvania) · www.energy.gov
 
     <span class="ref-url">https://www.energy.gov/articles/energy-department-closes-loan-restart-nuclear-power-plant-pennsylvania</span>
 
-238. [欧委会7月31日实施说明](https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august) · digital-strategy.ec.europa.eu
+239. [欧委会7月31日实施说明](https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august) · digital-strategy.ec.europa.eu
 
     <span class="ref-url">https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august</span>
 
-239. [训练偏好公告](https://openai.com/index/helping-websites-express-ai-training-preferences/) · openai.com
+240. [训练偏好公告](https://openai.com/index/helping-websites-express-ai-training-preferences/) · openai.com
 
     <span class="ref-url">https://openai.com/index/helping-websites-express-ai-training-preferences/</span>
 
-240. [公司版权立场](https://openai.com/index/fair-use-benefits-everyone/) · openai.com
+241. [公司版权立场](https://openai.com/index/fair-use-benefits-everyone/) · openai.com
 
     <span class="ref-url">https://openai.com/index/fair-use-benefits-everyone/</span>
 
-241. [交易8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm) · www.sec.gov
+242. [交易8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm</span>
 
-242. [SEC披露日期](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/0001045810-26-000078-index.htm) · www.sec.gov
+243. [SEC披露日期](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/0001045810-26-000078-index.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/0001045810-26-000078-index.htm</span>
 
-243. [NVIDIA开放生态说明](https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/) · blogs.nvidia.com
+244. [NVIDIA开放生态说明](https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/) · blogs.nvidia.com
 
     <span class="ref-url">https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/</span>
 
-244. [NVIDIA测试说明](https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/) · blogs.nvidia.com
+245. [NVIDIA测试说明](https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/) · blogs.nvidia.com
 
     <span class="ref-url">https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/</span>
 
-245. [MLCommons方法与分析](https://mlcommons.org/2026/09/chairs-mlperf-inference-v6-1/) · mlcommons.org
+246. [MLCommons方法与分析](https://mlcommons.org/2026/09/chairs-mlperf-inference-v6-1/) · mlcommons.org
 
     <span class="ref-url">https://mlcommons.org/2026/09/chairs-mlperf-inference-v6-1/</span>
 
-246. [CoreWeave工程说明](https://www.coreweave.com/blog/cognition-becomes-first-customer-for-nvidia-vera-rubin-nvl72-on-coreweave-cloud) · www.coreweave.com
+247. [CoreWeave工程说明](https://www.coreweave.com/blog/cognition-becomes-first-customer-for-nvidia-vera-rubin-nvl72-on-coreweave-cloud) · www.coreweave.com
 
     <span class="ref-url">https://www.coreweave.com/blog/cognition-becomes-first-customer-for-nvidia-vera-rubin-nvl72-on-coreweave-cloud</span>
 
-247. [NVIDIA生产部署说明](https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/) · blogs.nvidia.com
+248. [NVIDIA生产部署说明](https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/) · blogs.nvidia.com
 
     <span class="ref-url">https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/</span>
 
-248. [NVIDIA与Oracle可用状态及扩展计划](https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure) · nvidianews.nvidia.com
+249. [NVIDIA与Oracle可用状态及扩展计划](https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure) · nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure</span>
 
-249. [AMD技术说明及测试脚注](https://rocm.blogs.amd.com/software-tools-optimization/mi455x-vs-mi355x/README.html) · rocm.blogs.amd.com
+250. [AMD技术说明及测试脚注](https://rocm.blogs.amd.com/software-tools-optimization/mi455x-vs-mi355x/README.html) · rocm.blogs.amd.com
 
     <span class="ref-url">https://rocm.blogs.amd.com/software-tools-optimization/mi455x-vs-mi355x/README.html</span>
 
-250. [GAO B-337935](https://www.gao.gov/products/b-337935) · www.gao.gov
+251. [GAO B-337935](https://www.gao.gov/products/b-337935) · www.gao.gov
 
     <span class="ref-url">https://www.gao.gov/products/b-337935</span>
 
-251. [BIS 2025年公告](https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-artificial-intelligence-diffusion-rule-strengthens-chip-related) · www.bis.gov
+252. [BIS 2025年公告](https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-artificial-intelligence-diffusion-rule-strengthens-chip-related) · www.bis.gov
 
     <span class="ref-url">https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-artificial-intelligence-diffusion-rule-strengthens-chip-related</span>
 
-252. [BIS 2026年1月13日公告](https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china) · www.bis.gov
+253. [BIS 2026年1月13日公告](https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china) · www.bis.gov
 
     <span class="ref-url">https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china</span>
 
-253. [BIS现行742条文](https://www.bis.gov/regulations/ear/742) · www.bis.gov
+254. [BIS现行742条文](https://www.bis.gov/regulations/ear/742) · www.bis.gov
 
     <span class="ref-url">https://www.bis.gov/regulations/ear/742</span>
 
-254. [BIS现行748附录证明要求](https://www.bis.gov/regulations/ear/748) · www.bis.gov
+255. [BIS现行748附录证明要求](https://www.bis.gov/regulations/ear/748) · www.bis.gov
 
     <span class="ref-url">https://www.bis.gov/regulations/ear/748</span>
 
-255. [BIS 5月31日正式指引](https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf) · www.bis.gov
+256. [BIS 5月31日正式指引](https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf) · www.bis.gov
 
     <span class="ref-url">https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf</span>
 
-256. [NVIDIA 8月26日展望](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027) · nvidianews.nvidia.com
+257. [NVIDIA 8月26日展望](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027) · nvidianews.nvidia.com
 
     <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027</span>
 
-257. [官方模型页及9月1日日期](https://www.anthropic.com/claude/fable) · www.anthropic.com
+258. [官方模型页及9月1日日期](https://www.anthropic.com/claude/fable) · www.anthropic.com
 
     <span class="ref-url">https://www.anthropic.com/claude/fable</span>
 
-258. [NVIDIA 硬件手册](https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html) · docs.nvidia.com
+259. [NVIDIA 硬件手册](https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html) · docs.nvidia.com
 
     <span class="ref-url">https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html</span>
 
-259. [美国能源部报告，第 2 页](https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%20signed%20by%20Secretary%20Granholm%20on%207-10-24.pdf) · www.energy.gov
+260. [美国能源部报告，第 2 页](https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%20signed%20by%20Secretary%20Granholm%20on%207-10-24.pdf) · www.energy.gov
 
     <span class="ref-url">https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%20signed%20by%20Secretary%20Granholm%20on%207-10-24.pdf</span>
 
-260. [伯克利实验室并网研究](https://emp.lbl.gov/publications/queued-2026-edition-characteristics) · emp.lbl.gov
+261. [伯克利实验室并网研究](https://emp.lbl.gov/publications/queued-2026-edition-characteristics) · emp.lbl.gov
 
     <span class="ref-url">https://emp.lbl.gov/publications/queued-2026-edition-characteristics</span>
 
-261. [ERCOT 调查，第 2 页](https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf) · www.ercot.com
+262. [ERCOT 调查，第 2 页](https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf) · www.ercot.com
 
     <span class="ref-url">https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf</span>
 
-262. [Constellation 季报，附注 3](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm) · www.sec.gov
+263. [Constellation 季报，附注 3](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm</span>
 
-263. [美国核管会项目页](https://www.nrc.gov/facilities-safety/facility-finder/reactors/ccec) · www.nrc.gov
+264. [美国核管会项目页](https://www.nrc.gov/facilities-safety/facility-finder/reactors/ccec) · www.nrc.gov
 
     <span class="ref-url">https://www.nrc.gov/facilities-safety/facility-finder/reactors/ccec</span>
 
-264. [亚马逊 2024 年报](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm) · www.sec.gov
+265. [戴尔第二财季业绩](https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results) · investors.delltechnologies.com
+
+    <span class="ref-url">https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results</span>
+
+266. [戴尔第三财季业绩及管理层说明](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm) · www.sec.gov
+
+    <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm</span>
+
+267. [第三财季电话会](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf) · investors.delltechnologies.com
+
+    <span class="ref-url">https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf</span>
+
+268. [戴尔年报](https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000008/dell-20260130.htm) · investors.delltechnologies.com
+
+    <span class="ref-url">https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000008/dell-20260130.htm</span>
+
+269. [戴尔第三财季财务表](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/financial_tables/Q3_FY27_Financial_Tables.pdf) · investors.delltechnologies.com
+
+    <span class="ref-url">https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/financial_tables/Q3_FY27_Financial_Tables.pdf</span>
+
+270. [HPE 第四财季业绩](https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html) · www.hpe.com
+
+    <span class="ref-url">https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html</span>
+
+271. [HPE 电话会](https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-transcript.pdf) · investors.hpe.com
+
+    <span class="ref-url">https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-transcript.pdf</span>
+
+272. [英伟达 11 月 30 日公告](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs) · nvidianews.nvidia.com
+
+    <span class="ref-url">https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs</span>
+
+273. [亚马逊 2024 年报](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm</span>
 
-265. [亚马逊 2025 年报](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) · www.sec.gov
+274. [亚马逊 2025 年报](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm</span>
 
-266. [维谛10月28日官方业绩及现金调节表](https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx) · investors.vertiv.com
+275. [维谛10月28日官方业绩及现金调节表](https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx) · investors.vertiv.com
 
     <span class="ref-url">https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx</span>
 
-267. [独立财经报道](https://finance.yahoo.com/markets/stocks/articles/vertiv-raises-2026-outlook-third-145400193.html) · finance.yahoo.com
+276. [独立财经报道](https://finance.yahoo.com/markets/stocks/articles/vertiv-raises-2026-outlook-third-145400193.html) · finance.yahoo.com
 
     <span class="ref-url">https://finance.yahoo.com/markets/stocks/articles/vertiv-raises-2026-outlook-third-145400193.html</span>
 
-268. [NVIDIA DSX Ready说明](https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/) · blogs.nvidia.com
+277. [NVIDIA DSX Ready说明](https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/) · blogs.nvidia.com
 
     <span class="ref-url">https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/</span>
 
-269. [财政部名义收益率10月30日行](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&type=daily_treasury_yield_curve) · home.treasury.gov
+278. [财政部名义收益率10月30日行](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&type=daily_treasury_yield_curve) · home.treasury.gov
 
     <span class="ref-url">https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&amp;type=daily_treasury_yield_curve</span>
 
-270. [实际收益率10月30日行](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&type=daily_treasury_real_yield_curve) · home.treasury.gov
+279. [实际收益率10月30日行](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&type=daily_treasury_real_yield_curve) · home.treasury.gov
 
     <span class="ref-url">https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202610&amp;type=daily_treasury_real_yield_curve</span>
 
-271. [纳斯达克综合指数历史数据](https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&fromdate=2026-11-13&todate=2026-11-20&limit=20) · api.nasdaq.com
+280. [纳斯达克综合指数历史数据](https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&fromdate=2026-11-13&todate=2026-11-20&limit=20) · api.nasdaq.com
 
     <span class="ref-url">https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&amp;fromdate=2026-11-13&amp;todate=2026-11-20&amp;limit=20</span>
 
-272. [纳斯达克 ANT 历史数据](https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks&fromdate=2026-11-19&todate=2026-11-20) · api.nasdaq.com
+281. [纳斯达克 ANT 历史数据](https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks&fromdate=2026-11-19&todate=2026-11-20) · api.nasdaq.com
 
     <span class="ref-url">https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks&amp;fromdate=2026-11-19&amp;todate=2026-11-20</span>
 
-273. [美国财政部收益率曲线](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve) · home.treasury.gov
+282. [美国财政部收益率曲线](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve) · home.treasury.gov
 
     <span class="ref-url">https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&amp;type=daily_treasury_yield_curve</span>
 
-274. [NVIDIA 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) · www.sec.gov
+283. [英伟达 11 月 12 日披露](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm</span>
 
-275. [台积电Q3业绩公告及脚注](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm) · www.sec.gov
+284. [英伟达 11 月 23 日披露](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) · www.sec.gov
+
+    <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm</span>
+
+285. [台积电Q3业绩公告及脚注](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm</span>
 
-276. [台积电Q3业绩演示](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26presentatione.htm) · www.sec.gov
+286. [台积电Q3业绩演示](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26presentatione.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26presentatione.htm</span>
 
-277. [BLS 9月就业报告](https://www.bls.gov/news.release/archives/empsit_10022026.htm) · www.bls.gov
+287. [BLS 9月就业报告](https://www.bls.gov/news.release/archives/empsit_10022026.htm) · www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/news.release/archives/empsit_10022026.htm</span>
 
-278. [BLS 10月30日ECI](https://www.bls.gov/news.release/archives/eci_10302026.htm) · www.bls.gov
+288. [BLS 10月30日ECI](https://www.bls.gov/news.release/archives/eci_10302026.htm) · www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/news.release/archives/eci_10302026.htm</span>
 
-279. [BLS 9月CPI，Table A](https://www.bls.gov/news.release/archives/cpi_10142026.htm) · www.bls.gov
+289. [BLS 9月CPI，Table A](https://www.bls.gov/news.release/archives/cpi_10142026.htm) · www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/news.release/archives/cpi_10142026.htm</span>
 
-280. [BLS 9月PPI，Table A及修订脚注](https://www.bls.gov/news.release/archives/ppi_10152026.htm) · www.bls.gov
+290. [BLS 9月PPI，Table A及修订脚注](https://www.bls.gov/news.release/archives/ppi_10152026.htm) · www.bls.gov
 
     <span class="ref-url">https://www.bls.gov/news.release/archives/ppi_10152026.htm</span>
 
-281. [FOMC正式决议](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm) · www.federalreserve.gov
+291. [FOMC正式决议](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm) · www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm</span>
 
-282. [9月经济预测表](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm) · www.federalreserve.gov
+292. [9月经济预测表](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm) · www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm</span>
 
-283. [FOMC 10月28日正式决议](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm) · www.federalreserve.gov
+293. [FOMC 10月28日正式决议](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm) · www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm</span>
 
-284. [FOMC纪要，第5、9页](https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20260916.pdf) · www.federalreserve.gov
+294. [FOMC纪要，第5、9页](https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20260916.pdf) · www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20260916.pdf</span>
 
-285. [Fed褐皮书，印刷页18—19、25—26、46](https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261014.pdf) · www.federalreserve.gov
+295. [Fed褐皮书，印刷页18—19、25—26、46](https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261014.pdf) · www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261014.pdf</span>
 
-286. [BEA Q3 GDP初值](https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026) · www.bea.gov
+296. [BEA Q3 GDP初值](https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026) · www.bea.gov
 
     <span class="ref-url">https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026</span>
 
-287. [BEA 9月个人收入与支出](https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026) · www.bea.gov
+297. [BEA 9月个人收入与支出](https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026) · www.bea.gov
 
     <span class="ref-url">https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026</span>
 
-288. [FRED许可说明](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) · fred.stlouisfed.org
+298. [FRED许可说明](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) · fred.stlouisfed.org
 
     <span class="ref-url">https://fred.stlouisfed.org/series/BAMLH0A0HYM2</span>
 
-289. [Reuters市场反应报道](https://www.investing.com/news/stock-market-news/intel-warning-sparks-chip-rout-as-pc-weakness-clouds-turnaround-4987123?source=newscura) · www.investing.com
+299. [Reuters市场反应报道](https://www.investing.com/news/stock-market-news/intel-warning-sparks-chip-rout-as-pc-weakness-clouds-turnaround-4987123?source=newscura) · www.investing.com
 
     <span class="ref-url">https://www.investing.com/news/stock-market-news/intel-warning-sparks-chip-rout-as-pc-weakness-clouds-turnaround-4987123?source=newscura</span>
 
-290. [美联储研究人员对历史投资周期的回顾](https://www.federalreserve.gov/econres/notes/feds-notes/do-major-technology-advancements-lead-to-overinvestment-20260706.html) · www.federalreserve.gov
+300. [美联储研究人员对历史投资周期的回顾](https://www.federalreserve.gov/econres/notes/feds-notes/do-major-technology-advancements-lead-to-overinvestment-20260706.html) · www.federalreserve.gov
 
     <span class="ref-url">https://www.federalreserve.gov/econres/notes/feds-notes/do-major-technology-advancements-lead-to-overinvestment-20260706.html</span>
 
-291. [CoreWeave 季度业绩及现金流表](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm) · www.sec.gov
+301. [CoreWeave 季度业绩及现金流表](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm</span>
 
-292. [CoreWeave 季报](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm) · www.sec.gov
+302. [CoreWeave 季报](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm</span>
 
-293. [维谛季度业绩及地区数据](https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm) · www.sec.gov
+303. [维谛季度业绩及地区数据](https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm) · www.sec.gov
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm</span>
 
-294. [ASML：2026年第三季度US GAAP财务报表](https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm) · www.sec.gov  截至2026-09-27季度；SEC所载公司申报，不代表SEC认可研究结论。
+304. [ASML：2026年第三季度US GAAP财务报表](https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm) · www.sec.gov  截至2026-09-27季度；SEC所载公司申报，不代表SEC认可研究结论。
 
     <span class="ref-url">https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm</span>
 
-295. [爱德万测试半年度财报](https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2026_2Q.pdf) · www.advantest.com
+305. [爱德万测试半年度财报](https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2026_2Q.pdf) · www.advantest.com
 
     <span class="ref-url">https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2026_2Q.pdf</span>
 
-296. [爱德万测试问答，第 5–6 问](https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_261028_QA.pdf) · www.advantest.com
+306. [爱德万测试问答，第 5–6 问](https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_261028_QA.pdf) · www.advantest.com
 
     <span class="ref-url">https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_261028_QA.pdf</span>
 
