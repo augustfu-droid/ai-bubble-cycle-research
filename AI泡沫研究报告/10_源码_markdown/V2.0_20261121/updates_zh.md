@@ -30,6 +30,8 @@ SB Energy 俄亥俄州园区规划约 **8.0 GW 的 IT 容量**。英伟达最初
 
 11 月 20 日 Apollo 和高盛宣布为 SpaceX 购置 GPU 及相关设备的约 **440 亿美元**优先及次级票据完成定价。公告预计相关租赁计划随 2027 年上半年设备交付启动。本期可验证事项是票据定价。下一步依次看资金交割、设备交付、租金起算，再看终端客户付费。 [Apollo 与高盛定价公告](https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion)
 
+12 月 1 日补记。Anthropic 11 月 25 日的正式披露确认，11 月 20 日已完成 313,253,007 股 Class N 股的私募交割，相关融资毛额约 **260 亿美元**。下一次经营与付款核对要以实际回款和按财期披露的合同支付为准。 [Anthropic 11 月 25 日披露](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm)
+
 ## 3
 ### 11 月 21 日更新 · 模型公司的用量、利润与现金
 
@@ -74,6 +76,24 @@ Constellation 11 月 9 日季报再确认，Eddystone 3、4 号机组的容量�
 
 V1.9 原第九章按其 10 月底观察日单独存档。 [V1.9 主报告原稿](../V1.9现行正文版/01_主报告.md)
 
+<a id="dec-1-dell-orders" name="dec-1-dell-orders"></a>
+
+### 12 月 1 日更新 · 积压订单多了 373 亿美元，投产前还要查什么
+
+戴尔 11 月 24 日公布截至 10 月 30 日的 FY27 第三财季业绩。AI 服务器的新订单从上一财季的 **609 亿美元**变为 **602 亿美元**，约低 **1.1%**。期末积压订单从 **950 亿美元**增至 **1,323 亿美元**，增加 **373 亿美元**，约 **39.3%**。同期 AI 服务器收入从 **164 亿美元**增至约 **220 亿美元**。这三个数各有口径。新单是当季接到的量，期末积压是某一日的存量，收入是按季度确认的已履约金额。 [戴尔第二财季业绩](https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results) · [戴尔第三财季业绩](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm) · [戴尔电话会](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf)
+
+只用期初积压、新订单和当季收入做简表，会得到 **950＋602－220＝1,332 亿美元**，与披露期末值相差 **9 亿美元**。这里用收入试算代替了从订单簿转出的金额。公司资料没有提供可把两种口径逐项接上的变动表，差额暂列待核。下一步要对照订单调整、设备交货、收入确认和实付记录。 [戴尔两季业绩](https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results) · [第三财季电话会](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf)
+
+真正值得追的是第二次尽调。戴尔在电话会上说，接受采购单时查一次，投产前再查一次。它看客户的财务能力、终端合同，也看资金、场地和电力是否到位。戴尔金融服务在部分项目中提供短期资金，帮助客户走过从下单到机群上线的阶段。能否转成卖方回款，仍要回到客户合同、发票和到期后的现金。公司年报也把订单延期、取消及付款周期列为风险。 [戴尔第三财季业绩及管理层说明](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm) · [戴尔电话会](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf) · [戴尔年报](https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000008/dell-20260130.htm)
+
+单季集团经营现金流为 **44.59 亿美元**，按公司调节表扣除资本支出与资本化软件相关净支出 **9.85 亿美元**后，自由现金流为 **34.74 亿美元**。再调回融资应收款对应的 **6.61 亿美元**和经营租赁设备对应的 **1.53 亿美元**，得到公司定义的调整后自由现金流 **42.88 亿美元**。要看客户给某批 AI 服务器付了多少，仍需分项目的收款和融资信息。 [戴尔第三财季财务表](https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/financial_tables/Q3_FY27_Financial_Tables.pdf)
+
+HPE 11 月 23 日也披露了截至 10 月 31 日的 FY26 第四财季。按它的 AI 系统口径，当季订单 **45 亿美元**，收入 **25 亿美元**。要把 HPE 当季接单与收入确认逐批对应，仍需各批次的交付数据。HPE 的 AI 系统与戴尔的 AI 服务器各按公司披露的产品范围统计。 [HPE 第四财季业绩](https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html) · [HPE 电话会](https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-transcript.pdf)
+
+上线条件还会在交付后继续变化。英伟达 11 月 30 日宣布，将要求美国以外的专业 GPU 云服务商（neocloud）使用 Fleet Intelligence 验证产品身份与所在位置，并继续做交付后核验。据公司披露，当时该工具覆盖全球已部署的超过 **10 万颗**数据中心 GPU。覆盖是当时使用情况，要求则是公司宣布实施的安排。分析相关园区时，可以把这类运营条件接到本章的供电、验收和开票时间表。 [英伟达 11 月 30 日公告](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)
+
+服务器收入已经提高。接下来要查同一批订单何时通过投产前复核、何时达到计费条件、融资应收款何时收回。如果新订单继续稳定而回款加快，积压可以逐步消化。若验收和付款反复后移，先看哪一方必须垫钱，再观察压力是否跨主体传导。
+
 ## 10
 ### 11 月 21 日更新 · 同一园区可以有几条经济寿命
 
@@ -86,7 +106,7 @@ V1.9 原第九章按其 10 月底观察日单独存档。 [V1.9 主报告原稿]
 
 美东 11 月 13 日到 20 日两个常规收盘之间，纳斯达克综合指数从 **25,136.27** 到 **22,617.73**，按价格指数算约 **−10.02%**。美国财政部的 10 年期名义国债收益率从 **5.15%** 到 **4.92%**，下降 **23 个基点**。Anthropic 的首两个常规收盘为 **97.17 美元**和 **88.91 美元**。20 日比首日低 **8.50%**，比发行价高 **7.12%**。一级发行已经交割，二级成交反映投资者当时的价格。这周的股票和国债同时提供了价格变化证据，持有这组数据还推不出市场变化由哪一家公司造成。 [纳斯达克综合指数历史数据](https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&fromdate=2026-11-13&todate=2026-11-20&limit=20) · [纳斯达克 ANT 历史数据](https://api.nasdaq.com/api/quote/ANT/historical?assetclass=stocks&fromdate=2026-11-19&todate=2026-11-20) · [美国财政部收益率曲线](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve)
 
-英伟达 11 月 12 日公开的 8-K 记录其董事会在 11 月 11 日接受黄仁勋辞任，Colette Kress 出任临时 CEO 并继续任 CFO。接下来可观察公司出货节奏、供应承诺及对项目的信用支持是否变化。治理事件、某日股价变化各有独立观察时点。行业传导需要看到客户预算与收款变化进入合同和授信，再进入多个主体的实际现金。 [NVIDIA 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)
+英伟达董事会 11 月 11 日接受黄仁勋辞任，Colette Kress 随后任临时 CEO。11 月 23 日公布的文件记录，董事会在 **11 月 22 日**恢复黄仁勋的总裁、CEO 和董事职务，Kress 继续任 CFO。后续关注实际出货、供应承诺和信用支持的变化。行业传导需要看到客户预算与收款进入合同和授信，再传到多个主体的现金。 [英伟达 11 月 12 日披露](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) · [英伟达 11 月 23 日披露](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)
 
 #### 什么证据会改变我的判断
 

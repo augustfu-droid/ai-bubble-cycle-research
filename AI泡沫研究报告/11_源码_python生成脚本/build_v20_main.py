@@ -24,7 +24,8 @@ REPO = REPORT.parent
 SRC = REPORT / "10_源码_markdown/V2.0_20261121"
 OUT = REPORT / "V2.0_配套发布_20261121"
 VERSION = "V2.0"
-DATE = "2026-11-21"
+DATE = "2026-12-01"
+RESEARCH_CUTOFF_BJT = "2026-12-01 00:16 Asia/Shanghai"
 BASE_CUTOFF = "2026-10-31"
 BASES = {
     "zh": REPORT / "V1.9现行正文版/01_主报告.md",
@@ -151,6 +152,7 @@ def compose(lang):
     if headings != expected:
         raise ValueError(f"{lang}: unexpected chapter order")
     bibliography = zh_renderer.bibliography(body) if lang == "zh" else en_renderer.bibliography(body)
+    bibliography = "\n".join(line.rstrip() for line in bibliography.split("\n"))
     return body + bibliography
 
 
@@ -159,8 +161,8 @@ def edition_note(lang):
         return (
             "## 版本与资料日期\n\n"
             "V2.0 直接采用 2026 年 10 月 31 日的 V1.9 主报告作为正文基础。"
-            "基础研究的财期和原始证据日期保留。增量截至北京时间 2026 年 11 月 21 日，"
-            "本周市场观察截至美东 11 月 20 日常规收盘。"
+            "基础研究的财期和原始证据日期保留。本次增量截至北京时间 2026 年 12 月 1 日凌晨。"
+            "11 月版的市场观察使用美东 11 月 20 日常规收盘。"
             "带日期的章节内容记录了本轮新查证的事实、既有证据的复用和作者算例。\n\n"
             "第九章为供电与验收，第十二章为五年资产回收，第十三章写区域市场与现金传导。"
             "第十三章沿用 V1.9 原区域章节的分析框架，并使用北美、欧洲、韩国和日本的公开案例。英文选用 V1.9 英文全文中与原中文主报告对应的章节，"
@@ -170,8 +172,8 @@ def edition_note(lang):
     return (
         "## Edition and evidence dates\n\n"
         "V2.0 builds directly on the October 31, 2026 V1.9 main report. The underlying research retains its "
-        "original periods and evidence dates. The additions run through November 21, 2026 in Beijing. "
-        "This week's market observations end at the November 20 regular U.S. close. Dated updates identify "
+        "original periods and evidence dates. This revision uses disclosures available by early December 1, 2026 in Beijing. "
+        "The November market section uses the November 20 regular U.S. close. Dated updates identify "
         "new checks, inherited evidence and illustrative calculations.\n\n"
         "Chapter 9 follows power delivery and service acceptance. Chapter 12 covers five-year asset recovery. "
         "Chapter 13 applies V1.9's regional framework to public cases in North America, Europe, South Korea and Japan. The English edition uses "
@@ -347,6 +349,7 @@ def main():
             "base_cutoff": BASE_CUTOFF,
             "chapters": CHAPTER_COUNT,
             "market_cutoff_et": "2026-11-20 regular close",
+            "disclosure_cutoff_bjt": RESEARCH_CUTOFF_BJT,
             "builder_sha256": sha256(Path(__file__)),
             "baseline_edits_sha256": sha256(SRC / "baseline_edits.json"),
             "reports": rows,

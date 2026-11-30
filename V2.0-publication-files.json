@@ -1,16 +1,16 @@
 {
   "version": "V2.0",
   "base_version": "V1.9",
-  "editorial_date": "2026-11-21",
+  "editorial_date": "2026-12-01",
   "base_cutoff": "2026-10-31",
-  "topic_cutoff_beijing": "2026-11-21",
+  "topic_cutoff_beijing": "2026-12-01",
   "market_cutoff_et": "2026-11-20 regular close",
   "main_report_chapters": 13,
   "pdfs": {
-    "zh": 162,
-    "en": 210
+    "zh": 163,
+    "en": 211
   },
-  "reviewed_visual_sample_pages": 13,
+  "reviewed_visual_sample_pages": 12,
   "files": [
     {
       "path": "AI泡沫研究报告/10_源码_markdown/V2.0_20261121/baseline_edits.json",
@@ -19,28 +19,28 @@
     },
     {
       "path": "AI泡沫研究报告/10_源码_markdown/V2.0_20261121/opening_en.md",
-      "bytes": 2820,
-      "sha256": "891841d32dd0dca3d63b03e48b718d489829302d8a4fd11a93e8ae5842f20ffa"
+      "bytes": 3436,
+      "sha256": "c59b2febfc1a7baef18becd6aee5d7e1625e2e72fab617cdb933a8b8124c39d8"
     },
     {
       "path": "AI泡沫研究报告/10_源码_markdown/V2.0_20261121/opening_zh.md",
-      "bytes": 2590,
-      "sha256": "97a53e9276342f32f4b6decd240d35ec6824f76f223c7d80d87a86574733f466"
+      "bytes": 3177,
+      "sha256": "3a1d276fa3d269ea4219abbd017775d9bff61da199a585160c8e4e5911903671"
     },
     {
       "path": "AI泡沫研究报告/10_源码_markdown/V2.0_20261121/updates_en.md",
-      "bytes": 51434,
-      "sha256": "abbe0c3ee874e62d1b04d9325091337eb049e076088f3be479c7d817efcc2e18"
+      "bytes": 57442,
+      "sha256": "befc5027d2fb705e9f52d40b3f804a4f25f03fd5935ec573ccfc07aaf50338bd"
     },
     {
       "path": "AI泡沫研究报告/10_源码_markdown/V2.0_20261121/updates_zh.md",
-      "bytes": 31426,
-      "sha256": "3482222a01002d13aff24b5302c39e332a8b4c9cd06e6b8543cc442932ff9bae"
+      "bytes": 36950,
+      "sha256": "4a2c8726138981b8fd7bb436acc0e9923d6e0c77cfd27c580efdd4e70a2a153d"
     },
     {
       "path": "AI泡沫研究报告/11_源码_python生成脚本/build_v20_main.py",
-      "bytes": 17161,
-      "sha256": "bb0804caa26d5415e0ec03965259f0c2bf21daef19db4d8be2e3a2153ab052c2"
+      "bytes": 17389,
+      "sha256": "265955f7ae36e66c2a27a8d71c414ed5cedeabcc8eafc55326d6cc3f9ea5e281"
     },
     {
       "path": "AI泡沫研究报告/11_源码_python生成脚本/README_v20_main.md",
@@ -49,38 +49,38 @@
     },
     {
       "path": "AI泡沫研究报告/README.md",
-      "bytes": 1613,
-      "sha256": "b2dd4aa6a7b8f0fd6dc05d2830def69b55236cf828a787cb6265f24e07372bfb"
+      "bytes": 1875,
+      "sha256": "20a3416ffc5a19fcea59fabdca417b69d7305fcdfd922ba74e18978d0fb62bfc"
     },
     {
       "path": "AI泡沫研究报告/V2.0_配套发布_20261121/AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21.html",
-      "bytes": 770634,
-      "sha256": "6f58b1bc27c0dfdfa201dad8d225cf714c70477bf9c902d2001220c73dd0798c"
+      "bytes": 781450,
+      "sha256": "092ef1e179aac6ad678057f69850ba9a3915737c22d68a605596c7a1465856d8"
     },
     {
       "path": "AI泡沫研究报告/V2.0_配套发布_20261121/AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21.md",
-      "bytes": 693152,
-      "sha256": "9f26be32a5bd1826afd7a058f16bc21832fb7a143c9b20f2ce99f72baa9399aa"
+      "bytes": 703066,
+      "sha256": "4b29cce844c04ed23b0b1eb02d8d8731d9e180deeec1de0f5a1d49e3d4bcd82d"
     },
     {
       "path": "AI泡沫研究报告/V2.0_配套发布_20261121/AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21.pdf",
-      "bytes": 6291455,
-      "sha256": "ef75fccaa1bf78cf254cc733e28670c57ca54f723e74f0c6c93087e36410f1ae"
+      "bytes": 6334790,
+      "sha256": "361585822bf59d56c38f3322a74b415ff0bcd57f4bb513eb0f2debc83f584db7"
     },
     {
       "path": "AI泡沫研究报告/V2.0_配套发布_20261121/AI周期与泡沫研究_主报告_V2.0_20261121.html",
-      "bytes": 632640,
-      "sha256": "5294e2469b17beec36556881d8bee6ba959c240a6489878db621043b5182c53e"
+      "bytes": 643017,
+      "sha256": "84e568452691d9a3163889e03661eeb73723a66623317e6a3aa2a908f59e0508"
     },
     {
       "path": "AI泡沫研究报告/V2.0_配套发布_20261121/AI周期与泡沫研究_主报告_V2.0_20261121.md",
-      "bytes": 558896,
-      "sha256": "ca9e6a758257da3211e1c1f7c9aed66ad0a64ee3e6aeae18057ce5db1d2f4bf1"
+      "bytes": 568333,
+      "sha256": "f3efc504bd9233d9b3b11b3d12729e6d8218ed4a695ba596d847f19ca75b929e"
     },
     {
       "path": "AI泡沫研究报告/V2.0_配套发布_20261121/AI周期与泡沫研究_主报告_V2.0_20261121.pdf",
-      "bytes": 6589888,
-      "sha256": "93445751355fa3397940efedc68f085bf666e9ba1f767b8ac74b280cf3e62944"
+      "bytes": 6635502,
+      "sha256": "67e8b911a6e8ce80375ba911121b72a7ada3d5e9c6be21b2f77731e321c35e97"
     },
     {
       "path": "AI泡沫研究报告/V2.0_配套发布_20261121/assets/figure_02_apld_revenue.svg",
@@ -154,38 +154,49 @@
     },
     {
       "path": "AI泡沫研究报告/V2.0_配套发布_20261121/index.html",
-      "bytes": 2206,
-      "sha256": "0e2abe15f7b3082455b4eaf43887c248aa79fd9609a09a8109f272e9a052098d"
+      "bytes": 2512,
+      "sha256": "6e4a8564ea0e944d4c7024afb382980cf8c83677a8f44fe6ec5d6358513f3f9c"
     },
     {
       "path": "AI泡沫研究报告/V2.0_配套发布_20261121/manifest.json",
-      "bytes": 4406,
-      "sha256": "9d7d06e071adce9bc45865b2fb1592ec92a332015b12895190de99cfe751e8b5"
+      "bytes": 4468,
+      "sha256": "004dd81bcbb65ba34c2665fcd0686c2019ad4f9a1ec543824f1db53297067113"
     },
     {
       "path": "AI泡沫研究报告/复审与版本记录/V2.0_20261121/acceptance.md",
-      "bytes": 5930,
-      "sha256": "f409d421033703cedd431fc3047a51f23bbd7ac26c8cc3a5e01891406ebd5c26"
+      "bytes": 7743,
+      "sha256": "e6fba67a44bae6bd608381f1ab2c8a7f8d40dd3252821213e5844b16bf7383b0"
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 32309,
-      "sha256": "23761b1a9a8ccbcaa3c03e7f51c059ae68a3d4aa58f2584ccb7c67ffe7b7e897"
+      "bytes": 33300,
+      "sha256": "26c25769c05132c9354f03fe2a677a862defc80e45c450aea815c63ac57d02b0"
     },
     {
       "path": "README.md",
-      "bytes": 6913,
-      "sha256": "4faed4c294934c3172d7f2948efbf01d3b45ee0b53f7af34f79245220273ac3f"
+      "bytes": 10721,
+      "sha256": "5000c557fd80af87bc5c5f56922c89d8cf5839f8b003b637f9cae49a93a06bee"
     }
   ],
   "regional_chapter_pages": {
     "zh": {
-      "start": 141,
-      "end": 143
+      "start": 142,
+      "end": 144
     },
     "en": {
-      "start": 189,
-      "end": 192
+      "start": 190,
+      "end": 193
+    }
+  },
+  "disclosure_cutoff_bjt": "2026-12-01 00:16 Asia/Shanghai",
+  "december_update_pages": {
+    "zh": {
+      "start": 126,
+      "end": 127
+    },
+    "en": {
+      "start": 167,
+      "end": 168
     }
   }
 }

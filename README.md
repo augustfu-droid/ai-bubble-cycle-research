@@ -3,6 +3,11 @@
 [![YouTube 中文主频道](https://img.shields.io/badge/Subscribe-%E5%A2%A8%E7%82%B9%E6%88%90%E6%98%9F%20%7C%20%E5%A4%A7%E9%98%9F%E9%95%BF%20%28%40InkIntoStarsCN%29-2B5B84?style=for-the-badge&logo=youtube)](https://www.youtube.com/@InkIntoStarsCN?sub_confirmation=1)
 [![YouTube English Channel](https://img.shields.io/badge/Subscribe-InkStar%20AI%20%26%20Quant%20%28%40InkStarQuant%29-1F6FEB?style=for-the-badge&logo=youtube)](https://www.youtube.com/@InkStarQuant?sub_confirmation=1)
 
+> **12 月 1 日更新｜新单略少，积压却多了 373 亿美元。戴尔为什么要在投产前再查一次客户？**
+> [读第九章这次更新](AI泡沫研究报告/10_源码_markdown/V2.0_20261121/updates_zh.md#dec-1-dell-orders) · [Read the December 1 update](AI泡沫研究报告/10_源码_markdown/V2.0_20261121/updates_en.md#dec-1-dell-orders)
+>
+> **作者自荐**　想从矩阵乘法一路学到 Transformer，可以接着读[《机器学习 108 讲》的双语讲义](https://github.com/augustfu-droid/ml108)。
+
 > [!TIP]
 > **🎬 配套 4K 双语视频深度拆解专栏（Official YouTube Video Series）**
 >
@@ -20,8 +25,8 @@
 > 一名独立研究者基于公开信息，对 2025-2026 AI 资本周期与泡沫风险的系统性研究。
 
 **作者**：大队长
-**最新版本**：V2.0 主报告（2026-11-21）
-**资料截止**：基础研究 2026-10-31，增量 2026-11-21（北京时间）。
+**最新版本**：V2.0 主报告（2026-12-01 更新）
+**资料截止**：基础研究 2026-10-31，增量截至北京时间 2026-12-01 凌晨。
 **交流反馈**：[GitHub Issues](https://github.com/augustfu-droid/ai-bubble-cycle-research/issues)（欢迎就公开数据口径与勘误提交讨论）
 **协议**：[CC BY-NC-ND 4.0](LICENSE)（署名 · 非商业 · 禁止演绎）
 
@@ -29,13 +34,13 @@
 
 ## 当前报告
 
-**V2.0 主报告 · 2026-11-21**
+**V2.0 主报告 · 2026-12-01**
 
-[中文 PDF · 162 页](AI泡沫研究报告/V2.0_配套发布_20261121/AI周期与泡沫研究_主报告_V2.0_20261121.pdf) · [中文 Markdown](AI泡沫研究报告/V2.0_配套发布_20261121/AI周期与泡沫研究_主报告_V2.0_20261121.md) · [English PDF · 210 pages](AI泡沫研究报告/V2.0_配套发布_20261121/AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21.pdf) · [English Markdown](AI泡沫研究报告/V2.0_配套发布_20261121/AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21.md) · [全部格式](AI泡沫研究报告/V2.0_配套发布_20261121/index.html)
+[中文 PDF · 163 页](AI泡沫研究报告/V2.0_配套发布_20261121/AI周期与泡沫研究_主报告_V2.0_20261121.pdf) · [中文 Markdown](AI泡沫研究报告/V2.0_配套发布_20261121/AI周期与泡沫研究_主报告_V2.0_20261121.md) · [English PDF · 211 pages](AI泡沫研究报告/V2.0_配套发布_20261121/AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21.pdf) · [English Markdown](AI泡沫研究报告/V2.0_配套发布_20261121/AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21.md) · [全部格式](AI泡沫研究报告/V2.0_配套发布_20261121/index.html)
 
 V2.0 从 V1.9 的 166 页中文主报告出发。开篇先问客户回款能否赶上付款日，再看设备在经济寿命内能否收回初始投入。第一、二、三、六、八、十、十一章将新的财务、合同、商业化和市场观察接入正文。第九章改写为并网、验收和起租，第十二章增加五年回收试算，第十三章沿用 V1.9 区域框架，结合北美、欧洲、韩国和日本案例解释资金传导。应用、短剧、编程等基础研究保留原有资料日期。
 
-本周的 Anthropic 交割、英伟达季度现金流及 SpaceX GPU 票据定价给出不同的资金进度。相关章节分列融资、实际回款、最低支出、担保和交付。V1.9.1 的风险时间窗及 2028 年 6 月 30 日未兑现结算条件按原登记引用。
+12 月 1 日，第九章加入戴尔的 AI 服务器订单和回款研究，用 HPE 的季度披露交叉观察。第二章补记 Anthropic 的私募交割披露，第十一章更新英伟达管理层任命。V1.9.1 的风险时间窗及 2028 年 6 月 30 日未兑现结算条件按原登记引用。
 
 [复审与验收](AI泡沫研究报告/复审与版本记录/V2.0_20261121/acceptance.md) · [发布文件清单](V2.0-publication-files.json) · [V1.9 主报告存档](AI泡沫研究报告/V1.9现行正文版/01_主报告.md) · [V1.11 版本存档](AI泡沫研究报告/V1.11_配套发布_20261117/index.html)
 

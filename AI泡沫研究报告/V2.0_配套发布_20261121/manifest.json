@@ -1,11 +1,12 @@
 {
   "version": "V2.0",
-  "editorial_date": "2026-11-21",
+  "editorial_date": "2026-12-01",
   "base_version": "V1.9",
   "base_cutoff": "2026-10-31",
   "chapters": 13,
   "market_cutoff_et": "2026-11-20 regular close",
-  "builder_sha256": "bb0804caa26d5415e0ec03965259f0c2bf21daef19db4d8be2e3a2153ab052c2",
+  "disclosure_cutoff_bjt": "2026-12-01 00:16 Asia/Shanghai",
+  "builder_sha256": "265955f7ae36e66c2a27a8d71c414ed5cedeabcc8eafc55326d6cc3f9ea5e281",
   "baseline_edits_sha256": "8f1fbbda3c9ba9401478da1c9511d1aaca32f6a1190f0773f61fafcec6319ee0",
   "reports": [
     {
@@ -13,23 +14,23 @@
       "stem": "AI周期与泡沫研究_主报告_V2.0_20261121",
       "baseline": "AI泡沫研究报告/V1.9现行正文版/01_主报告.md",
       "baseline_sha256": "0b86622b36ec2af35902b7c27b9efc550d282fbdf520678c61eff2085aebafc4",
-      "opening_sha256": "97a53e9276342f32f4b6decd240d35ec6824f76f223c7d80d87a86574733f466",
-      "updates_sha256": "3482222a01002d13aff24b5302c39e332a8b4c9cd06e6b8543cc442932ff9bae",
-      "references": 296,
-      "sections_in_contents": 136,
-      "pages": 162,
+      "opening_sha256": "3a1d276fa3d269ea4219abbd017775d9bff61da199a585160c8e4e5911903671",
+      "updates_sha256": "4a2c8726138981b8fd7bb436acc0e9923d6e0c77cfd27c580efdd4e70a2a153d",
+      "references": 306,
+      "sections_in_contents": 137,
+      "pages": 163,
       "formats": {
         "md": {
           "file": "AI周期与泡沫研究_主报告_V2.0_20261121.md",
-          "sha256": "ca9e6a758257da3211e1c1f7c9aed66ad0a64ee3e6aeae18057ce5db1d2f4bf1"
+          "sha256": "f3efc504bd9233d9b3b11b3d12729e6d8218ed4a695ba596d847f19ca75b929e"
         },
         "html": {
           "file": "AI周期与泡沫研究_主报告_V2.0_20261121.html",
-          "sha256": "5294e2469b17beec36556881d8bee6ba959c240a6489878db621043b5182c53e"
+          "sha256": "84e568452691d9a3163889e03661eeb73723a66623317e6a3aa2a908f59e0508"
         },
         "pdf": {
           "file": "AI周期与泡沫研究_主报告_V2.0_20261121.pdf",
-          "sha256": "93445751355fa3397940efedc68f085bf666e9ba1f767b8ac74b280cf3e62944"
+          "sha256": "67e8b911a6e8ce80375ba911121b72a7ada3d5e9c6be21b2f77731e321c35e97"
         }
       }
     },
@@ -38,41 +39,41 @@
       "stem": "AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21",
       "baseline": "AI泡沫研究报告/V1.9_English_Full_Report/AI_Cycles_and_Bubble_Full_Report_EN_2026-10-31.md",
       "baseline_sha256": "c27bd74a2ddf5ad1a995c1228c3837b86cef5c00c7654f47c28b4981edf1c7e5",
-      "opening_sha256": "891841d32dd0dca3d63b03e48b718d489829302d8a4fd11a93e8ae5842f20ffa",
-      "updates_sha256": "abbe0c3ee874e62d1b04d9325091337eb049e076088f3be479c7d817efcc2e18",
-      "references": 306,
-      "sections_in_contents": 140,
-      "pages": 210,
+      "opening_sha256": "c59b2febfc1a7baef18becd6aee5d7e1625e2e72fab617cdb933a8b8124c39d8",
+      "updates_sha256": "befc5027d2fb705e9f52d40b3f804a4f25f03fd5935ec573ccfc07aaf50338bd",
+      "references": 316,
+      "sections_in_contents": 141,
+      "pages": 211,
       "formats": {
         "md": {
           "file": "AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21.md",
-          "sha256": "9f26be32a5bd1826afd7a058f16bc21832fb7a143c9b20f2ce99f72baa9399aa"
+          "sha256": "4b29cce844c04ed23b0b1eb02d8d8731d9e180deeec1de0f5a1d49e3d4bcd82d"
         },
         "html": {
           "file": "AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21.html",
-          "sha256": "6f58b1bc27c0dfdfa201dad8d225cf714c70477bf9c902d2001220c73dd0798c"
+          "sha256": "092ef1e179aac6ad678057f69850ba9a3915737c22d68a605596c7a1465856d8"
         },
         "pdf": {
           "file": "AI_Cycles_and_Bubble_Main_Report_EN_V2.0_2026-11-21.pdf",
-          "sha256": "ef75fccaa1bf78cf254cc733e28670c57ca54f723e74f0c6c93087e36410f1ae"
+          "sha256": "361585822bf59d56c38f3322a74b415ff0bcd57f4bb513eb0f2debc83f584db7"
         }
       }
     }
   ],
   "assets": {
+    "assets/V1.5.1_Oracle_FY27Q1资金桥_20260915.svg": "24de00632c508ae60052dcc812f2740efe2b36231dabbd129137763949f13ee8",
     "assets/V1.5.1_CoreWeave融资现金桥_20260924.svg": "52ac88c3145552558567dad5ffa61d4e8013e7d39e410cd713513bf649c9823a",
     "assets/V1.6.1_Meta现金桥_20261027.svg": "1669efb21b427373f2a5efa34936d1f1f714eb6a3f55c9c4857ba5fe1ae074db",
-    "assets/V1.5.1_美光现金桥_20261001.svg": "2f4daca3dc9dfe79b477143fe983ec004349854eeb2ac51c787327ed5f3c210e",
     "assets/V1.5.1_APLD收入构成_20261009.svg": "5263e18e79554566d92a6edb41a47a5ae1ca574539343ff10d4562fb2354d443",
     "assets/V1.5.1_维谛现金指引桥_20260908.svg": "25701ab20878863a93b55e734abb06ed962679a7789dbf540cea2eb473483604",
+    "assets/V1.5.1_美光现金桥_20261001.svg": "2f4daca3dc9dfe79b477143fe983ec004349854eeb2ac51c787327ed5f3c210e",
     "assets/V1.6.1_台积电季度_20261027.svg": "5f9452a853fc80b947b536bf8ed718a6ecbaf9726b41f1de63115609abf8b00c",
-    "assets/V1.5.1_Oracle_FY27Q1资金桥_20260915.svg": "24de00632c508ae60052dcc812f2740efe2b36231dabbd129137763949f13ee8",
-    "assets/figure_06_micron_cash.svg": "d7cc240dae767be5cbe429cc85ff2ce803793faa087ee1ff98983401977910ab",
     "assets/figure_02_apld_revenue.svg": "25d9660278ab057886cb3635d17b2f53c604d81b0bb2e1852883d16a0f9387d6",
-    "assets/figure_03_coreweave_financing.svg": "a718f5ec429275257edeee44d709b011644a7a47f896939af597f2543584de55",
+    "assets/figure_06_micron_cash.svg": "d7cc240dae767be5cbe429cc85ff2ce803793faa087ee1ff98983401977910ab",
     "assets/figure_05_vertiv_guidance.svg": "8eccc7c56f033120689144e4e9837e406701285e455172afc05f527fe5b777b2",
-    "assets/figure_08_tsmc_quarters.svg": "347e023439b3458b717ca0e3d20753757b7c88b2fe50cf35a941aa9a829240a2",
+    "assets/figure_04_oracle_cash.svg": "d4514bd001baa04d5b1804c42cd7e80235857114f442a34cdc6e987232338a05",
     "assets/figure_07_meta_cash.svg": "18c5caea64aca9d50ed6e46c294ec64fa9781eda622d8d1936ff9f5d46abd985",
-    "assets/figure_04_oracle_cash.svg": "d4514bd001baa04d5b1804c42cd7e80235857114f442a34cdc6e987232338a05"
+    "assets/figure_03_coreweave_financing.svg": "a718f5ec429275257edeee44d709b011644a7a47f896939af597f2543584de55",
+    "assets/figure_08_tsmc_quarters.svg": "347e023439b3458b717ca0e3d20753757b7c88b2fe50cf35a941aa9a829240a2"
   }
 }
